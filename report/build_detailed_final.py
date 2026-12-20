@@ -7,7 +7,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 ROOT=Path(__file__).resolve().parents[1]; R=ROOT/"report"; E=ROOT/"experiment"
 F=[E/"01_chemical_identifier_unification/figures/fig02_resolution_cascade.png",E/"04_mechanistic_pathway_visualization/figures/clean_textbook_schematic/hsa04728_clean_schematic.png",E/"09_coexposure_visualization/figures/fig03_coexposure_feature_matrix.png",E/"09_coexposure_visualization/figures/case_studies/FENTANYL__MDMA_evidence_schematic.png"]
 def base():
- d=Document();d.styles["Normal"].font.name="Arial";d.styles["Normal"].font.size=Pt(9);return d
+ d=Document();d.styles["Normal"].font.name="Arial";d.styles["Normal"].font.size=Pt(9);d.styles["Title"].font.name="Arial";d.styles["Title"].font.size=Pt(14);d.styles["Title"].font.bold=True;return d
 def h(d,t,n=1):d.add_heading(t,n)
 def p(d,t):d.add_paragraph(t)
 def table(d,heads,rows):

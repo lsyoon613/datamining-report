@@ -14,9 +14,9 @@ def main():
     cases=pd.read_csv(diversity if diversity.exists() else OUT/"top5_case_studies.csv",dtype=str)
     if "case_id" not in cases:
         cases["case_id"]=cases.chemical_a_name+"__"+cases.chemical_b_name
-    ev=pd.read_csv(OUT/"top5_case_evidence.csv",dtype=str)
+    ev=pd.read_csv(HERE.parent/"08_coexposure_analysis/outputs/coexposure_pair_evidence.csv",dtype=str)
     for _,c in cases.iterrows():
-        cid=c.case_id; q=ev[ev.case_id==cid]
+        cid=c.case_id; q=ev[((ev.chemical_a==c.chemical_a)&(ev.chemical_b==c.chemical_b))|((ev.chemical_a==c.chemical_b)&(ev.chemical_b==c.chemical_a))]
         fig,ax=plt.subplots(figsize=(14,8));ax.set_xlim(0,1);ax.set_ylim(0,1);ax.axis("off")
         ax.text(.05,.95,f"{c.chemical_a_name} + {c.chemical_b_name}",fontsize=20,weight="bold")
         ax.text(.05,.915,"Evidence convergence schematic — not proof of synergy or causality",fontsize=10,color="#4a5568")
