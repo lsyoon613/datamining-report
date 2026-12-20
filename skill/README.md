@@ -38,3 +38,8 @@ causality or proven mixture synergy.
 - Figures must be embedded in the DOCX/PDF, not merely mentioned by file path.
 - A figure caption must explain the data source, analysis rule, and
   interpretation limit.
+- Figure numbering must be sequential with no duplicates or missing numbers.
+- All generated case-study schematics must be embedded in the final report (not only one representative case), with combination name, shared evidence, outcome/hypothesis label, and interpretation limit.
+- The report build must pass `report/build_report_from_skill.py` (skill-file presence + required-concept validation) before DOCX generation.
+- Korean review DOCX is local-only working material and must not be committed/pushed.
+- Prefer tables for DB structure/record units/extracted scale, identifier mapping, QA/conflict handling, evidence layers, and co-exposure ranking; use text to interpret tables/figures.

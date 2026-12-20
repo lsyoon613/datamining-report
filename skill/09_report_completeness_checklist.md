@@ -170,3 +170,11 @@ The report must contain at least one table for database structure, one for
 standardization/QA, one for evidence layers or filters, and one for candidate
 pairs. It must contain an identity-resolution figure, a clean pathway
 schematic, an evidence-layer matrix, and a representative co-exposure figure.
+
+## Final build rules
+
+- [ ] Figure numbers are sequential (no missing/duplicate numbers).
+- [ ] Every generated case-study schematic is embedded in the DOCX (not only one case).
+- [ ] The report is generated only after `report/build_report_from_skill.py` passes.
+- [ ] Korean review DOCX is local-only and excluded from git commits/pushes.
+- [ ] Any regenerated draft (e.g., Solar test) is compared against this checklist before adoption.
