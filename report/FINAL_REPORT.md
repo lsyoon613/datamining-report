@@ -208,6 +208,74 @@ not establish dose-dependent interaction or clinical synergy. It provides a
 reproducible shortlist for literature review, assay design, and future
 experimental testing.
 
+### 5.1 Exploratory analyses and rejected shortcuts
+
+Several exploratory routes were tested before selecting the final analysis
+design. Direct string matching of names, CAS, CID, ChEMBL ID, InChIKey, and
+SMILES was rejected because source records differed in salts, stereochemistry,
+tautomer representation, and identifier formatting. Structure parsing followed
+by canonical isomeric SMILES generation was therefore used, with InChIKey kept
+for cross-reference QA.
+
+An earlier InChIKey-skeleton registry was useful for constitution-level overlap
+auditing but did not match the final requirement that canonical SMILES define
+analysis identity. The registry was rebuilt using canonical SMILES, increasing
+the final count from the historical 4,709 skeleton groups to 4,990 records.
+
+Pathway membership alone was also tested as a Gene filter. It produced too many
+Genes and was rejected as the sole inclusion criterion. The final primary Gene
+rule requires direct chemical evidence or disease-gene evidence within a
+selected pathway. Membership-only Genes remain in decision tables but are not
+used in primary mechanistic figures. A composite Gene importance score was
+also rejected because binding, disease association, pathway membership, and
+RNA expression are not commensurate measurements; deterministic gates and
+explicit exclusion reasons were preferred.
+
+Finally, treating every SIDER adverse-effect category as mechanistic evidence
+generated 223,299 clinical-only pairs. The final design separates these from
+1,014 primary mechanistic pairs so common labels such as depression or anxiety
+do not dominate target-based discovery.
+
+### 5.2 Individual variability and additional public resources
+
+ClinPGx, LINCS/iLINCS, GEO/Expression Atlas, TCGA/GDC/cBioPortal, and
+ClinicalTrials.gov were retained as secondary context layers rather than pooled
+as equivalent evidence.
+
+The ClinPGx extract contained 133 INCB-related summary records. It can connect
+drug, Gene, variant, phenotype, and evidence level, supporting questions about
+individual response variability. A pharmacokinetic or efficacy annotation is
+not automatically a neurotoxicity association, and population allele frequency
+is not an individual's genotype or risk.
+
+The LINCS extract contained 43 signature records. Perturbation signatures can
+show transcriptional response context or pathway convergence, but they do not
+directly measure Protein activity or clinical adverse events. Cell line, dose,
+time, and assay context must remain attached.
+
+The selected GEO extracts contained 32,552 count rows, 18,131 differential-
+expression rows, and 61 significant-gene rows; Expression Atlas extracts
+contained 7,606 differential-expression rows. These were treated as expression
+context only. Microarray and RNA-seq results were not pooled, and RNA abundance
+was not interpreted as Protein activity.
+
+The selected cBioPortal extracts contained 7 molecular rows and 1 project row
+from a liver-cancer context. They are not primary neurological evidence. The
+ClinicalTrials.gov extract contained 190 rows. Trial registration or completion
+does not establish a positive result; intervention, population, design,
+outcome, results-posted status, and applicability must be checked.
+
+These resources extend the evidence model as follows:
+
+```text
+chemical–Protein/Gene mechanism + pathway/AOP context
+    + clinical adverse-event reports + PGx variation
+    + perturbation/expression context + trial applicability
+```
+
+They are not independent measurements of one outcome and are never pooled
+without preserving their measurement layer.
+
 ## 6. Limitations and research significance
 
 The extracts are incomplete relative to their parent databases, and source
