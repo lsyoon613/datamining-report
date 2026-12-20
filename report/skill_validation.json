@@ -1,0 +1,25 @@
+{
+  "skill_files": [
+    "README.md",
+    "01_report_brief.md",
+    "02_methods_and_identifiers.md",
+    "03_evidence_and_interpretation.md",
+    "04_results_and_figures.md",
+    "05_reproducibility_and_limits.md",
+    "06_visual_report_requirements.md",
+    "07_data_sources_and_references.md",
+    "08_detailed_methods_requirements.md",
+    "09_report_completeness_checklist.md"
+  ],
+  "missing_files": [],
+  "checks": {
+    "database_structure": true,
+    "chemical_standardization": true,
+    "gene_protein": true,
+    "evidence_layers": true,
+    "coexposure": true,
+    "individual_context": true,
+    "visuals": true
+  },
+  "passed": true
+}
