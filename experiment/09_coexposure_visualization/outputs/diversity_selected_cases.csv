@@ -1,0 +1,6 @@
+﻿chemical_a,chemical_b,shared_evidence_types,n_evidence_types,total_shared_features,chemical_a_name,chemical_b_name,hypothesis_class,case_group
+CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21,COc1ccc2c3c1O[C@H]1C(=O)CC[C@@]4(O)[C@@H](C2)N(C)CC[C@]314,shared_clinical_outcome;shared_gene;shared_pathway;shared_protein,4,41,DIAZEPAM,OXYCODONE,multi-layer convergence,known-risk control
+CCC(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1,CNC(C)Cc1ccc2c(c1)OCO2,shared_gene;shared_pathway;shared_protein,3,17,FENTANYL,MDMA,multi-layer convergence,mechanistically complementary
+CCC(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1,COC(=O)[C@H]1[C@@H](OC(=O)c2ccccc2)C[C@@H]2CC[C@H]1N2C,shared_gene;shared_pathway;shared_protein,3,21,FENTANYL,COCAINE,multi-layer convergence,mechanistically complementary
+CC(=O)Oc1ccc2c3c1O[C@H]1[C@@H](OC(C)=O)C=C[C@H]4[C@@H](C2)N(C)CC[C@@]341,COC(=O)C(c1ccccc1)C1CCCCN1,shared_gene;shared_pathway;shared_protein,3,39,HEROIN,METHYLPHENIDATE,multi-layer convergence,mechanistically complementary
+CN1CC[C@]23c4c5ccc(O)c4O[C@H]2[C@@H](O)C=C[C@H]3[C@H]1C5,CNC(C)Cc1ccc2c(c1)OCO2,shared_gene;shared_pathway;shared_protein,3,26,MORPHINE,MDMA,multi-layer convergence,mechanistically complementary

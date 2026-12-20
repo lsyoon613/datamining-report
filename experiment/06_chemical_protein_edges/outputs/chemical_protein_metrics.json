@@ -1,0 +1,9 @@
+{
+  "chembl_mechanism_rows": 395,
+  "chembl_target_ids": 176,
+  "chembl_protein_edges": 1129,
+  "chembl_mapped_chemicals": 1069,
+  "ctd_protein_edges": 462,
+  "ctd_mapped_chemicals": 9,
+  "ctd_uniprot_proteins": 325
+}

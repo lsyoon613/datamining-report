@@ -1,0 +1,18 @@
+{
+  "chemical_registry": {
+    "rows": 4990,
+    "valid_smiles": 4990,
+    "missing_smiles": 0,
+    "invalid_smiles": 0,
+    "changed_smiles": 0,
+    "duplicate_canonical_smiles": 0
+  },
+  "structure_variants": {
+    "rows": 4948,
+    "valid_smiles": 4948,
+    "missing_smiles": 0,
+    "invalid_smiles": 0,
+    "changed_smiles": 0,
+    "duplicate_canonical_smiles": 0
+  }
+}

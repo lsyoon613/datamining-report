@@ -1,0 +1,102 @@
+{
+  "source_entities": 8567,
+  "resolved_entities": 7507,
+  "unresolved_entities": 1060,
+  "entity_resolution_rate": 0.8763,
+  "unique_structures_skeleton": 4990,
+  "unique_stereo_structures": 4948,
+  "identifiers_total": 21329,
+  "identifiers_by_namespace": {
+    "CAS_RN": 3038,
+    "PubChem_CID": 1631,
+    "ChEMBL_ID": 1379,
+    "MeSH_ID": 3967,
+    "STITCH_flat_ID": 1418,
+    "InChI": 4948,
+    "InChIKey": 4948
+  },
+  "resolution_rate_by_source": {
+    "CTD": 0.8313,
+    "ChEMBL": 0.8721,
+    "INCB": 0.9115,
+    "PubChem": 1.0,
+    "SIDER": 0.9916
+  },
+  "resolution_method_counts": {
+    "cas_lookup": 2830,
+    "id_join:PubChem_CID": 1358,
+    "name_lookup": 1227,
+    "id_join:ChEMBL": 1181,
+    "structure_from_source:SMILES": 911
+  },
+  "structures_in_multiple_dbs": 1370,
+  "structure_evidence_by_registry": {
+    "CAS registry lookup": 1914,
+    "identifier join": 1904,
+    "name lookup": 851,
+    "explicit structure in source": 321
+  },
+  "same_name_conflicts": 59,
+  "same_cas_conflicts": 0,
+  "tautomer_normalised_structures": 340,
+  "tautomer_merge_groups": 9,
+  "tautomer_merge_groups_max_mw_spread": 0.0,
+  "tautomer_merge_examples": [
+    {
+      "merge_skeleton": "BOFQWVMAQOTZIW",
+      "n_original_skeletons": 2,
+      "mw_spread": 0.0,
+      "names": "Deferasirox; deferasirox"
+    },
+    {
+      "merge_skeleton": "FDKXTQMXEQVLRF",
+      "n_original_skeletons": 2,
+      "mw_spread": 0.0,
+      "names": "Dacarbazine; dacarbazine"
+    },
+    {
+      "merge_skeleton": "IPOKCKJONYRRHP",
+      "n_original_skeletons": 2,
+      "mw_spread": 0.0,
+      "names": "balsalazide"
+    },
+    {
+      "merge_skeleton": "KVWDHTXUZHCGIO",
+      "n_original_skeletons": 2,
+      "mw_spread": 0.0,
+      "names": "Olanzapine; olanzapine; olanzapine-fluoxetine combination"
+    },
+    {
+      "merge_skeleton": "MNSCVRXKDINXEY",
+      "n_original_skeletons": 2,
+      "mw_spread": 0.0,
+      "names": "Piroxicam; piroxicam"
+    },
+    {
+      "merge_skeleton": "NCEXYHBECQHGNR",
+      "n_original_skeletons": 2,
+      "mw_spread": 0.0,
+      "names": "Sulfasalazine; sulfasalazine"
+    },
+    {
+      "merge_skeleton": "QQBDLJCYGRGAKP",
+      "n_original_skeletons": 2,
+      "mw_spread": 0.0,
+      "names": "olsalazine"
+    },
+    {
+      "merge_skeleton": "QZUDBNBUXVUHMW",
+      "n_original_skeletons": 2,
+      "mw_spread": 0.0,
+      "names": "Clozapine; clozapine"
+    },
+    {
+      "merge_skeleton": "UGAJIDNAJIOOHX",
+      "n_original_skeletons": 2,
+      "mw_spread": 0.0,
+      "names": "Hemin; cobaltiprotoporphyrin; hemin"
+    }
+  ],
+  "median_mw": 319.2385,
+  "median_clogp": 2.4939999999999998
+}

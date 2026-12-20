@@ -1,0 +1,9 @@
+{
+  "unique_ncbi_genes": 3212,
+  "gene_source_rows": 7289,
+  "gene_crosswalk_rows": 3599,
+  "unique_uniprot_proteins": 6487,
+  "protein_human_rows": 6487,
+  "protein_reviewed_rows": 6487,
+  "unmapped_symbol_only_gene_sources": "not promoted to NCBI registry"
+}

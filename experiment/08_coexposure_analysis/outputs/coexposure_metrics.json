@@ -1,0 +1,13 @@
+{
+  "chemicals_in_any_edge": 868,
+  "candidate_pairs": 224313,
+  "primary_mechanistic_pairs": 1014,
+  "clinical_only_pairs": 223299,
+  "evidence_rows": 224767,
+  "pairs_by_evidence_type": {
+    "shared_clinical_outcome": 223697,
+    "shared_protein": 1004,
+    "shared_pathway": 36,
+    "shared_gene": 30
+  }
+}

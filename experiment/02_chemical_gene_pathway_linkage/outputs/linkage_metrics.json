@@ -1,0 +1,17 @@
+{
+  "source_chemical_gene_edges": 770,
+  "chemical_gene_edges": 770,
+  "mapped_edges": 770,
+  "unmatched_mesh_edges": 0,
+  "mapped_registry_compounds": 9,
+  "chemical_genes": 583,
+  "disease_gene_rows": 538,
+  "disease_gene_overlap_rows": 202,
+  "disease_gene_overlap_compounds": 9,
+  "disease_gene_overlap_genes": 65,
+  "pathway_membership_rows": 5981,
+  "pathway_overlap_rows": 1193,
+  "pathway_overlap_compounds": 9,
+  "pathway_overlap_genes": 174,
+  "diseases_with_hits": 7
+}

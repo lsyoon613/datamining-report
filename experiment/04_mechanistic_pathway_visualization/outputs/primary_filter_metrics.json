@@ -1,0 +1,8 @@
+{
+  "all_candidate_pathways": 35,
+  "primary_pathways": 13,
+  "candidate_pathway_genes": 1039,
+  "primary_pathway_genes": 186,
+  "excluded_pathway_genes": 853,
+  "primary_gene_pathway_rows": 337
+}

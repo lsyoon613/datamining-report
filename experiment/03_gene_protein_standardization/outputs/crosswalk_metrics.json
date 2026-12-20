@@ -1,0 +1,9 @@
+{
+  "input_uniprot_accessions": 6487,
+  "official_records_returned": 6487,
+  "mapped_accessions": 6449,
+  "unmapped_accessions": 38,
+  "with_ncbi_gene_xref": 6434,
+  "with_ensembl_xref": 6437,
+  "with_refseq_xref": 6436
+}

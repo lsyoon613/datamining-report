@@ -1,0 +1,18 @@
+{
+  "sider_matching_rows": 5437,
+  "sider_raw_outcome_terms": 61,
+  "mapped_registry_compounds": 748,
+  "outcome_categories": 8,
+  "aop_unique_events": 45,
+  "aop_unique_aops": 58,
+  "category_counts": {
+    "psychosis_hallucination": 1455,
+    "anxiety_panic": 1371,
+    "depression": 1223,
+    "suicidality": 551,
+    "aggression_impulsivity": 303,
+    "cns_depression": 262,
+    "mania": 239,
+    "self_harm": 33
+  }
+}

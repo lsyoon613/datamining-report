@@ -1,0 +1,35 @@
+﻿source_pathway_id,source_pathway_name,compounds,genes,edges
+hsa04668,TNF signaling pathway - Homo sapiens (human),9,28,67
+hsa04726,Serotonergic synapse - Homo sapiens (human),9,15,38
+hsa05022,Pathways of neurodegeneration - multiple diseases - Homo sapiens (human),8,42,96
+hsa04210,Apoptosis - Homo sapiens (human),8,33,70
+hsa05010,Alzheimer disease - Homo sapiens (human),8,33,66
+hsa04020,Calcium signaling pathway - Homo sapiens (human),8,28,38
+hsa04723,Retrograde endocannabinoid signaling - Homo sapiens (human),8,28,52
+hsa05020,Prion disease - Homo sapiens (human),8,25,58
+hsa05014,Amyotrophic lateral sclerosis - Homo sapiens (human),8,24,50
+hsa04620,Toll-like receptor signaling pathway - Homo sapiens (human),8,23,50
+hsa05016,Huntington disease - Homo sapiens (human),8,21,54
+hsa04724,Glutamatergic synapse - Homo sapiens (human),8,19,29
+hsa04725,Cholinergic synapse - Homo sapiens (human),8,17,43
+hsa04728,Dopaminergic synapse - Homo sapiens (human),8,16,39
+hsa05017,Spinocerebellar ataxia - Homo sapiens (human),8,13,22
+hsa04720,Long-term potentiation - Homo sapiens (human),8,12,23
+hsa04621,NOD-like receptor signaling pathway - Homo sapiens (human),7,27,48
+hsa04010,MAPK signaling pathway - Homo sapiens (human),7,25,66
+hsa04722,Neurotrophin signaling pathway - Homo sapiens (human),7,18,47
+hsa05012,Parkinson disease - Homo sapiens (human),7,17,37
+hsa04217,Necroptosis - Homo sapiens (human),7,16,29
+hsa04064,NF-kappa B signaling pathway - Homo sapiens (human),7,13,21
+hsa04140,Autophagy - animal - Homo sapiens (human),6,14,26
+hsa04142,Lysosome biogenesis - Homo sapiens (human),5,12,13
+hsa04137,Mitophagy - animal - Homo sapiens (human),5,8,14
+hsa04216,Ferroptosis - Homo sapiens (human),5,5,6
+hsa04727,GABAergic synapse - Homo sapiens (human),4,25,44
+hsa04721,Synaptic vesicle cycle - Homo sapiens (human),4,9,10
+hsa04141,Protein processing in endoplasmic reticulum - Homo sapiens (human),4,7,17
+hsa04730,Long-term depression - Homo sapiens (human),4,6,11
+hsa00480,Glutathione metabolism - Homo sapiens (human),3,4,5
+hsa03050,Proteasome - Homo sapiens (human),2,2,2
+hsa00190,Oxidative phosphorylation - Homo sapiens (human),1,1,1
+hsa04120,Ubiquitin mediated proteolysis - Homo sapiens (human),1,1,1

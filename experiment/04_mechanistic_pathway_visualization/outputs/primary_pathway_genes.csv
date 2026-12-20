@@ -1,0 +1,338 @@
+﻿source_pathway_id,pathway_name,ncbi_gene_id,gene_symbol,pathway_membership_count,direct_chemical_evidence,disease_gene_evidence,include_primary,decision_reason
+hsa04210,Apoptosis,10018,BCL2L11,1,True,False,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,107,ADCY1,5,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,107,ADCY1,5,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,107,ADCY1,5,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,107,ADCY1,5,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,107,ADCY1,5,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,1075,CTSC,1,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,108,ADCY2,4,True,True,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,108,ADCY2,4,True,True,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,108,ADCY2,4,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,108,ADCY2,4,True,True,True,direct_chemical_gene_evidence
+hsa04721,Synaptic vesicle cycle,10814,CPLX2,1,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,10815,CPLX1,1,False,True,True,disease_gene_in_selected_pathway
+hsa04724,Glutamatergic synapse,111,ADCY5,5,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,111,ADCY5,5,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,111,ADCY5,5,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,111,ADCY5,5,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,111,ADCY5,5,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,112,ADCY6,3,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,112,ADCY6,3,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,112,ADCY6,3,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,113,ADCY7,4,False,True,True,disease_gene_in_selected_pathway
+hsa04725,Cholinergic synapse,113,ADCY7,4,False,True,True,disease_gene_in_selected_pathway
+hsa04727,GABAergic synapse,113,ADCY7,4,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,113,ADCY7,4,False,True,True,disease_gene_in_selected_pathway
+hsa04725,Cholinergic synapse,1139,CHRNA7,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,1139,CHRNA7,2,False,True,True,disease_gene_in_selected_pathway
+hsa04720,Long-term potentiation,114,ADCY8,5,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,114,ADCY8,5,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,114,ADCY8,5,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,114,ADCY8,5,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,114,ADCY8,5,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,1141,CHRNB2,1,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,1173,AP2M1,1,True,False,True,direct_chemical_gene_evidence
+hsa04721,Synaptic vesicle cycle,1175,AP2S1,1,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,1312,COMT,1,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,135,ADORA2A,1,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,136,ADORA2B,1,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,1385,CREB1,2,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,1385,CREB1,2,True,False,True,direct_chemical_gene_evidence
+hsa04730,Long-term depression,1392,CRH,1,True,True,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,1432,MAPK14,2,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,1432,MAPK14,2,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,1435,CSF1,1,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,147,ADRA1B,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,1514,CTSL,1,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,153,ADRB1,1,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,1557,CYP2C19,1,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,1559,CYP2C9,1,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,1565,CYP2D6,1,True,True,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,157,GRK3,1,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,163,AP2B1,1,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,1644,DDC,2,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,1644,DDC,2,False,True,True,disease_gene_in_selected_pathway
+hsa04727,GABAergic synapse,18,ABAT,1,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,1812,DRD1,2,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,1812,DRD1,2,True,True,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,1813,DRD2,1,True,True,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,1814,DRD3,1,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,1815,DRD4,1,True,True,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,1816,DRD5,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,1816,DRD5,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,1909,EDNRA,1,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,1910,EDNRB,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,1965,EIF2S1,1,True,True,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,2066,ERBB4,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,2066,ERBB4,2,False,True,True,disease_gene_in_selected_pathway
+hsa04725,Cholinergic synapse,207,AKT1,4,True,True,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,207,AKT1,4,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,207,AKT1,4,True,True,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,207,AKT1,4,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,2081,ERN1,1,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,2185,PTK2B,1,False,True,True,disease_gene_in_selected_pathway
+hsa00480,Glutathione metabolism,221357,GSTA5,1,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,2247,FGF2,2,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,2247,FGF2,2,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,2260,FGFR1,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,2260,FGFR1,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,2263,FGFR2,2,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,2263,FGFR2,2,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,22941,SHANK2,1,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,22999,RIMS1,1,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,23025,UNC13A,1,False,True,True,disease_gene_in_selected_pathway
+hsa04725,Cholinergic synapse,2353,FOS,4,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,2353,FOS,4,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,2353,FOS,4,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,2353,FOS,4,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2550,GABBR1,1,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2554,GABRA1,1,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2555,GABRA2,1,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2556,GABRA3,1,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2557,GABRA4,1,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2558,GABRA5,1,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2559,GABRA6,1,True,True,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,2560,GABRB1,2,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2560,GABRB1,2,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,2561,GABRB2,2,True,True,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2561,GABRB2,2,True,True,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,2562,GABRB3,2,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2562,GABRB3,2,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2563,GABRD,1,True,True,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2566,GABRG2,1,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2569,GABRR1,1,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2571,GAD1,1,True,True,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,2572,GAD2,1,True,True,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,2668,GDNF,2,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,2668,GDNF,2,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,27113,BBC3,1,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,2898,GRIK2,1,True,True,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,2899,GRIK3,1,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,2901,GRIK5,1,False,True,True,disease_gene_in_selected_pathway
+hsa04720,Long-term potentiation,2903,GRIN2A,4,True,True,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,2903,GRIN2A,4,True,True,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,2903,GRIN2A,4,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,2903,GRIN2A,4,True,True,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,2904,GRIN2B,4,True,True,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,2904,GRIN2B,4,True,True,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,2904,GRIN2B,4,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,2904,GRIN2B,4,True,True,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,2906,GRIN2D,3,False,True,True,disease_gene_in_selected_pathway
+hsa04724,Glutamatergic synapse,2906,GRIN2D,3,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,2906,GRIN2D,3,False,True,True,disease_gene_in_selected_pathway
+hsa04720,Long-term potentiation,2911,GRM1,4,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,2911,GRM1,4,True,False,True,direct_chemical_gene_evidence
+hsa04730,Long-term depression,2911,GRM1,4,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,2911,GRM1,4,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,2912,GRM2,1,False,True,True,disease_gene_in_selected_pathway
+hsa04724,Glutamatergic synapse,2913,GRM3,1,True,True,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,2915,GRM5,3,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,2915,GRM5,3,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,2915,GRM5,3,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,2931,GSK3A,1,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,2932,GSK3B,1,False,True,True,disease_gene_in_selected_pathway
+hsa00480,Glutathione metabolism,2936,GSR,1,True,True,True,direct_chemical_gene_evidence
+hsa00480,Glutathione metabolism,2940,GSTA3,1,True,False,True,direct_chemical_gene_evidence
+hsa00480,Glutathione metabolism,2941,GSTA4,1,False,True,True,disease_gene_in_selected_pathway
+hsa00480,Glutathione metabolism,2944,GSTM1,1,False,True,True,disease_gene_in_selected_pathway
+hsa00480,Glutathione metabolism,2950,GSTP1,1,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,3082,HGF,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,3082,HGF,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,3269,HRH1,1,False,True,True,disease_gene_in_selected_pathway
+hsa04210,Apoptosis,330,BIRC3,1,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,3303,HSPA1A,1,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,3356,HTR2A,2,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,3356,HTR2A,2,True,True,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,3360,HTR4,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,3360,HTR4,2,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,3362,HTR6,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,3362,HTR6,2,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,3363,HTR7,2,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,3363,HTR7,2,True,True,True,direct_chemical_gene_evidence
+hsa04730,Long-term depression,3479,IGF1,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,3479,IGF1,2,False,True,True,disease_gene_in_selected_pathway
+hsa04730,Long-term depression,3480,IGF1R,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,3480,IGF1R,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,3481,IGF2,1,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,351,APP,1,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,355,FAS,2,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,355,FAS,2,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,3552,IL1A,1,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,3553,IL1B,1,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,356,FASLG,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,356,FASLG,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,3630,INS,1,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,3643,INSR,1,False,True,True,disease_gene_in_selected_pathway
+hsa04720,Long-term potentiation,3708,ITPR1,8,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,3708,ITPR1,8,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,3708,ITPR1,8,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,3708,ITPR1,8,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,3708,ITPR1,8,True,False,True,direct_chemical_gene_evidence
+hsa04730,Long-term depression,3708,ITPR1,8,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,3708,ITPR1,8,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,3708,ITPR1,8,True,False,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,3709,ITPR2,8,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,3709,ITPR2,8,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,3709,ITPR2,8,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,3709,ITPR2,8,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,3709,ITPR2,8,True,False,True,direct_chemical_gene_evidence
+hsa04730,Long-term depression,3709,ITPR2,8,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,3709,ITPR2,8,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,3709,ITPR2,8,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,3725,JUN,2,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,3725,JUN,2,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,3761,KCNJ4,1,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,3791,KDR,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,3791,KDR,2,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,409,ARRB2,2,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,409,ARRB2,2,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,4128,MAOA,2,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,4128,MAOA,2,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,4129,MAOB,2,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,4129,MAOB,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,4137,MAPT,1,False,True,True,disease_gene_in_selected_pathway
+hsa04210,Apoptosis,4217,MAP3K5,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,4217,MAP3K5,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,4233,MET,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,4233,MET,2,False,True,True,disease_gene_in_selected_pathway
+hsa04725,Cholinergic synapse,43,ACHE,1,True,True,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,468,ATF4,5,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,468,ATF4,5,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,468,ATF4,5,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,468,ATF4,5,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,468,ATF4,5,True,False,True,direct_chemical_gene_evidence
+hsa00190,Oxidative phosphorylation,4729,NDUFV2,1,False,True,True,disease_gene_in_selected_pathway
+hsa04210,Apoptosis,4790,NFKB1,2,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,4790,NFKB1,2,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,4792,NFKBIA,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,4803,NGF,3,True,True,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,4803,NGF,3,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,4803,NGF,3,True,True,True,direct_chemical_gene_evidence
+hsa04730,Long-term depression,4842,NOS1,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,4842,NOS1,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,4843,NOS2,1,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,4846,NOS3,1,False,True,True,disease_gene_in_selected_pathway
+hsa04210,Apoptosis,4914,NTRK1,3,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,4914,NTRK1,3,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,4914,NTRK1,3,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,4915,NTRK2,2,True,True,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,4915,NTRK2,2,True,True,True,direct_chemical_gene_evidence
+hsa00480,Glutathione metabolism,4953,ODC1,1,True,False,True,direct_chemical_gene_evidence
+hsa00190,Oxidative phosphorylation,498,ATP5F1A,1,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,5027,P2RX7,1,False,True,True,disease_gene_in_selected_pathway
+hsa04724,Glutamatergic synapse,5321,PLA2G4A,4,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,5321,PLA2G4A,4,False,True,True,disease_gene_in_selected_pathway
+hsa04730,Long-term depression,5321,PLA2G4A,4,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,5321,PLA2G4A,4,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,5336,PLCG2,1,False,True,True,disease_gene_in_selected_pathway
+hsa04724,Glutamatergic synapse,5338,PLD2,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,5414,SEPTIN4,1,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,54407,SLC38A2,2,False,True,True,disease_gene_in_selected_pathway
+hsa04727,GABAergic synapse,54407,SLC38A2,2,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,552,AVPR1A,1,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,55879,GABRQ,1,True,False,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,5594,MAPK1,7,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,5594,MAPK1,7,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,5594,MAPK1,7,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,5594,MAPK1,7,True,False,True,direct_chemical_gene_evidence
+hsa04730,Long-term depression,5594,MAPK1,7,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,5594,MAPK1,7,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,5594,MAPK1,7,True,False,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,5595,MAPK3,7,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,5595,MAPK3,7,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,5595,MAPK3,7,True,False,True,direct_chemical_gene_evidence
+hsa04726,Serotonergic synapse,5595,MAPK3,7,True,False,True,direct_chemical_gene_evidence
+hsa04730,Long-term depression,5595,MAPK3,7,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,5595,MAPK3,7,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,5595,MAPK3,7,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,5599,MAPK8,3,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,5599,MAPK8,3,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,5599,MAPK8,3,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,57172,CAMK1G,1,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,5743,PTGS2,1,False,True,True,disease_gene_in_selected_pathway
+hsa04727,GABAergic synapse,57468,SLC12A5,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,578,BAK1,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,581,BAX,1,True,True,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,596,BCL2,2,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,596,BCL2,2,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,597,BCL2A1,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,5970,RELA,2,True,False,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,5970,RELA,2,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,598,BCL2L1,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,60,ACTB,1,True,False,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,6196,RPS6KA2,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,6196,RPS6KA2,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,627,BDNF,1,True,True,True,direct_chemical_gene_evidence
+hsa00190,Oxidative phosphorylation,64077,LHPP,1,True,False,True,direct_chemical_gene_evidence
+hsa04721,Synaptic vesicle cycle,6506,SLC1A2,2,False,True,True,disease_gene_in_selected_pathway
+hsa04724,Glutamatergic synapse,6506,SLC1A2,2,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,6507,SLC1A3,2,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,6507,SLC1A3,2,True,False,True,direct_chemical_gene_evidence
+hsa04721,Synaptic vesicle cycle,6529,SLC6A1,2,False,True,True,disease_gene_in_selected_pathway
+hsa04727,GABAergic synapse,6529,SLC6A1,2,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,6531,SLC6A3,2,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,6531,SLC6A3,2,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,6532,SLC6A4,2,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,6532,SLC6A4,2,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,6538,SLC6A11,2,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,6538,SLC6A11,2,True,False,True,direct_chemical_gene_evidence
+hsa04721,Synaptic vesicle cycle,6539,SLC6A12,2,True,False,True,direct_chemical_gene_evidence
+hsa04727,GABAergic synapse,6539,SLC6A12,2,True,False,True,direct_chemical_gene_evidence
+hsa04721,Synaptic vesicle cycle,6571,SLC18A2,3,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,6571,SLC18A2,3,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,6571,SLC18A2,3,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,6616,SNAP25,1,True,True,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,6789,STK4,1,False,True,True,disease_gene_in_selected_pathway
+hsa04721,Synaptic vesicle cycle,6812,STXBP1,1,True,False,True,direct_chemical_gene_evidence
+hsa04721,Synaptic vesicle cycle,6857,SYT1,1,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,6869,TACR1,1,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,7040,TGFB1,1,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,7043,TGFB3,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,71,ACTG1,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,7124,TNF,2,True,True,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,7124,TNF,2,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,7132,TNFRSF1A,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,7132,TNFRSF1A,2,False,True,True,disease_gene_in_selected_pathway
+hsa04210,Apoptosis,7157,TP53,2,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,7157,TP53,2,False,True,True,disease_gene_in_selected_pathway
+hsa04210,Apoptosis,7185,TRAF1,1,False,True,True,disease_gene_in_selected_pathway
+hsa04210,Apoptosis,7277,TUBA4A,1,False,True,True,disease_gene_in_selected_pathway
+hsa04720,Long-term potentiation,775,CACNA1C,8,False,True,True,disease_gene_in_selected_pathway
+hsa04724,Glutamatergic synapse,775,CACNA1C,8,False,True,True,disease_gene_in_selected_pathway
+hsa04725,Cholinergic synapse,775,CACNA1C,8,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,775,CACNA1C,8,False,True,True,disease_gene_in_selected_pathway
+hsa04727,GABAergic synapse,775,CACNA1C,8,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,775,CACNA1C,8,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,775,CACNA1C,8,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,775,CACNA1C,8,False,True,True,disease_gene_in_selected_pathway
+hsa04724,Glutamatergic synapse,776,CACNA1D,7,False,True,True,disease_gene_in_selected_pathway
+hsa04725,Cholinergic synapse,776,CACNA1D,7,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,776,CACNA1D,7,False,True,True,disease_gene_in_selected_pathway
+hsa04727,GABAergic synapse,776,CACNA1D,7,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,776,CACNA1D,7,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,776,CACNA1D,7,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,776,CACNA1D,7,False,True,True,disease_gene_in_selected_pathway
+hsa04010,MAPK signaling pathway,777,CACNA1E,2,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,777,CACNA1E,2,True,False,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,801,CALM1,3,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,801,CALM1,3,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,801,CALM1,3,False,True,True,disease_gene_in_selected_pathway
+hsa04720,Long-term potentiation,815,CAMK2A,4,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,815,CAMK2A,4,True,False,True,direct_chemical_gene_evidence
+hsa04728,Dopaminergic synapse,815,CAMK2A,4,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,815,CAMK2A,4,True,False,True,direct_chemical_gene_evidence
+hsa04720,Long-term potentiation,816,CAMK2B,4,False,True,True,disease_gene_in_selected_pathway
+hsa04725,Cholinergic synapse,816,CAMK2B,4,False,True,True,disease_gene_in_selected_pathway
+hsa04728,Dopaminergic synapse,816,CAMK2B,4,False,True,True,disease_gene_in_selected_pathway
+hsa04020,Calcium signaling pathway,816,CAMK2B,4,False,True,True,disease_gene_in_selected_pathway
+hsa04726,Serotonergic synapse,836,CASP3,3,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,836,CASP3,3,True,True,True,direct_chemical_gene_evidence
+hsa04010,MAPK signaling pathway,836,CASP3,3,True,True,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,841,CASP8,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,842,CASP9,1,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,887,CCKBR,1,True,False,True,direct_chemical_gene_evidence
+hsa04725,Cholinergic synapse,8973,CHRNA6,1,True,False,True,direct_chemical_gene_evidence
+hsa04210,Apoptosis,9131,AIFM1,1,True,False,True,direct_chemical_gene_evidence
+hsa04724,Glutamatergic synapse,9456,HOMER1,1,True,False,True,direct_chemical_gene_evidence
+hsa04020,Calcium signaling pathway,952,CD38,1,True,False,True,direct_chemical_gene_evidence

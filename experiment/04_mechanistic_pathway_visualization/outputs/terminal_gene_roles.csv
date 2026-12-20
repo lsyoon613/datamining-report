@@ -1,0 +1,961 @@
+﻿source_pathway_id,pathway_name,kegg_gene_id,kegg_gene_name,ko_annotation,ec_number
+hsa04720,Long-term potentiation,107,ADCY1,K08041,4.6.1.1
+hsa04720,Long-term potentiation,114,ADCY8,K08048,4.6.1.1
+hsa04720,Long-term potentiation,1387,CREBBP,K04498,2.3.1.48
+hsa04720,Long-term potentiation,163688,CALML6,K02183,
+hsa04720,Long-term potentiation,2033,EP300,K04498,2.3.1.48
+hsa04720,Long-term potentiation,23236,PLCB1,K05858,3.1.4.11
+hsa04720,Long-term potentiation,27330,RPS6KA6,K04373,2.7.11.1
+hsa04720,Long-term potentiation,2776,GNAQ,K04634,
+hsa04720,Long-term potentiation,2890,GRIA1,K05197,
+hsa04720,Long-term potentiation,2891,GRIA2,K05198,
+hsa04720,Long-term potentiation,2902,GRIN1,K05208,
+hsa04720,Long-term potentiation,2903,GRIN2A,K05209,
+hsa04720,Long-term potentiation,2904,GRIN2B,K05210,
+hsa04720,Long-term potentiation,2905,GRIN2C,K05211,
+hsa04720,Long-term potentiation,2906,GRIN2D,K05212,
+hsa04720,Long-term potentiation,2911,GRM1,K04603,
+hsa04720,Long-term potentiation,2915,GRM5,K04604,
+hsa04720,Long-term potentiation,3265,HRAS,K02833,
+hsa04720,Long-term potentiation,369,ARAF,K08845,2.7.11.1
+hsa04720,Long-term potentiation,3708,ITPR1,K04958,
+hsa04720,Long-term potentiation,3709,ITPR2,K04959,
+hsa04720,Long-term potentiation,3710,ITPR3,K04960,
+hsa04720,Long-term potentiation,3845,KRAS,K07827,
+hsa04720,Long-term potentiation,468,ATF4,K04374,
+hsa04720,Long-term potentiation,4893,NRAS,K07828,
+hsa04720,Long-term potentiation,51806,CALML5,K02183,
+hsa04720,Long-term potentiation,5330,PLCB2,K05858,3.1.4.11
+hsa04720,Long-term potentiation,5331,PLCB3,K05858,3.1.4.11
+hsa04720,Long-term potentiation,5332,PLCB4,K05858,3.1.4.11
+hsa04720,Long-term potentiation,5499,PPP1CA,K06269,3.1.3.16
+hsa04720,Long-term potentiation,5500,PPP1CB,K06269,3.1.3.16
+hsa04720,Long-term potentiation,5501,PPP1CC,K06269,3.1.3.16
+hsa04720,Long-term potentiation,5502,PPP1R1A,K08050,
+hsa04720,Long-term potentiation,5530,PPP3CA,K04348,3.1.3.16
+hsa04720,Long-term potentiation,5532,PPP3CB,K04348,3.1.3.16
+hsa04720,Long-term potentiation,5533,PPP3CC,K04348,3.1.3.16
+hsa04720,Long-term potentiation,5534,PPP3R1,K06268,
+hsa04720,Long-term potentiation,5535,PPP3R2,K06268,
+hsa04720,Long-term potentiation,5566,PRKACA,K04345,2.7.11.11
+hsa04720,Long-term potentiation,5567,PRKACB,K04345,2.7.11.11
+hsa04720,Long-term potentiation,5568,PRKACG,K04345,2.7.11.11
+hsa04720,Long-term potentiation,5578,PRKCA,K02677,2.7.11.13
+hsa04720,Long-term potentiation,5579,PRKCB,K19662,2.7.11.13
+hsa04720,Long-term potentiation,5582,PRKCG,K19663,2.7.11.13
+hsa04720,Long-term potentiation,5594,MAPK1,K04371,2.7.11.24
+hsa04720,Long-term potentiation,5595,MAPK3,K04371,2.7.11.24
+hsa04720,Long-term potentiation,5604,MAP2K1,K04368,2.7.12.2
+hsa04720,Long-term potentiation,5605,MAP2K2,K04369,2.7.12.2
+hsa04720,Long-term potentiation,5894,RAF1,K04366,2.7.11.1
+hsa04720,Long-term potentiation,5906,RAP1A,K04353,
+hsa04720,Long-term potentiation,5908,RAP1B,K07836,
+hsa04720,Long-term potentiation,6195,RPS6KA1,K04373,2.7.11.1
+hsa04720,Long-term potentiation,6196,RPS6KA2,K04373,2.7.11.1
+hsa04720,Long-term potentiation,6197,RPS6KA3,K04373,2.7.11.1
+hsa04720,Long-term potentiation,673,BRAF,K04365,2.7.11.1
+hsa04720,Long-term potentiation,775,CACNA1C,K04850,
+hsa04720,Long-term potentiation,801,CALM1,K02183,
+hsa04720,Long-term potentiation,805,CALM2,K02183,
+hsa04720,Long-term potentiation,808,CALM3,K02183,
+hsa04720,Long-term potentiation,810,CALML3,K02183,
+hsa04720,Long-term potentiation,814,CAMK4,K05869,2.7.11.17
+hsa04720,Long-term potentiation,815,CAMK2A,K04515,2.7.11.17
+hsa04720,Long-term potentiation,816,CAMK2B,K04515,2.7.11.17
+hsa04720,Long-term potentiation,817,CAMK2D,K04515,2.7.11.17
+hsa04720,Long-term potentiation,818,CAMK2G,K04515,2.7.11.17
+hsa04720,Long-term potentiation,91860,CALML4,K02183,
+hsa04721,Synaptic vesicle cycle,10312,TCIRG1,K02154,
+hsa04721,Synaptic vesicle cycle,10497,UNC13B,K15293,
+hsa04721,Synaptic vesicle cycle,10814,CPLX2,K15294,
+hsa04721,Synaptic vesicle cycle,10815,CPLX1,K15294,
+hsa04721,Synaptic vesicle cycle,112755,STX1B,K08486,
+hsa04721,Synaptic vesicle cycle,1173,AP2M1,K11826,
+hsa04721,Synaptic vesicle cycle,1175,AP2S1,K11827,
+hsa04721,Synaptic vesicle cycle,1211,CLTA,K04644,
+hsa04721,Synaptic vesicle cycle,1212,CLTB,K04645,
+hsa04721,Synaptic vesicle cycle,1213,CLTC,K04646,
+hsa04721,Synaptic vesicle cycle,127124,ATP6V1G3,K02152,
+hsa04721,Synaptic vesicle cycle,140679,SLC32A1,K15015,
+hsa04721,Synaptic vesicle cycle,155066,ATP6V0E2,K02153,
+hsa04721,Synaptic vesicle cycle,160,AP2A1,K11824,
+hsa04721,Synaptic vesicle cycle,161,AP2A2,K11824,
+hsa04721,Synaptic vesicle cycle,163,AP2B1,K11825,
+hsa04721,Synaptic vesicle cycle,1759,DNM1,K01528,3.6.5.5
+hsa04721,Synaptic vesicle cycle,1785,DNM2,K23484,
+hsa04721,Synaptic vesicle cycle,2054,STX2,K08486,
+hsa04721,Synaptic vesicle cycle,22999,RIMS1,K15291,
+hsa04721,Synaptic vesicle cycle,23025,UNC13A,K15293,
+hsa04721,Synaptic vesicle cycle,23545,ATP6V0A2,K02154,
+hsa04721,Synaptic vesicle cycle,245972,ATP6V0D2,K02146,
+hsa04721,Synaptic vesicle cycle,245973,ATP6V1C2,K02148,
+hsa04721,Synaptic vesicle cycle,246213,SLC17A8,K12302,
+hsa04721,Synaptic vesicle cycle,26052,DNM3,K01528,3.6.5.5
+hsa04721,Synaptic vesicle cycle,339302,CPLX4,K15295,
+hsa04721,Synaptic vesicle cycle,440279,UNC13C,K15293,
+hsa04721,Synaptic vesicle cycle,4905,NSF,K06027,3.6.4.6
+hsa04721,Synaptic vesicle cycle,50617,ATP6V0A4,K02154,
+hsa04721,Synaptic vesicle cycle,51382,ATP6V1D,K02149,
+hsa04721,Synaptic vesicle cycle,51606,ATP6V1H,K02144,
+hsa04721,Synaptic vesicle cycle,523,ATP6V1A,K02145,7.1.2.2
+hsa04721,Synaptic vesicle cycle,525,ATP6V1B1,K02147,
+hsa04721,Synaptic vesicle cycle,526,ATP6V1B2,K02147,
+hsa04721,Synaptic vesicle cycle,527,ATP6V0C,K02155,
+hsa04721,Synaptic vesicle cycle,528,ATP6V1C1,K02148,
+hsa04721,Synaptic vesicle cycle,529,ATP6V1E1,K02150,
+hsa04721,Synaptic vesicle cycle,533,ATP6V0B,K03661,
+hsa04721,Synaptic vesicle cycle,534,ATP6V1G2,K02152,
+hsa04721,Synaptic vesicle cycle,535,ATP6V0A1,K02154,
+hsa04721,Synaptic vesicle cycle,57030,SLC17A7,K12302,
+hsa04721,Synaptic vesicle cycle,57084,SLC17A6,K12302,
+hsa04721,Synaptic vesicle cycle,5864,RAB3A,K07882,
+hsa04721,Synaptic vesicle cycle,594855,CPLX3,K15295,
+hsa04721,Synaptic vesicle cycle,6505,SLC1A1,K05612,
+hsa04721,Synaptic vesicle cycle,6506,SLC1A2,K05613,
+hsa04721,Synaptic vesicle cycle,6507,SLC1A3,K05614,
+hsa04721,Synaptic vesicle cycle,6511,SLC1A6,K05617,
+hsa04721,Synaptic vesicle cycle,6512,SLC1A7,K05618,
+hsa04721,Synaptic vesicle cycle,6529,SLC6A1,K05034,
+hsa04721,Synaptic vesicle cycle,6530,SLC6A2,K05035,
+hsa04721,Synaptic vesicle cycle,6531,SLC6A3,K05036,
+hsa04721,Synaptic vesicle cycle,6532,SLC6A4,K05037,
+hsa04721,Synaptic vesicle cycle,6534,SLC6A7,K05040,
+hsa04721,Synaptic vesicle cycle,6536,SLC6A9,K05038,
+hsa04721,Synaptic vesicle cycle,6538,SLC6A11,K05044,
+hsa04721,Synaptic vesicle cycle,6539,SLC6A12,K05045,
+hsa04721,Synaptic vesicle cycle,6540,SLC6A13,K05046,
+hsa04721,Synaptic vesicle cycle,6570,SLC18A1,K08155,
+hsa04721,Synaptic vesicle cycle,6571,SLC18A2,K08155,
+hsa04721,Synaptic vesicle cycle,6572,SLC18A3,K14636,
+hsa04721,Synaptic vesicle cycle,6616,SNAP25,K18211,
+hsa04721,Synaptic vesicle cycle,6804,STX1A,K04560,
+hsa04721,Synaptic vesicle cycle,6809,STX3,K08486,
+hsa04721,Synaptic vesicle cycle,6812,STXBP1,K15292,
+hsa04721,Synaptic vesicle cycle,6844,VAMP2,K13504,
+hsa04721,Synaptic vesicle cycle,6857,SYT1,K15290,
+hsa04721,Synaptic vesicle cycle,773,CACNA1A,K04344,
+hsa04721,Synaptic vesicle cycle,774,CACNA1B,K04849,
+hsa04721,Synaptic vesicle cycle,8218,CLTCL1,K04646,
+hsa04721,Synaptic vesicle cycle,8775,NAPA,K15296,
+hsa04721,Synaptic vesicle cycle,8992,ATP6V0E1,K02153,
+hsa04721,Synaptic vesicle cycle,90423,ATP6V1E2,K02150,
+hsa04721,Synaptic vesicle cycle,9114,ATP6V0D1,K02146,
+hsa04721,Synaptic vesicle cycle,9152,SLC6A5,K05038,
+hsa04721,Synaptic vesicle cycle,9296,ATP6V1F,K02151,
+hsa04721,Synaptic vesicle cycle,9550,ATP6V1G1,K02152,
+hsa04724,Glutamatergic synapse,10681,GNB5,K04539,
+hsa04724,Glutamatergic synapse,107,ADCY1,K08041,4.6.1.1
+hsa04724,Glutamatergic synapse,108,ADCY2,K08042,4.6.1.1
+hsa04724,Glutamatergic synapse,109,ADCY3,K08043,4.6.1.1
+hsa04724,Glutamatergic synapse,10991,SLC38A3,K13576,
+hsa04724,Glutamatergic synapse,111,ADCY5,K08045,4.6.1.1
+hsa04724,Glutamatergic synapse,112,ADCY6,K08046,4.6.1.1
+hsa04724,Glutamatergic synapse,113,ADCY7,K08047,4.6.1.1
+hsa04724,Glutamatergic synapse,114,ADCY8,K08048,4.6.1.1
+hsa04724,Glutamatergic synapse,115,ADCY9,K08049,4.6.1.1
+hsa04724,Glutamatergic synapse,116443,GRIN3A,K05213,
+hsa04724,Glutamatergic synapse,116444,GRIN3B,K05214,
+hsa04724,Glutamatergic synapse,123745,PLA2G4E,K16342,3.1.1.4
+hsa04724,Glutamatergic synapse,156,GRK2,K00910,2.7.11.15
+hsa04724,Glutamatergic synapse,157,GRK3,K00910,2.7.11.15
+hsa04724,Glutamatergic synapse,1742,DLG4,K11828,
+hsa04724,Glutamatergic synapse,196883,ADCY4,K08044,4.6.1.1
+hsa04724,Glutamatergic synapse,22941,SHANK2,K15009,
+hsa04724,Glutamatergic synapse,23154,NCDN,K27819,
+hsa04724,Glutamatergic synapse,23236,PLCB1,K05858,3.1.4.11
+hsa04724,Glutamatergic synapse,246213,SLC17A8,K12302,
+hsa04724,Glutamatergic synapse,255189,PLA2G4F,K16342,3.1.1.4
+hsa04724,Glutamatergic synapse,27165,GLS2,K01425,3.5.1.2
+hsa04724,Glutamatergic synapse,2744,GLS,K01425,3.5.1.2
+hsa04724,Glutamatergic synapse,2752,GLUL,K01915,6.3.1.2
+hsa04724,Glutamatergic synapse,2770,GNAI1,K04630,
+hsa04724,Glutamatergic synapse,2771,GNAI2,K04630,
+hsa04724,Glutamatergic synapse,2773,GNAI3,K04630,
+hsa04724,Glutamatergic synapse,2775,GNAO1,K04534,
+hsa04724,Glutamatergic synapse,2776,GNAQ,K04634,
+hsa04724,Glutamatergic synapse,2778,GNAS,K04632,
+hsa04724,Glutamatergic synapse,2782,GNB1,K04536,
+hsa04724,Glutamatergic synapse,2783,GNB2,K04537,
+hsa04724,Glutamatergic synapse,2784,GNB3,K07825,
+hsa04724,Glutamatergic synapse,2785,GNG3,K04540,
+hsa04724,Glutamatergic synapse,2786,GNG4,K04541,
+hsa04724,Glutamatergic synapse,2787,GNG5,K04542,
+hsa04724,Glutamatergic synapse,2788,GNG7,K04543,
+hsa04724,Glutamatergic synapse,2790,GNG10,K04545,
+hsa04724,Glutamatergic synapse,2791,GNG11,K04546,
+hsa04724,Glutamatergic synapse,2792,GNGT1,K04548,
+hsa04724,Glutamatergic synapse,2793,GNGT2,K04549,
+hsa04724,Glutamatergic synapse,283748,PLA2G4D,K16342,3.1.1.4
+hsa04724,Glutamatergic synapse,2890,GRIA1,K05197,
+hsa04724,Glutamatergic synapse,2891,GRIA2,K05198,
+hsa04724,Glutamatergic synapse,2892,GRIA3,K05199,
+hsa04724,Glutamatergic synapse,2893,GRIA4,K05200,
+hsa04724,Glutamatergic synapse,2897,GRIK1,K05201,
+hsa04724,Glutamatergic synapse,2898,GRIK2,K05202,
+hsa04724,Glutamatergic synapse,2899,GRIK3,K05203,
+hsa04724,Glutamatergic synapse,2900,GRIK4,K05204,
+hsa04724,Glutamatergic synapse,2901,GRIK5,K05205,
+hsa04724,Glutamatergic synapse,2902,GRIN1,K05208,
+hsa04724,Glutamatergic synapse,2903,GRIN2A,K05209,
+hsa04724,Glutamatergic synapse,2904,GRIN2B,K05210,
+hsa04724,Glutamatergic synapse,2905,GRIN2C,K05211,
+hsa04724,Glutamatergic synapse,2906,GRIN2D,K05212,
+hsa04724,Glutamatergic synapse,2911,GRM1,K04603,
+hsa04724,Glutamatergic synapse,2912,GRM2,K04605,
+hsa04724,Glutamatergic synapse,2913,GRM3,K04606,
+hsa04724,Glutamatergic synapse,2914,GRM4,K04607,
+hsa04724,Glutamatergic synapse,2915,GRM5,K04604,
+hsa04724,Glutamatergic synapse,2916,GRM6,K04608,
+hsa04724,Glutamatergic synapse,2917,GRM7,K04609,
+hsa04724,Glutamatergic synapse,2918,GRM8,K04610,
+hsa04724,Glutamatergic synapse,3708,ITPR1,K04958,
+hsa04724,Glutamatergic synapse,3709,ITPR2,K04959,
+hsa04724,Glutamatergic synapse,3710,ITPR3,K04960,
+hsa04724,Glutamatergic synapse,3760,KCNJ3,K04997,
+hsa04724,Glutamatergic synapse,50944,SHANK1,K15009,
+hsa04724,Glutamatergic synapse,51764,GNG13,K04547,
+hsa04724,Glutamatergic synapse,5321,PLA2G4A,K16342,3.1.1.4
+hsa04724,Glutamatergic synapse,5330,PLCB2,K05858,3.1.4.11
+hsa04724,Glutamatergic synapse,5331,PLCB3,K05858,3.1.4.11
+hsa04724,Glutamatergic synapse,5332,PLCB4,K05858,3.1.4.11
+hsa04724,Glutamatergic synapse,5337,PLD1,K01115,3.1.4.4
+hsa04724,Glutamatergic synapse,5338,PLD2,K01115,3.1.4.4
+hsa04724,Glutamatergic synapse,54331,GNG2,K07826,
+hsa04724,Glutamatergic synapse,54407,SLC38A2,K14207,
+hsa04724,Glutamatergic synapse,5530,PPP3CA,K04348,3.1.3.16
+hsa04724,Glutamatergic synapse,5532,PPP3CB,K04348,3.1.3.16
+hsa04724,Glutamatergic synapse,5533,PPP3CC,K04348,3.1.3.16
+hsa04724,Glutamatergic synapse,5534,PPP3R1,K06268,
+hsa04724,Glutamatergic synapse,5535,PPP3R2,K06268,
+hsa04724,Glutamatergic synapse,5566,PRKACA,K04345,2.7.11.11
+hsa04724,Glutamatergic synapse,5567,PRKACB,K04345,2.7.11.11
+hsa04724,Glutamatergic synapse,5568,PRKACG,K04345,2.7.11.11
+hsa04724,Glutamatergic synapse,5578,PRKCA,K02677,2.7.11.13
+hsa04724,Glutamatergic synapse,5579,PRKCB,K19662,2.7.11.13
+hsa04724,Glutamatergic synapse,5582,PRKCG,K19663,2.7.11.13
+hsa04724,Glutamatergic synapse,5594,MAPK1,K04371,2.7.11.24
+hsa04724,Glutamatergic synapse,5595,MAPK3,K04371,2.7.11.24
+hsa04724,Glutamatergic synapse,55970,GNG12,K04347,
+hsa04724,Glutamatergic synapse,57030,SLC17A7,K12302,
+hsa04724,Glutamatergic synapse,57084,SLC17A6,K12302,
+hsa04724,Glutamatergic synapse,59345,GNB4,K04538,
+hsa04724,Glutamatergic synapse,6505,SLC1A1,K05612,
+hsa04724,Glutamatergic synapse,6506,SLC1A2,K05613,
+hsa04724,Glutamatergic synapse,6507,SLC1A3,K05614,
+hsa04724,Glutamatergic synapse,6511,SLC1A6,K05617,
+hsa04724,Glutamatergic synapse,6512,SLC1A7,K05618,
+hsa04724,Glutamatergic synapse,7220,TRPC1,K04964,
+hsa04724,Glutamatergic synapse,773,CACNA1A,K04344,
+hsa04724,Glutamatergic synapse,775,CACNA1C,K04850,
+hsa04724,Glutamatergic synapse,776,CACNA1D,K04851,
+hsa04724,Glutamatergic synapse,81539,SLC38A1,K14990,
+hsa04724,Glutamatergic synapse,85358,SHANK3,K15009,
+hsa04724,Glutamatergic synapse,8605,PLA2G4C,K16342,3.1.1.4
+hsa04724,Glutamatergic synapse,8681,JMJD7-PLA2G4B,K16342,3.1.1.4
+hsa04724,Glutamatergic synapse,9229,DLGAP1,K15008,
+hsa04724,Glutamatergic synapse,94235,GNG8,K04544,
+hsa04724,Glutamatergic synapse,9454,HOMER3,K15010,
+hsa04724,Glutamatergic synapse,9455,HOMER2,K15010,
+hsa04724,Glutamatergic synapse,9456,HOMER1,K15010,
+hsa04724,Glutamatergic synapse,9762,LZTS3,K26472,
+hsa04725,Cholinergic synapse,100134444,KCNJ18,K05005,
+hsa04725,Cholinergic synapse,10488,CREB3,K09048,
+hsa04725,Cholinergic synapse,10681,GNB5,K04539,
+hsa04725,Cholinergic synapse,107,ADCY1,K08041,4.6.1.1
+hsa04725,Cholinergic synapse,108,ADCY2,K08042,4.6.1.1
+hsa04725,Cholinergic synapse,109,ADCY3,K08043,4.6.1.1
+hsa04725,Cholinergic synapse,110117499,P3R3URF-PIK3R3,K02649,
+hsa04725,Cholinergic synapse,1103,CHAT,K00623,2.3.1.6
+hsa04725,Cholinergic synapse,111,ADCY5,K08045,4.6.1.1
+hsa04725,Cholinergic synapse,112,ADCY6,K08046,4.6.1.1
+hsa04725,Cholinergic synapse,1128,CHRM1,K04129,
+hsa04725,Cholinergic synapse,1129,CHRM2,K04130,
+hsa04725,Cholinergic synapse,113,ADCY7,K08047,4.6.1.1
+hsa04725,Cholinergic synapse,1131,CHRM3,K04131,
+hsa04725,Cholinergic synapse,1132,CHRM4,K04132,
+hsa04725,Cholinergic synapse,1133,CHRM5,K04133,
+hsa04725,Cholinergic synapse,1136,CHRNA3,K04805,
+hsa04725,Cholinergic synapse,1137,CHRNA4,K04806,
+hsa04725,Cholinergic synapse,1139,CHRNA7,K04809,
+hsa04725,Cholinergic synapse,114,ADCY8,K08048,4.6.1.1
+hsa04725,Cholinergic synapse,1141,CHRNB2,K04813,
+hsa04725,Cholinergic synapse,1143,CHRNB4,K04815,
+hsa04725,Cholinergic synapse,115,ADCY9,K08049,4.6.1.1
+hsa04725,Cholinergic synapse,1385,CREB1,K05870,
+hsa04725,Cholinergic synapse,146850,PIK3R6,K21290,
+hsa04725,Cholinergic synapse,148327,CREB3L4,K09048,
+hsa04725,Cholinergic synapse,196883,ADCY4,K08044,4.6.1.1
+hsa04725,Cholinergic synapse,207,AKT1,K04456,2.7.11.1
+hsa04725,Cholinergic synapse,208,AKT2,K04456,2.7.11.1
+hsa04725,Cholinergic synapse,23236,PLCB1,K05858,3.1.4.11
+hsa04725,Cholinergic synapse,2353,FOS,K04379,
+hsa04725,Cholinergic synapse,23533,PIK3R5,K21290,
+hsa04725,Cholinergic synapse,2534,FYN,K05703,2.7.10.2
+hsa04725,Cholinergic synapse,2767,GNA11,K04635,
+hsa04725,Cholinergic synapse,2770,GNAI1,K04630,
+hsa04725,Cholinergic synapse,2771,GNAI2,K04630,
+hsa04725,Cholinergic synapse,2773,GNAI3,K04630,
+hsa04725,Cholinergic synapse,2775,GNAO1,K04534,
+hsa04725,Cholinergic synapse,2776,GNAQ,K04634,
+hsa04725,Cholinergic synapse,2782,GNB1,K04536,
+hsa04725,Cholinergic synapse,2783,GNB2,K04537,
+hsa04725,Cholinergic synapse,2784,GNB3,K07825,
+hsa04725,Cholinergic synapse,2785,GNG3,K04540,
+hsa04725,Cholinergic synapse,2786,GNG4,K04541,
+hsa04725,Cholinergic synapse,2787,GNG5,K04542,
+hsa04725,Cholinergic synapse,2788,GNG7,K04543,
+hsa04725,Cholinergic synapse,2790,GNG10,K04545,
+hsa04725,Cholinergic synapse,2791,GNG11,K04546,
+hsa04725,Cholinergic synapse,2792,GNGT1,K04548,
+hsa04725,Cholinergic synapse,2793,GNGT2,K04549,
+hsa04725,Cholinergic synapse,3265,HRAS,K02833,
+hsa04725,Cholinergic synapse,3708,ITPR1,K04958,
+hsa04725,Cholinergic synapse,3709,ITPR2,K04959,
+hsa04725,Cholinergic synapse,3710,ITPR3,K04960,
+hsa04725,Cholinergic synapse,3717,JAK2,K04447,2.7.10.2
+hsa04725,Cholinergic synapse,3759,KCNJ2,K04996,
+hsa04725,Cholinergic synapse,3760,KCNJ3,K04997,
+hsa04725,Cholinergic synapse,3761,KCNJ4,K04998,
+hsa04725,Cholinergic synapse,3763,KCNJ6,K05000,
+hsa04725,Cholinergic synapse,3768,KCNJ12,K05005,
+hsa04725,Cholinergic synapse,3770,KCNJ14,K05007,
+hsa04725,Cholinergic synapse,3784,KCNQ1,K04926,
+hsa04725,Cholinergic synapse,3785,KCNQ2,K04927,
+hsa04725,Cholinergic synapse,3786,KCNQ3,K04928,
+hsa04725,Cholinergic synapse,3845,KRAS,K07827,
+hsa04725,Cholinergic synapse,43,ACHE,K01049,3.1.1.7
+hsa04725,Cholinergic synapse,468,ATF4,K04374,
+hsa04725,Cholinergic synapse,4893,NRAS,K07828,
+hsa04725,Cholinergic synapse,51764,GNG13,K04547,
+hsa04725,Cholinergic synapse,5290,PIK3CA,K00922,2.7.1.153
+hsa04725,Cholinergic synapse,5291,PIK3CB,K00922,2.7.1.153
+hsa04725,Cholinergic synapse,5293,PIK3CD,K00922,2.7.1.153
+hsa04725,Cholinergic synapse,5294,PIK3CG,K21289,2.7.1.153
+hsa04725,Cholinergic synapse,5295,PIK3R1,K02649,
+hsa04725,Cholinergic synapse,5296,PIK3R2,K02649,
+hsa04725,Cholinergic synapse,5330,PLCB2,K05858,3.1.4.11
+hsa04725,Cholinergic synapse,5331,PLCB3,K05858,3.1.4.11
+hsa04725,Cholinergic synapse,5332,PLCB4,K05858,3.1.4.11
+hsa04725,Cholinergic synapse,54331,GNG2,K07826,
+hsa04725,Cholinergic synapse,5566,PRKACA,K04345,2.7.11.11
+hsa04725,Cholinergic synapse,5567,PRKACB,K04345,2.7.11.11
+hsa04725,Cholinergic synapse,5568,PRKACG,K04345,2.7.11.11
+hsa04725,Cholinergic synapse,5578,PRKCA,K02677,2.7.11.13
+hsa04725,Cholinergic synapse,5579,PRKCB,K19662,2.7.11.13
+hsa04725,Cholinergic synapse,5582,PRKCG,K19663,2.7.11.13
+hsa04725,Cholinergic synapse,5594,MAPK1,K04371,2.7.11.24
+hsa04725,Cholinergic synapse,5595,MAPK3,K04371,2.7.11.24
+hsa04725,Cholinergic synapse,55970,GNG12,K04347,
+hsa04725,Cholinergic synapse,5604,MAP2K1,K04368,2.7.12.2
+hsa04725,Cholinergic synapse,56479,KCNQ5,K04930,
+hsa04725,Cholinergic synapse,59345,GNB4,K04538,
+hsa04725,Cholinergic synapse,596,BCL2,K02161,
+hsa04725,Cholinergic synapse,60482,SLC5A7,K14387,
+hsa04725,Cholinergic synapse,64764,CREB3L2,K09048,
+hsa04725,Cholinergic synapse,6572,SLC18A3,K14636,
+hsa04725,Cholinergic synapse,773,CACNA1A,K04344,
+hsa04725,Cholinergic synapse,774,CACNA1B,K04849,
+hsa04725,Cholinergic synapse,775,CACNA1C,K04850,
+hsa04725,Cholinergic synapse,776,CACNA1D,K04851,
+hsa04725,Cholinergic synapse,778,CACNA1F,K04853,
+hsa04725,Cholinergic synapse,779,CACNA1S,K04857,
+hsa04725,Cholinergic synapse,814,CAMK4,K05869,2.7.11.17
+hsa04725,Cholinergic synapse,815,CAMK2A,K04515,2.7.11.17
+hsa04725,Cholinergic synapse,816,CAMK2B,K04515,2.7.11.17
+hsa04725,Cholinergic synapse,817,CAMK2D,K04515,2.7.11.17
+hsa04725,Cholinergic synapse,818,CAMK2G,K04515,2.7.11.17
+hsa04725,Cholinergic synapse,84699,CREB3L3,K09048,
+hsa04725,Cholinergic synapse,8503,PIK3R3,K02649,
+hsa04725,Cholinergic synapse,8973,CHRNA6,K04808,
+hsa04725,Cholinergic synapse,89832,CHRFAM7A,K04809,
+hsa04725,Cholinergic synapse,90993,CREB3L1,K09048,
+hsa04725,Cholinergic synapse,9132,KCNQ4,K04929,
+hsa04725,Cholinergic synapse,94235,GNG8,K04544,
+hsa04725,Cholinergic synapse,9586,CREB5,K09047,
+hsa04726,Serotonergic synapse,10411,RAPGEF3,K08014,
+hsa04726,Serotonergic synapse,10681,GNB5,K04539,
+hsa04726,Serotonergic synapse,107987478,,K17712,1.14.14.1
+hsa04726,Serotonergic synapse,107987479,,K17712,1.14.14.1
+hsa04726,Serotonergic synapse,111,ADCY5,K08045,4.6.1.1
+hsa04726,Serotonergic synapse,121278,TPH2,K00502,1.14.16.4
+hsa04726,Serotonergic synapse,123745,PLA2G4E,K16342,3.1.1.4
+hsa04726,Serotonergic synapse,1557,CYP2C19,K17721,
+hsa04726,Serotonergic synapse,1558,CYP2C8,K17718,1.14.14.1
+hsa04726,Serotonergic synapse,1559,CYP2C9,K17719,
+hsa04726,Serotonergic synapse,1562,CYP2C18,K17720,1.14.14.1
+hsa04726,Serotonergic synapse,1564,CYP2D7,K17712,1.14.14.1
+hsa04726,Serotonergic synapse,1565,CYP2D6,K17712,1.14.14.1
+hsa04726,Serotonergic synapse,1573,CYP2J2,K07418,
+hsa04726,Serotonergic synapse,1644,DDC,K01593,
+hsa04726,Serotonergic synapse,170572,HTR3C,K04819,
+hsa04726,Serotonergic synapse,1843,DUSP1,K21278,
+hsa04726,Serotonergic synapse,200909,HTR3D,K04819,
+hsa04726,Serotonergic synapse,23236,PLCB1,K05858,3.1.4.11
+hsa04726,Serotonergic synapse,239,ALOX12,K00458,1.13.11.31
+hsa04726,Serotonergic synapse,240,ALOX5,K00461,1.13.11.34
+hsa04726,Serotonergic synapse,242,ALOX12B,K08021,1.13.11.-
+hsa04726,Serotonergic synapse,246,ALOX15,K00460,1.13.11.33
+hsa04726,Serotonergic synapse,247,ALOX15B,K08022,
+hsa04726,Serotonergic synapse,255189,PLA2G4F,K16342,3.1.1.4
+hsa04726,Serotonergic synapse,2560,GABRB1,K05181,
+hsa04726,Serotonergic synapse,2561,GABRB2,K05181,
+hsa04726,Serotonergic synapse,2562,GABRB3,K05181,
+hsa04726,Serotonergic synapse,260293,CYP4X1,K07428,1.14.14.1
+hsa04726,Serotonergic synapse,2770,GNAI1,K04630,
+hsa04726,Serotonergic synapse,2771,GNAI2,K04630,
+hsa04726,Serotonergic synapse,2773,GNAI3,K04630,
+hsa04726,Serotonergic synapse,2775,GNAO1,K04534,
+hsa04726,Serotonergic synapse,2776,GNAQ,K04634,
+hsa04726,Serotonergic synapse,2778,GNAS,K04632,
+hsa04726,Serotonergic synapse,2782,GNB1,K04536,
+hsa04726,Serotonergic synapse,2783,GNB2,K04537,
+hsa04726,Serotonergic synapse,2784,GNB3,K07825,
+hsa04726,Serotonergic synapse,2785,GNG3,K04540,
+hsa04726,Serotonergic synapse,2786,GNG4,K04541,
+hsa04726,Serotonergic synapse,2787,GNG5,K04542,
+hsa04726,Serotonergic synapse,2788,GNG7,K04543,
+hsa04726,Serotonergic synapse,2790,GNG10,K04545,
+hsa04726,Serotonergic synapse,2791,GNG11,K04546,
+hsa04726,Serotonergic synapse,2792,GNGT1,K04548,
+hsa04726,Serotonergic synapse,2793,GNGT2,K04549,
+hsa04726,Serotonergic synapse,283748,PLA2G4D,K16342,3.1.1.4
+hsa04726,Serotonergic synapse,285242,HTR3E,K04819,
+hsa04726,Serotonergic synapse,3265,HRAS,K02833,
+hsa04726,Serotonergic synapse,3350,HTR1A,K04153,
+hsa04726,Serotonergic synapse,3351,HTR1B,K04153,
+hsa04726,Serotonergic synapse,3352,HTR1D,K04153,
+hsa04726,Serotonergic synapse,3354,HTR1E,K04153,
+hsa04726,Serotonergic synapse,3355,HTR1F,K04153,
+hsa04726,Serotonergic synapse,3356,HTR2A,K04157,
+hsa04726,Serotonergic synapse,3357,HTR2B,K04157,
+hsa04726,Serotonergic synapse,3358,HTR2C,K04157,
+hsa04726,Serotonergic synapse,3359,HTR3A,K04819,
+hsa04726,Serotonergic synapse,3360,HTR4,K04160,
+hsa04726,Serotonergic synapse,3361,HTR5A,K04161,
+hsa04726,Serotonergic synapse,3362,HTR6,K04162,
+hsa04726,Serotonergic synapse,3363,HTR7,K04163,
+hsa04726,Serotonergic synapse,351,APP,K04520,
+hsa04726,Serotonergic synapse,369,ARAF,K08845,2.7.11.1
+hsa04726,Serotonergic synapse,3708,ITPR1,K04958,
+hsa04726,Serotonergic synapse,3709,ITPR2,K04959,
+hsa04726,Serotonergic synapse,3710,ITPR3,K04960,
+hsa04726,Serotonergic synapse,3751,KCND2,K04892,
+hsa04726,Serotonergic synapse,3760,KCNJ3,K04997,
+hsa04726,Serotonergic synapse,3762,KCNJ5,K04999,
+hsa04726,Serotonergic synapse,3763,KCNJ6,K05000,
+hsa04726,Serotonergic synapse,3765,KCNJ9,K05002,
+hsa04726,Serotonergic synapse,3781,KCNN2,K04943,
+hsa04726,Serotonergic synapse,3845,KRAS,K07827,
+hsa04726,Serotonergic synapse,4128,MAOA,K00274,1.4.3.4
+hsa04726,Serotonergic synapse,4129,MAOB,K00274,1.4.3.4
+hsa04726,Serotonergic synapse,4893,NRAS,K07828,
+hsa04726,Serotonergic synapse,51764,GNG13,K04547,
+hsa04726,Serotonergic synapse,5321,PLA2G4A,K16342,3.1.1.4
+hsa04726,Serotonergic synapse,5330,PLCB2,K05858,3.1.4.11
+hsa04726,Serotonergic synapse,5331,PLCB3,K05858,3.1.4.11
+hsa04726,Serotonergic synapse,5332,PLCB4,K05858,3.1.4.11
+hsa04726,Serotonergic synapse,54331,GNG2,K07826,
+hsa04726,Serotonergic synapse,5566,PRKACA,K04345,2.7.11.11
+hsa04726,Serotonergic synapse,5567,PRKACB,K04345,2.7.11.11
+hsa04726,Serotonergic synapse,5568,PRKACG,K04345,2.7.11.11
+hsa04726,Serotonergic synapse,5578,PRKCA,K02677,2.7.11.13
+hsa04726,Serotonergic synapse,5579,PRKCB,K19662,2.7.11.13
+hsa04726,Serotonergic synapse,5582,PRKCG,K19663,2.7.11.13
+hsa04726,Serotonergic synapse,5594,MAPK1,K04371,2.7.11.24
+hsa04726,Serotonergic synapse,5595,MAPK3,K04371,2.7.11.24
+hsa04726,Serotonergic synapse,55970,GNG12,K04347,
+hsa04726,Serotonergic synapse,5604,MAP2K1,K04368,2.7.12.2
+hsa04726,Serotonergic synapse,5742,PTGS1,K00509,1.14.99.1
+hsa04726,Serotonergic synapse,5743,PTGS2,K11987,1.14.99.1
+hsa04726,Serotonergic synapse,5894,RAF1,K04366,2.7.11.1
+hsa04726,Serotonergic synapse,59345,GNB4,K04538,
+hsa04726,Serotonergic synapse,6532,SLC6A4,K05037,
+hsa04726,Serotonergic synapse,6570,SLC18A1,K08155,
+hsa04726,Serotonergic synapse,6571,SLC18A2,K08155,
+hsa04726,Serotonergic synapse,673,BRAF,K04365,2.7.11.1
+hsa04726,Serotonergic synapse,7166,TPH1,K00502,1.14.16.4
+hsa04726,Serotonergic synapse,7220,TRPC1,K04964,
+hsa04726,Serotonergic synapse,773,CACNA1A,K04344,
+hsa04726,Serotonergic synapse,774,CACNA1B,K04849,
+hsa04726,Serotonergic synapse,775,CACNA1C,K04850,
+hsa04726,Serotonergic synapse,776,CACNA1D,K04851,
+hsa04726,Serotonergic synapse,778,CACNA1F,K04853,
+hsa04726,Serotonergic synapse,779,CACNA1S,K04857,
+hsa04726,Serotonergic synapse,836,CASP3,K02187,3.4.22.56
+hsa04726,Serotonergic synapse,8605,PLA2G4C,K16342,3.1.1.4
+hsa04726,Serotonergic synapse,8681,JMJD7-PLA2G4B,K16342,3.1.1.4
+hsa04726,Serotonergic synapse,9177,HTR3B,K04819,
+hsa04726,Serotonergic synapse,94235,GNG8,K04544,
+hsa04727,GABAergic synapse,10681,GNB5,K04539,
+hsa04727,GABAergic synapse,107,ADCY1,K08041,4.6.1.1
+hsa04727,GABAergic synapse,108,ADCY2,K08042,4.6.1.1
+hsa04727,GABAergic synapse,109,ADCY3,K08043,4.6.1.1
+hsa04727,GABAergic synapse,10991,SLC38A3,K13576,
+hsa04727,GABAergic synapse,111,ADCY5,K08045,4.6.1.1
+hsa04727,GABAergic synapse,112,ADCY6,K08046,4.6.1.1
+hsa04727,GABAergic synapse,113,ADCY7,K08047,4.6.1.1
+hsa04727,GABAergic synapse,11337,GABARAP,K08341,
+hsa04727,GABAergic synapse,11345,GABARAPL2,K08341,
+hsa04727,GABAergic synapse,114,ADCY8,K08048,4.6.1.1
+hsa04727,GABAergic synapse,115,ADCY9,K08049,4.6.1.1
+hsa04727,GABAergic synapse,140679,SLC32A1,K15015,
+hsa04727,GABAergic synapse,18,ABAT,K13524,
+hsa04727,GABAergic synapse,196883,ADCY4,K08044,4.6.1.1
+hsa04727,GABAergic synapse,200959,GABRR3,K05190,
+hsa04727,GABAergic synapse,23710,GABARAPL1,K08341,
+hsa04727,GABAergic synapse,2550,GABBR1,K04615,
+hsa04727,GABAergic synapse,2554,GABRA1,K05175,
+hsa04727,GABAergic synapse,2555,GABRA2,K05175,
+hsa04727,GABAergic synapse,2556,GABRA3,K05175,
+hsa04727,GABAergic synapse,2557,GABRA4,K05175,
+hsa04727,GABAergic synapse,2558,GABRA5,K05175,
+hsa04727,GABAergic synapse,2559,GABRA6,K05175,
+hsa04727,GABAergic synapse,2560,GABRB1,K05181,
+hsa04727,GABAergic synapse,2561,GABRB2,K05181,
+hsa04727,GABAergic synapse,2562,GABRB3,K05181,
+hsa04727,GABAergic synapse,2563,GABRD,K05184,
+hsa04727,GABAergic synapse,2564,GABRE,K05185,
+hsa04727,GABAergic synapse,2565,GABRG1,K05186,
+hsa04727,GABAergic synapse,2566,GABRG2,K05186,
+hsa04727,GABAergic synapse,2567,GABRG3,K05186,
+hsa04727,GABAergic synapse,2568,GABRP,K05189,
+hsa04727,GABAergic synapse,2569,GABRR1,K05190,
+hsa04727,GABAergic synapse,2570,GABRR2,K05190,
+hsa04727,GABAergic synapse,2571,GAD1,K01580,4.1.1.15
+hsa04727,GABAergic synapse,2572,GAD2,K01580,4.1.1.15
+hsa04727,GABAergic synapse,27165,GLS2,K01425,3.5.1.2
+hsa04727,GABAergic synapse,2744,GLS,K01425,3.5.1.2
+hsa04727,GABAergic synapse,2752,GLUL,K01915,6.3.1.2
+hsa04727,GABAergic synapse,2770,GNAI1,K04630,
+hsa04727,GABAergic synapse,2771,GNAI2,K04630,
+hsa04727,GABAergic synapse,2773,GNAI3,K04630,
+hsa04727,GABAergic synapse,2775,GNAO1,K04534,
+hsa04727,GABAergic synapse,2782,GNB1,K04536,
+hsa04727,GABAergic synapse,2783,GNB2,K04537,
+hsa04727,GABAergic synapse,2784,GNB3,K07825,
+hsa04727,GABAergic synapse,2785,GNG3,K04540,
+hsa04727,GABAergic synapse,2786,GNG4,K04541,
+hsa04727,GABAergic synapse,2787,GNG5,K04542,
+hsa04727,GABAergic synapse,2788,GNG7,K04543,
+hsa04727,GABAergic synapse,2790,GNG10,K04545,
+hsa04727,GABAergic synapse,2791,GNG11,K04546,
+hsa04727,GABAergic synapse,2792,GNGT1,K04548,
+hsa04727,GABAergic synapse,2793,GNGT2,K04549,
+hsa04727,GABAergic synapse,3763,KCNJ6,K05000,
+hsa04727,GABAergic synapse,4905,NSF,K06027,3.6.4.6
+hsa04727,GABAergic synapse,51764,GNG13,K04547,
+hsa04727,GABAergic synapse,5334,PLCL1,K15375,
+hsa04727,GABAergic synapse,54331,GNG2,K07826,
+hsa04727,GABAergic synapse,54407,SLC38A2,K14207,
+hsa04727,GABAergic synapse,5566,PRKACA,K04345,2.7.11.11
+hsa04727,GABAergic synapse,5567,PRKACB,K04345,2.7.11.11
+hsa04727,GABAergic synapse,5568,PRKACG,K04345,2.7.11.11
+hsa04727,GABAergic synapse,5578,PRKCA,K02677,2.7.11.13
+hsa04727,GABAergic synapse,5579,PRKCB,K19662,2.7.11.13
+hsa04727,GABAergic synapse,5582,PRKCG,K19663,2.7.11.13
+hsa04727,GABAergic synapse,55879,GABRQ,K05192,
+hsa04727,GABAergic synapse,55970,GNG12,K04347,
+hsa04727,GABAergic synapse,57468,SLC12A5,K23967,
+hsa04727,GABAergic synapse,59345,GNB4,K04538,
+hsa04727,GABAergic synapse,6529,SLC6A1,K05034,
+hsa04727,GABAergic synapse,6538,SLC6A11,K05044,
+hsa04727,GABAergic synapse,6539,SLC6A12,K05045,
+hsa04727,GABAergic synapse,6540,SLC6A13,K05046,
+hsa04727,GABAergic synapse,66008,TRAK2,K15374,
+hsa04727,GABAergic synapse,6714,SRC,K05704,2.7.10.2
+hsa04727,GABAergic synapse,773,CACNA1A,K04344,
+hsa04727,GABAergic synapse,774,CACNA1B,K04849,
+hsa04727,GABAergic synapse,775,CACNA1C,K04850,
+hsa04727,GABAergic synapse,776,CACNA1D,K04851,
+hsa04727,GABAergic synapse,778,CACNA1F,K04853,
+hsa04727,GABAergic synapse,779,CACNA1S,K04857,
+hsa04727,GABAergic synapse,81539,SLC38A1,K14990,
+hsa04727,GABAergic synapse,9001,HAP1,K04647,
+hsa04727,GABAergic synapse,92745,SLC38A5,K14992,
+hsa04727,GABAergic synapse,94235,GNG8,K04544,
+hsa04727,GABAergic synapse,9568,GABBR2,K04615,
+hsa04728,Dopaminergic synapse,10488,CREB3,K09048,
+hsa04728,Dopaminergic synapse,10681,GNB5,K04539,
+hsa04728,Dopaminergic synapse,111,ADCY5,K08045,4.6.1.1
+hsa04728,Dopaminergic synapse,120356740,TOMT,K00545,2.1.1.6
+hsa04728,Dopaminergic synapse,1312,COMT,K00545,2.1.1.6
+hsa04728,Dopaminergic synapse,1385,CREB1,K05870,
+hsa04728,Dopaminergic synapse,1386,ATF2,K04450,
+hsa04728,Dopaminergic synapse,1388,ATF6B,K09049,
+hsa04728,Dopaminergic synapse,1432,MAPK14,K04441,2.7.11.24
+hsa04728,Dopaminergic synapse,148327,CREB3L4,K09048,
+hsa04728,Dopaminergic synapse,163688,CALML6,K02183,
+hsa04728,Dopaminergic synapse,1644,DDC,K01593,
+hsa04728,Dopaminergic synapse,1812,DRD1,K04144,
+hsa04728,Dopaminergic synapse,1813,DRD2,K04145,
+hsa04728,Dopaminergic synapse,1814,DRD3,K04146,
+hsa04728,Dopaminergic synapse,1815,DRD4,K04147,
+hsa04728,Dopaminergic synapse,1816,DRD5,K05840,
+hsa04728,Dopaminergic synapse,207,AKT1,K04456,2.7.11.1
+hsa04728,Dopaminergic synapse,208,AKT2,K04456,2.7.11.1
+hsa04728,Dopaminergic synapse,220074,LRTOMT,K00545,2.1.1.6
+hsa04728,Dopaminergic synapse,23236,PLCB1,K05858,3.1.4.11
+hsa04728,Dopaminergic synapse,2353,FOS,K04379,
+hsa04728,Dopaminergic synapse,2770,GNAI1,K04630,
+hsa04728,Dopaminergic synapse,2771,GNAI2,K04630,
+hsa04728,Dopaminergic synapse,2773,GNAI3,K04630,
+hsa04728,Dopaminergic synapse,2774,GNAL,K04633,
+hsa04728,Dopaminergic synapse,2775,GNAO1,K04534,
+hsa04728,Dopaminergic synapse,2776,GNAQ,K04634,
+hsa04728,Dopaminergic synapse,2778,GNAS,K04632,
+hsa04728,Dopaminergic synapse,2782,GNB1,K04536,
+hsa04728,Dopaminergic synapse,2783,GNB2,K04537,
+hsa04728,Dopaminergic synapse,2784,GNB3,K07825,
+hsa04728,Dopaminergic synapse,2785,GNG3,K04540,
+hsa04728,Dopaminergic synapse,2786,GNG4,K04541,
+hsa04728,Dopaminergic synapse,2787,GNG5,K04542,
+hsa04728,Dopaminergic synapse,2788,GNG7,K04543,
+hsa04728,Dopaminergic synapse,2790,GNG10,K04545,
+hsa04728,Dopaminergic synapse,2791,GNG11,K04546,
+hsa04728,Dopaminergic synapse,2792,GNGT1,K04548,
+hsa04728,Dopaminergic synapse,2793,GNGT2,K04549,
+hsa04728,Dopaminergic synapse,28227,PPP2R3B,K11583,
+hsa04728,Dopaminergic synapse,2890,GRIA1,K05197,
+hsa04728,Dopaminergic synapse,2891,GRIA2,K05198,
+hsa04728,Dopaminergic synapse,2892,GRIA3,K05199,
+hsa04728,Dopaminergic synapse,2893,GRIA4,K05200,
+hsa04728,Dopaminergic synapse,2903,GRIN2A,K05209,
+hsa04728,Dopaminergic synapse,2904,GRIN2B,K05210,
+hsa04728,Dopaminergic synapse,2931,GSK3A,K08822,2.7.11.26
+hsa04728,Dopaminergic synapse,2932,GSK3B,K03083,2.7.11.26
+hsa04728,Dopaminergic synapse,3708,ITPR1,K04958,
+hsa04728,Dopaminergic synapse,3709,ITPR2,K04959,
+hsa04728,Dopaminergic synapse,3710,ITPR3,K04960,
+hsa04728,Dopaminergic synapse,3760,KCNJ3,K04997,
+hsa04728,Dopaminergic synapse,3762,KCNJ5,K04999,
+hsa04728,Dopaminergic synapse,3763,KCNJ6,K05000,
+hsa04728,Dopaminergic synapse,3765,KCNJ9,K05002,
+hsa04728,Dopaminergic synapse,3798,KIF5A,K10396,5.6.1.3
+hsa04728,Dopaminergic synapse,3799,KIF5B,K10396,5.6.1.3
+hsa04728,Dopaminergic synapse,3800,KIF5C,K10396,5.6.1.3
+hsa04728,Dopaminergic synapse,406,BMAL1,K02296,
+hsa04728,Dopaminergic synapse,408,ARRB1,K04439,
+hsa04728,Dopaminergic synapse,409,ARRB2,K04439,
+hsa04728,Dopaminergic synapse,4128,MAOA,K00274,1.4.3.4
+hsa04728,Dopaminergic synapse,4129,MAOB,K00274,1.4.3.4
+hsa04728,Dopaminergic synapse,468,ATF4,K04374,
+hsa04728,Dopaminergic synapse,50632,CALY,K15493,
+hsa04728,Dopaminergic synapse,51764,GNG13,K04547,
+hsa04728,Dopaminergic synapse,51806,CALML5,K02183,
+hsa04728,Dopaminergic synapse,5330,PLCB2,K05858,3.1.4.11
+hsa04728,Dopaminergic synapse,5331,PLCB3,K05858,3.1.4.11
+hsa04728,Dopaminergic synapse,5332,PLCB4,K05858,3.1.4.11
+hsa04728,Dopaminergic synapse,54331,GNG2,K07826,
+hsa04728,Dopaminergic synapse,5499,PPP1CA,K06269,3.1.3.16
+hsa04728,Dopaminergic synapse,5500,PPP1CB,K06269,3.1.3.16
+hsa04728,Dopaminergic synapse,5501,PPP1CC,K06269,3.1.3.16
+hsa04728,Dopaminergic synapse,55012,PPP2R3C,K11583,
+hsa04728,Dopaminergic synapse,5515,PPP2CA,K04382,3.1.3.16
+hsa04728,Dopaminergic synapse,5516,PPP2CB,K04382,3.1.3.16
+hsa04728,Dopaminergic synapse,5518,PPP2R1A,K03456,
+hsa04728,Dopaminergic synapse,5519,PPP2R1B,K03456,
+hsa04728,Dopaminergic synapse,5520,PPP2R2A,K04354,
+hsa04728,Dopaminergic synapse,5521,PPP2R2B,K04354,
+hsa04728,Dopaminergic synapse,5522,PPP2R2C,K04354,
+hsa04728,Dopaminergic synapse,5523,PPP2R3A,K11583,
+hsa04728,Dopaminergic synapse,5525,PPP2R5A,K11584,
+hsa04728,Dopaminergic synapse,5526,PPP2R5B,K11584,
+hsa04728,Dopaminergic synapse,5527,PPP2R5C,K11584,
+hsa04728,Dopaminergic synapse,5528,PPP2R5D,K11584,
+hsa04728,Dopaminergic synapse,5529,PPP2R5E,K11584,
+hsa04728,Dopaminergic synapse,5530,PPP3CA,K04348,3.1.3.16
+hsa04728,Dopaminergic synapse,5532,PPP3CB,K04348,3.1.3.16
+hsa04728,Dopaminergic synapse,5533,PPP3CC,K04348,3.1.3.16
+hsa04728,Dopaminergic synapse,5566,PRKACA,K04345,2.7.11.11
+hsa04728,Dopaminergic synapse,5567,PRKACB,K04345,2.7.11.11
+hsa04728,Dopaminergic synapse,5568,PRKACG,K04345,2.7.11.11
+hsa04728,Dopaminergic synapse,5578,PRKCA,K02677,2.7.11.13
+hsa04728,Dopaminergic synapse,5579,PRKCB,K19662,2.7.11.13
+hsa04728,Dopaminergic synapse,5582,PRKCG,K19663,2.7.11.13
+hsa04728,Dopaminergic synapse,55844,PPP2R2D,K04354,
+hsa04728,Dopaminergic synapse,55970,GNG12,K04347,
+hsa04728,Dopaminergic synapse,5599,MAPK8,K04440,2.7.11.24
+hsa04728,Dopaminergic synapse,5600,MAPK11,K04441,2.7.11.24
+hsa04728,Dopaminergic synapse,5601,MAPK9,K04440,2.7.11.24
+hsa04728,Dopaminergic synapse,5602,MAPK10,K04440,2.7.11.24
+hsa04728,Dopaminergic synapse,5603,MAPK13,K04441,2.7.11.24
+hsa04728,Dopaminergic synapse,59345,GNB4,K04538,
+hsa04728,Dopaminergic synapse,6300,MAPK12,K04441,2.7.11.24
+hsa04728,Dopaminergic synapse,6323,SCN1A,K04833,
+hsa04728,Dopaminergic synapse,64764,CREB3L2,K09048,
+hsa04728,Dopaminergic synapse,6531,SLC6A3,K05036,
+hsa04728,Dopaminergic synapse,6570,SLC18A1,K08155,
+hsa04728,Dopaminergic synapse,6571,SLC18A2,K08155,
+hsa04728,Dopaminergic synapse,7054,TH,K00501,1.14.16.2
+hsa04728,Dopaminergic synapse,773,CACNA1A,K04344,
+hsa04728,Dopaminergic synapse,774,CACNA1B,K04849,
+hsa04728,Dopaminergic synapse,775,CACNA1C,K04850,
+hsa04728,Dopaminergic synapse,776,CACNA1D,K04851,
+hsa04728,Dopaminergic synapse,801,CALM1,K02183,
+hsa04728,Dopaminergic synapse,805,CALM2,K02183,
+hsa04728,Dopaminergic synapse,808,CALM3,K02183,
+hsa04728,Dopaminergic synapse,810,CALML3,K02183,
+hsa04728,Dopaminergic synapse,815,CAMK2A,K04515,2.7.11.17
+hsa04728,Dopaminergic synapse,816,CAMK2B,K04515,2.7.11.17
+hsa04728,Dopaminergic synapse,817,CAMK2D,K04515,2.7.11.17
+hsa04728,Dopaminergic synapse,818,CAMK2G,K04515,2.7.11.17
+hsa04728,Dopaminergic synapse,84152,PPP1R1B,K15494,
+hsa04728,Dopaminergic synapse,84699,CREB3L3,K09048,
+hsa04728,Dopaminergic synapse,90993,CREB3L1,K09048,
+hsa04728,Dopaminergic synapse,91860,CALML4,K02183,
+hsa04728,Dopaminergic synapse,94235,GNG8,K04544,
+hsa04728,Dopaminergic synapse,9575,CLOCK,K02223,2.3.1.48
+hsa04728,Dopaminergic synapse,9586,CREB5,K09047,
+hsa04020,Calcium signaling pathway,100507027,MRLN,K22643,
+hsa04020,Calcium signaling pathway,10105,PPIF,K09565,5.2.1.8
+hsa04020,Calcium signaling pathway,102723407,,K06856,
+hsa04020,Calcium signaling pathway,10345,TRDN,K23449,
+hsa04020,Calcium signaling pathway,107,ADCY1,K08041,4.6.1.1
+hsa04020,Calcium signaling pathway,108,ADCY2,K08042,4.6.1.1
+hsa04020,Calcium signaling pathway,10800,CYSLTR1,K04322,
+hsa04020,Calcium signaling pathway,109,ADCY3,K08043,4.6.1.1
+hsa04020,Calcium signaling pathway,1128,CHRM1,K04129,
+hsa04020,Calcium signaling pathway,1129,CHRM2,K04130,
+hsa04020,Calcium signaling pathway,113,ADCY7,K08047,4.6.1.1
+hsa04020,Calcium signaling pathway,113026,PLCD3,K05857,3.1.4.11
+hsa04020,Calcium signaling pathway,1131,CHRM3,K04131,
+hsa04020,Calcium signaling pathway,1133,CHRM5,K04133,
+hsa04020,Calcium signaling pathway,1139,CHRNA7,K04809,
+hsa04020,Calcium signaling pathway,114,ADCY8,K08048,4.6.1.1
+hsa04020,Calcium signaling pathway,115,ADCY9,K08049,4.6.1.1
+hsa04020,Calcium signaling pathway,116443,GRIN3A,K05213,
+hsa04020,Calcium signaling pathway,116444,GRIN3B,K05214,
+hsa04020,Calcium signaling pathway,135,ADORA2A,K04266,
+hsa04020,Calcium signaling pathway,136,ADORA2B,K04267,
+hsa04020,Calcium signaling pathway,146,ADRA1D,K04137,
+hsa04020,Calcium signaling pathway,147,ADRA1B,K04136,
+hsa04020,Calcium signaling pathway,148,ADRA1A,K04135,
+hsa04020,Calcium signaling pathway,153,ADRB1,K04141,
+hsa04020,Calcium signaling pathway,154,ADRB2,K04142,
+hsa04020,Calcium signaling pathway,155,ADRB3,K04143,
+hsa04020,Calcium signaling pathway,163688,CALML6,K02183,
+hsa04020,Calcium signaling pathway,1812,DRD1,K04144,
+hsa04020,Calcium signaling pathway,1816,DRD5,K05840,
+hsa04020,Calcium signaling pathway,185,AGTR1,K04166,
+hsa04020,Calcium signaling pathway,1909,EDNRA,K04197,
+hsa04020,Calcium signaling pathway,1910,EDNRB,K04198,
+hsa04020,Calcium signaling pathway,1950,EGF,K04357,
+hsa04020,Calcium signaling pathway,1956,EGFR,K04361,2.7.10.1
+hsa04020,Calcium signaling pathway,196883,ADCY4,K08044,4.6.1.1
+hsa04020,Calcium signaling pathway,2064,ERBB2,K05083,2.7.10.1
+hsa04020,Calcium signaling pathway,2065,ERBB3,K05084,2.7.10.1
+hsa04020,Calcium signaling pathway,2066,ERBB4,K05085,2.7.10.1
+hsa04020,Calcium signaling pathway,2149,F2R,K03914,
+hsa04020,Calcium signaling pathway,2185,PTK2B,K05871,2.7.10.2
+hsa04020,Calcium signaling pathway,219931,TPCN2,K14077,
+hsa04020,Calcium signaling pathway,2246,FGF1,K18496,
+hsa04020,Calcium signaling pathway,2247,FGF2,K18497,
+hsa04020,Calcium signaling pathway,2248,FGF3,K04358,
+hsa04020,Calcium signaling pathway,2249,FGF4,K04358,
+hsa04020,Calcium signaling pathway,2250,FGF5,K04358,
+hsa04020,Calcium signaling pathway,2251,FGF6,K04358,
+hsa04020,Calcium signaling pathway,2252,FGF7,K04358,
+hsa04020,Calcium signaling pathway,2253,FGF8,K04358,
+hsa04020,Calcium signaling pathway,2254,FGF9,K04358,
+hsa04020,Calcium signaling pathway,2255,FGF10,K04358,
+hsa04020,Calcium signaling pathway,2260,FGFR1,K04362,2.7.10.1
+hsa04020,Calcium signaling pathway,2261,FGFR3,K05094,2.7.10.1
+hsa04020,Calcium signaling pathway,2263,FGFR2,K05093,2.7.10.1
+hsa04020,Calcium signaling pathway,2264,FGFR4,K05095,2.7.10.1
+hsa04020,Calcium signaling pathway,2277,VEGFD,K05449,
+hsa04020,Calcium signaling pathway,22953,P2RX2,K05216,
+hsa04020,Calcium signaling pathway,2321,FLT1,K05096,2.7.10.1
+hsa04020,Calcium signaling pathway,23236,PLCB1,K05858,3.1.4.11
+hsa04020,Calcium signaling pathway,2324,FLT4,K05097,2.7.10.1
+hsa04020,Calcium signaling pathway,255231,MCOLN2,K04993,
+hsa04020,Calcium signaling pathway,26281,FGF20,K04358,
+hsa04020,Calcium signaling pathway,26291,FGF21,K22429,
+hsa04020,Calcium signaling pathway,2668,GDNF,K05452,
+hsa04020,Calcium signaling pathway,27006,FGF22,K04358,
+hsa04020,Calcium signaling pathway,2767,GNA11,K04635,
+hsa04020,Calcium signaling pathway,2769,GNA15,K04637,
+hsa04020,Calcium signaling pathway,2774,GNAL,K04633,
+hsa04020,Calcium signaling pathway,2776,GNAQ,K04634,
+hsa04020,Calcium signaling pathway,2778,GNAS,K04632,
+hsa04020,Calcium signaling pathway,2902,GRIN1,K05208,
+hsa04020,Calcium signaling pathway,2903,GRIN2A,K05209,
+hsa04020,Calcium signaling pathway,2904,GRIN2B,K05210,
+hsa04020,Calcium signaling pathway,2905,GRIN2C,K05211,
+hsa04020,Calcium signaling pathway,2906,GRIN2D,K05212,
+hsa04020,Calcium signaling pathway,291,SLC25A4,K05863,
+hsa04020,Calcium signaling pathway,2911,GRM1,K04603,
+hsa04020,Calcium signaling pathway,2915,GRM5,K04604,
+hsa04020,Calcium signaling pathway,292,SLC25A5,K05863,
+hsa04020,Calcium signaling pathway,2925,GRPR,K04169,
+hsa04020,Calcium signaling pathway,293,SLC25A6,K05863,
+hsa04020,Calcium signaling pathway,3082,HGF,K05460,
+hsa04020,Calcium signaling pathway,3269,HRH1,K04149,
+hsa04020,Calcium signaling pathway,3270,HRC,K23450,
+hsa04020,Calcium signaling pathway,3274,HRH2,K04150,
+hsa04020,Calcium signaling pathway,3356,HTR2A,K04157,
+hsa04020,Calcium signaling pathway,3357,HTR2B,K04157,
+hsa04020,Calcium signaling pathway,3358,HTR2C,K04157,
+hsa04020,Calcium signaling pathway,3360,HTR4,K04160,
+hsa04020,Calcium signaling pathway,3361,HTR5A,K04161,
+hsa04020,Calcium signaling pathway,3362,HTR6,K04162,
+hsa04020,Calcium signaling pathway,3363,HTR7,K04163,
+hsa04020,Calcium signaling pathway,340156,MYLK4,K00907,2.7.11.18
+hsa04020,Calcium signaling pathway,3706,ITPKA,K00911,2.7.1.127
+hsa04020,Calcium signaling pathway,3707,ITPKB,K00911,2.7.1.127
+hsa04020,Calcium signaling pathway,3708,ITPR1,K04958,
+hsa04020,Calcium signaling pathway,3709,ITPR2,K04959,
+hsa04020,Calcium signaling pathway,3710,ITPR3,K04960,
+hsa04020,Calcium signaling pathway,3791,KDR,K05098,2.7.10.1
+hsa04020,Calcium signaling pathway,3973,LHCGR,K04248,
+hsa04020,Calcium signaling pathway,401152,ARLN,K26467,
+hsa04020,Calcium signaling pathway,4233,MET,K05099,2.7.10.1
+hsa04020,Calcium signaling pathway,444,ASPH,K00476,1.14.11.16
+hsa04020,Calcium signaling pathway,4485,MST1,K23441,
+hsa04020,Calcium signaling pathway,4486,MST1R,K05100,2.7.10.1
+hsa04020,Calcium signaling pathway,4638,MYLK,K00907,2.7.11.18
+hsa04020,Calcium signaling pathway,4772,NFATC1,K04446,
+hsa04020,Calcium signaling pathway,4773,NFATC2,K17332,
+hsa04020,Calcium signaling pathway,4775,NFATC3,K17333,
+hsa04020,Calcium signaling pathway,4776,NFATC4,K17334,
+hsa04020,Calcium signaling pathway,4803,NGF,K02582,
+hsa04020,Calcium signaling pathway,4842,NOS1,K13240,1.14.13.39
+hsa04020,Calcium signaling pathway,4843,NOS2,K13241,1.14.13.39
+hsa04020,Calcium signaling pathway,4846,NOS3,K13242,1.14.13.39
+hsa04020,Calcium signaling pathway,487,ATP2A1,K05853,7.2.2.10
+hsa04020,Calcium signaling pathway,488,ATP2A2,K05853,7.2.2.10
+hsa04020,Calcium signaling pathway,489,ATP2A3,K05853,7.2.2.10
+hsa04020,Calcium signaling pathway,490,ATP2B1,K05850,7.2.2.10
+hsa04020,Calcium signaling pathway,491,ATP2B2,K05850,7.2.2.10
+hsa04020,Calcium signaling pathway,4914,NTRK1,K03176,2.7.10.1
+hsa04020,Calcium signaling pathway,4915,NTRK2,K04360,2.7.10.1
+hsa04020,Calcium signaling pathway,4916,NTRK3,K05101,2.7.10.1
+hsa04020,Calcium signaling pathway,492,ATP2B3,K05850,7.2.2.10
+hsa04020,Calcium signaling pathway,4923,NTSR1,K04211,
+hsa04020,Calcium signaling pathway,493,ATP2B4,K05850,7.2.2.10
+hsa04020,Calcium signaling pathway,5021,OXTR,K04229,
+hsa04020,Calcium signaling pathway,5023,P2RX1,K05215,
+hsa04020,Calcium signaling pathway,5024,P2RX3,K05217,
+hsa04020,Calcium signaling pathway,5025,P2RX4,K05218,
+hsa04020,Calcium signaling pathway,5026,P2RX5,K05219,
+hsa04020,Calcium signaling pathway,5027,P2RX7,K05220,
+hsa04020,Calcium signaling pathway,51196,PLCE1,K05860,3.1.4.11
+hsa04020,Calcium signaling pathway,5136,PDE1A,K13755,3.1.4.17
+hsa04020,Calcium signaling pathway,5137,PDE1C,K13755,3.1.4.17
+hsa04020,Calcium signaling pathway,5153,PDE1B,K13755,3.1.4.17
+hsa04020,Calcium signaling pathway,5154,PDGFA,K04359,
+hsa04020,Calcium signaling pathway,5155,PDGFB,K17386,
+hsa04020,Calcium signaling pathway,5156,PDGFRA,K04363,2.7.10.1
+hsa04020,Calcium signaling pathway,5159,PDGFRB,K05089,2.7.10.1
+hsa04020,Calcium signaling pathway,51806,CALML5,K02183,
+hsa04020,Calcium signaling pathway,5255,PHKA1,K07190,
+hsa04020,Calcium signaling pathway,5256,PHKA2,K07190,
+hsa04020,Calcium signaling pathway,5257,PHKB,K07190,
+hsa04020,Calcium signaling pathway,5260,PHKG1,K00871,2.7.11.19
+hsa04020,Calcium signaling pathway,5261,PHKG2,K00871,2.7.11.19
+hsa04020,Calcium signaling pathway,5330,PLCB2,K05858,3.1.4.11
+hsa04020,Calcium signaling pathway,5331,PLCB3,K05858,3.1.4.11
+hsa04020,Calcium signaling pathway,5332,PLCB4,K05858,3.1.4.11
+hsa04020,Calcium signaling pathway,5333,PLCD1,K05857,3.1.4.11
+hsa04020,Calcium signaling pathway,5335,PLCG1,K01116,3.1.4.11
+hsa04020,Calcium signaling pathway,5336,PLCG2,K05859,3.1.4.11
+hsa04020,Calcium signaling pathway,53373,TPCN1,K16896,
+hsa04020,Calcium signaling pathway,5350,PLN,K05852,
+hsa04020,Calcium signaling pathway,552,AVPR1A,K04226,
+hsa04020,Calcium signaling pathway,55283,MCOLN3,K04994,
+hsa04020,Calcium signaling pathway,553,AVPR1B,K04227,
+hsa04020,Calcium signaling pathway,5530,PPP3CA,K04348,3.1.3.16
+hsa04020,Calcium signaling pathway,5532,PPP3CB,K04348,3.1.3.16
+hsa04020,Calcium signaling pathway,5533,PPP3CC,K04348,3.1.3.16
+hsa04020,Calcium signaling pathway,5534,PPP3R1,K06268,
+hsa04020,Calcium signaling pathway,5535,PPP3R2,K06268,
+hsa04020,Calcium signaling pathway,5566,PRKACA,K04345,2.7.11.11
+hsa04020,Calcium signaling pathway,5567,PRKACB,K04345,2.7.11.11
+hsa04020,Calcium signaling pathway,5568,PRKACG,K04345,2.7.11.11
+hsa04020,Calcium signaling pathway,5578,PRKCA,K02677,2.7.11.13
+hsa04020,Calcium signaling pathway,5579,PRKCB,K19662,2.7.11.13
+hsa04020,Calcium signaling pathway,5582,PRKCG,K19663,2.7.11.13
+hsa04020,Calcium signaling pathway,56034,PDGFC,K05450,
+hsa04020,Calcium signaling pathway,56413,LTB4R2,K04297,
+hsa04020,Calcium signaling pathway,56848,SPHK2,K04718,2.7.1.91
+hsa04020,Calcium signaling pathway,57105,CYSLTR2,K04323,
+hsa04020,Calcium signaling pathway,57118,CAMK1D,K08794,2.7.11.17
+hsa04020,Calcium signaling pathway,57172,CAMK1G,K08794,2.7.11.17
+hsa04020,Calcium signaling pathway,57192,MCOLN1,K04992,
+hsa04020,Calcium signaling pathway,5724,PTAFR,K04279,
+hsa04020,Calcium signaling pathway,5731,PTGER1,K04258,
+hsa04020,Calcium signaling pathway,5733,PTGER3,K04260,
+hsa04020,Calcium signaling pathway,5737,PTGFR,K04262,
+hsa04020,Calcium signaling pathway,57620,STIM2,K18196,
+hsa04020,Calcium signaling pathway,5979,RET,K05126,2.7.10.1
+hsa04020,Calcium signaling pathway,623,BDKRB1,K03915,
+hsa04020,Calcium signaling pathway,624,BDKRB2,K03916,
+hsa04020,Calcium signaling pathway,6261,RYR1,K04961,
+hsa04020,Calcium signaling pathway,6262,RYR2,K04962,
+hsa04020,Calcium signaling pathway,6263,RYR3,K04963,
+hsa04020,Calcium signaling pathway,6543,SLC8A2,K05849,
+hsa04020,Calcium signaling pathway,6546,SLC8A1,K05849,
+hsa04020,Calcium signaling pathway,6547,SLC8A3,K05849,
+hsa04020,Calcium signaling pathway,6588,SLN,K22642,
+hsa04020,Calcium signaling pathway,6786,STIM1,K16059,
+hsa04020,Calcium signaling pathway,6865,TACR2,K04223,
+hsa04020,Calcium signaling pathway,6869,TACR1,K04222,
+hsa04020,Calcium signaling pathway,6870,TACR3,K04224,
+hsa04020,Calcium signaling pathway,6915,TBXA2R,K04264,
+hsa04020,Calcium signaling pathway,7039,TGFA,K08774,
+hsa04020,Calcium signaling pathway,7125,TNNC2,K12042,
+hsa04020,Calcium signaling pathway,7134,TNNC1,K05865,
+hsa04020,Calcium signaling pathway,7201,TRHR,K04282,
+hsa04020,Calcium signaling pathway,7416,VDAC1,K05862,
+hsa04020,Calcium signaling pathway,7417,VDAC2,K15040,
+hsa04020,Calcium signaling pathway,7419,VDAC3,K15041,
+hsa04020,Calcium signaling pathway,7422,VEGFA,K05448,
+hsa04020,Calcium signaling pathway,7423,VEGFB,K16858,
+hsa04020,Calcium signaling pathway,7424,VEGFC,K05449,
+hsa04020,Calcium signaling pathway,773,CACNA1A,K04344,
+hsa04020,Calcium signaling pathway,774,CACNA1B,K04849,
+hsa04020,Calcium signaling pathway,775,CACNA1C,K04850,
+hsa04020,Calcium signaling pathway,776,CACNA1D,K04851,
+hsa04020,Calcium signaling pathway,777,CACNA1E,K04852,
+hsa04020,Calcium signaling pathway,778,CACNA1F,K04853,
+hsa04020,Calcium signaling pathway,779,CACNA1S,K04857,
+hsa04020,Calcium signaling pathway,7852,CXCR4,K04189,
+hsa04020,Calcium signaling pathway,7942,TFEB,K15590,
+hsa04020,Calcium signaling pathway,801,CALM1,K02183,
+hsa04020,Calcium signaling pathway,80228,ORAI2,K16057,
+hsa04020,Calcium signaling pathway,80271,ITPKC,K00911,2.7.1.127
+hsa04020,Calcium signaling pathway,80310,PDGFD,K05450,
+hsa04020,Calcium signaling pathway,805,CALM2,K02183,
+hsa04020,Calcium signaling pathway,8074,FGF23,K22428,
+hsa04020,Calcium signaling pathway,808,CALM3,K02183,
+hsa04020,Calcium signaling pathway,810,CALML3,K02183,
+hsa04020,Calcium signaling pathway,814,CAMK4,K05869,2.7.11.17
+hsa04020,Calcium signaling pathway,815,CAMK2A,K04515,2.7.11.17
+hsa04020,Calcium signaling pathway,816,CAMK2B,K04515,2.7.11.17
+hsa04020,Calcium signaling pathway,817,CAMK2D,K04515,2.7.11.17
+hsa04020,Calcium signaling pathway,818,CAMK2G,K04515,2.7.11.17
+hsa04020,Calcium signaling pathway,83447,SLC25A31,K05863,
+hsa04020,Calcium signaling pathway,844,CASQ1,K23468,
+hsa04020,Calcium signaling pathway,845,CASQ2,K23445,
+hsa04020,Calcium signaling pathway,84812,PLCD4,K05857,3.1.4.11
+hsa04020,Calcium signaling pathway,84876,ORAI1,K16056,
+hsa04020,Calcium signaling pathway,8536,CAMK1,K08794,2.7.11.17
+hsa04020,Calcium signaling pathway,85366,MYLK2,K00907,2.7.11.18
+hsa04020,Calcium signaling pathway,8817,FGF18,K04358,
+hsa04020,Calcium signaling pathway,8822,FGF17,K04358,
+hsa04020,Calcium signaling pathway,8823,FGF16,K04358,
+hsa04020,Calcium signaling pathway,886,CCKAR,K04194,
+hsa04020,Calcium signaling pathway,887,CCKBR,K04195,
+hsa04020,Calcium signaling pathway,8877,SPHK1,K04718,2.7.1.91
+hsa04020,Calcium signaling pathway,8911,CACNA1I,K04856,
+hsa04020,Calcium signaling pathway,8912,CACNA1H,K04855,
+hsa04020,Calcium signaling pathway,8913,CACNA1G,K04854,
+hsa04020,Calcium signaling pathway,89832,CHRFAM7A,K04809,
+hsa04020,Calcium signaling pathway,89869,PLCZ1,K05861,3.1.4.11
+hsa04020,Calcium signaling pathway,90550,MCU,K20858,
+hsa04020,Calcium signaling pathway,9127,P2RX6,K05221,
+hsa04020,Calcium signaling pathway,91807,MYLK3,K00907,2.7.11.18
+hsa04020,Calcium signaling pathway,91860,CALML4,K02183,
+hsa04020,Calcium signaling pathway,93129,ORAI3,K16058,
+hsa04020,Calcium signaling pathway,952,CD38,K01242,
+hsa04020,Calcium signaling pathway,9630,GNA14,K04636,
+hsa04020,Calcium signaling pathway,9965,FGF19,K22603,

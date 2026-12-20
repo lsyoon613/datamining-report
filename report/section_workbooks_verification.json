@@ -1,0 +1,38 @@
+[
+  {
+    "section": "Chemical",
+    "tables": 19,
+    "rows_compared": 171339,
+    "cells_compared": 5588010,
+    "long_or_encoded_cells_restored": 0,
+    "bytes": 36331226,
+    "status": "PASS"
+  },
+  {
+    "section": "Protein",
+    "tables": 6,
+    "rows_compared": 140462,
+    "cells_compared": 3904136,
+    "long_or_encoded_cells_restored": 6,
+    "bytes": 59249441,
+    "status": "PASS"
+  },
+  {
+    "section": "Gene",
+    "tables": 23,
+    "rows_compared": 70711,
+    "cells_compared": 850219,
+    "long_or_encoded_cells_restored": 1,
+    "bytes": 6292775,
+    "status": "PASS"
+  },
+  {
+    "section": "Pathway",
+    "tables": 43,
+    "rows_compared": 47013,
+    "cells_compared": 440535,
+    "long_or_encoded_cells_restored": 0,
+    "bytes": 3275673,
+    "status": "PASS"
+  }
+]

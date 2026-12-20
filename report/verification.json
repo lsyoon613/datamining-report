@@ -1,0 +1,50 @@
+{
+  "cleanup": {
+    "deleted_skill_directories": 4,
+    "archived_files_hash_checked": 27
+  },
+  "chemical": {
+    "source_rows_compared_with_workbook": 373,
+    "table_receipts_checked": 11,
+    "raw_hashes_checked": 181
+  },
+  "cross_database": {
+    "raw_hashes_checked": 90,
+    "source_rows": {
+      "GDC_TCGA": 6,
+      "cBioPortal": 8,
+      "ClinPGx": 144,
+      "CTD": 1308,
+      "LINCS_iLINCS": 43,
+      "ClinicalTrials.gov": 190
+    },
+    "clinical_trials_query_rows": 190,
+    "clinical_trials_unique_nct": 168
+  },
+  "pathway": {
+    "tables_counted": 33,
+    "raw_hashes_checked": 493,
+    "diseases": [
+      "Alzheimer disease",
+      "Parkinson disease",
+      "Amyotrophic lateral sclerosis (ALS)",
+      "Multiple sclerosis (MS)",
+      "Depression",
+      "Schizophrenia",
+      "Bipolar disorder",
+      "Stroke",
+      "Huntington disease",
+      "Charcot-Marie-Tooth disease",
+      "Guillain-Barre syndrome",
+      "Spinal muscular atrophy"
+    ]
+  },
+  "document": {
+    "bytes": 53675,
+    "tables": 8,
+    "paragraphs": 78,
+    "zip_valid": true,
+    "rendering": "Not visually rendered; office renderer unavailable."
+  },
+  "checked_at_utc": "2026-11-18T06:24:05.079536+00:00"
+}

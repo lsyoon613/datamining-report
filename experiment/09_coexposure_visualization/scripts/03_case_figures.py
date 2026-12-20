@@ -1,0 +1,39 @@
+from pathlib import Path
+import pandas as pd
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+
+HERE=Path(__file__).resolve().parents[1]; OUT=HERE/"outputs"; FIG=HERE/"figures/case_studies"; FIG.mkdir(parents=True,exist_ok=True)
+
+def box(ax,x,y,w,h,text,color,fontsize=11):
+    ax.add_patch(FancyBboxPatch((x-w/2,y-h/2),w,h,boxstyle="round,pad=.012",facecolor=color,edgecolor="#2d3748",lw=1.2,zorder=2))
+    ax.text(x,y,text,ha="center",va="center",fontsize=fontsize,wrap=True,zorder=3)
+
+def main():
+    diversity=OUT/"diversity_selected_cases.csv"
+    cases=pd.read_csv(diversity if diversity.exists() else OUT/"top5_case_studies.csv",dtype=str)
+    if "case_id" not in cases:
+        cases["case_id"]=cases.chemical_a_name+"__"+cases.chemical_b_name
+    ev=pd.read_csv(OUT/"top5_case_evidence.csv",dtype=str)
+    for _,c in cases.iterrows():
+        cid=c.case_id; q=ev[ev.case_id==cid]
+        fig,ax=plt.subplots(figsize=(14,8));ax.set_xlim(0,1);ax.set_ylim(0,1);ax.axis("off")
+        ax.text(.05,.95,f"{c.chemical_a_name} + {c.chemical_b_name}",fontsize=20,weight="bold")
+        ax.text(.05,.915,"Evidence convergence schematic — not proof of synergy or causality",fontsize=10,color="#4a5568")
+        box(ax,.18,.76,.22,.10,c.chemical_a_name,"#f6ad55",13);box(ax,.18,.58,.22,.10,c.chemical_b_name,"#f6ad55",13)
+        ax.text(.18,.67,"co-exposure candidates",ha="center",fontsize=9,color="#9c4221")
+        layers=[("shared_protein",.80,"shared Protein","#63b3ed"),("shared_gene",.61,"shared Gene","#b794f4"),("shared_pathway",.42,"shared Pathway","#68d391"),("shared_clinical_outcome",.23,"clinical outcome","#fc8181")]
+        for et,y,label,color in layers:
+            z=q[q.evidence_type==et]
+            if z.empty: continue
+            vals=[]
+            for s in z.shared_features.dropna(): vals.extend(str(s).split(";"))
+            vals=list(dict.fromkeys([v for v in vals if v and v!="nan"]))[:6]
+            text=label+"\n"+"\n".join(vals) if vals else label
+            box(ax,.68,y,.40,.12,text,color,10)
+            ax.add_patch(FancyArrowPatch((.30,.76),(.48,y+.03),arrowstyle="-|>",mutation_scale=12,lw=1.5,color="#718096"))
+            ax.add_patch(FancyArrowPatch((.30,.58),(.48,y-.03),arrowstyle="-|>",mutation_scale=12,lw=1.5,color="#718096"))
+        ax.text(.05,.08,"Source layers: ChEMBL/CTD target evidence, pathway membership, SIDER reported adverse effects",fontsize=9,color="#4a5568")
+        fig.tight_layout();fig.savefig(FIG/f"{cid}_evidence_schematic.png",dpi=240);plt.close(fig)
+    print("case figures written to",FIG)
+if __name__=="__main__": main()

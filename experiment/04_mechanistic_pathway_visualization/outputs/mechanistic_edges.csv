@@ -1,0 +1,324 @@
+﻿pathway_id,pathway_name,source_node,target_node,relation_type,subtype_name,subtype_value
+hsa04720,Long-term potentiation,hsa04720:31,hsa04720:28,PPrel,compound,20
+hsa04720,Long-term potentiation,hsa04720:31,hsa04720:33,PPrel,compound,20
+hsa04720,Long-term potentiation,hsa04720:27,hsa04720:24,PPrel,compound,16
+hsa04720,Long-term potentiation,hsa04720:24,hsa04720:29,PPrel,compound,16
+hsa04720,Long-term potentiation,hsa04720:42,hsa04720:12,PPrel,compound,19
+hsa04720,Long-term potentiation,hsa04720:42,hsa04720:43,PPrel,compound,17
+hsa04720,Long-term potentiation,hsa04720:24,hsa04720:43,PPrel,compound,16
+hsa04720,Long-term potentiation,hsa04720:28,hsa04720:38,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:28,hsa04720:34,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:33,hsa04720:38,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:24,hsa04720:23,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:24,hsa04720:31,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:24,hsa04720:21,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:38,hsa04720:36,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:24,hsa04720:37,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:37,hsa04720:36,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:36,hsa04720:35,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:35,hsa04720:34,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:34,hsa04720:25,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:24,hsa04720:14,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:21,hsa04720:41,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:41,hsa04720:40,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:40,hsa04720:42,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:28,hsa04720:32,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:21,hsa04720:32,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:28,hsa04720:39,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:25,hsa04720:26,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:14,hsa04720:15,PPrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:39,hsa04720:30,PPrel,inhibition,--|
+hsa04720,Long-term potentiation,hsa04720:30,hsa04720:21,PPrel,inhibition,--|
+hsa04720,Long-term potentiation,hsa04720:23,hsa04720:39,PPrel,inhibition,--|
+hsa04720,Long-term potentiation,hsa04720:15,hsa04720:26,PPrel,binding/association,---
+hsa04720,Long-term potentiation,hsa04720:32,hsa04720:27,PPrel,indirect effect,..>
+hsa04720,Long-term potentiation,hsa04720:12,hsa04720:27,PPrel,indirect effect,..>
+hsa04720,Long-term potentiation,hsa04720:21,hsa04720:34,PPrel,indirect effect,..>
+hsa04720,Long-term potentiation,hsa04720:22,hsa04720:32,PCrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:22,hsa04720:27,PCrel,activation,-->
+hsa04720,Long-term potentiation,hsa04720:22,hsa04720:41,PCrel,activation,-->
+hsa04721,Synaptic vesicle cycle,hsa04721:11,hsa04721:158,PCrel,binding/association,---
+hsa04721,Synaptic vesicle cycle,hsa04721:91,hsa04721:87,PPrel,binding/association,---
+hsa04721,Synaptic vesicle cycle,hsa04721:192,hsa04721:190,PPrel,binding/association,---
+hsa04721,Synaptic vesicle cycle,hsa04721:192,hsa04721:191,PPrel,binding/association,---
+hsa04721,Synaptic vesicle cycle,hsa04721:90,hsa04721:88,PPrel,binding/association,---
+hsa04721,Synaptic vesicle cycle,hsa04721:186,hsa04721:87,PPrel,binding/association,---
+hsa04721,Synaptic vesicle cycle,hsa04721:87,hsa04721:93,PPrel,binding/association,---
+hsa04721,Synaptic vesicle cycle,hsa04721:164,hsa04721:165,PPrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:44,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:193,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:174,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:45,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:29,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:30,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:31,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:32,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:33,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:34,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:160,hsa04724:28,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:45,hsa04724:90,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:174,hsa04724:90,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:172,hsa04724:90,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:90,hsa04724:171,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:46,hsa04724:92,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:92,hsa04724:91,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:45,hsa04724:108,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:32,hsa04724:31,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:32,hsa04724:83,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:97,hsa04724:32,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:32,hsa04724:64,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:64,hsa04724:65,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:65,hsa04724:74,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:74,hsa04724:78,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:65,hsa04724:75,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:75,hsa04724:81,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:80,hsa04724:81,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:81,hsa04724:198,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:81,hsa04724:199,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:81,hsa04724:202,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:32,hsa04724:61,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:61,hsa04724:62,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:62,hsa04724:67,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:67,hsa04724:63,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:33,hsa04724:158,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:34,hsa04724:158,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:28,hsa04724:158,PCrel,activation,-->
+hsa04724,Glutamatergic synapse,hsa04724:90,hsa04724:46,PCrel,inhibition,--|
+hsa04724,Glutamatergic synapse,hsa04724:90,hsa04724:116,PCrel,inhibition,--|
+hsa04724,Glutamatergic synapse,hsa04724:171,hsa04724:116,PCrel,inhibition,--|
+hsa04724,Glutamatergic synapse,hsa04724:158,hsa04724:62,PCrel,inhibition,--|
+hsa04724,Glutamatergic synapse,hsa04724:31,hsa04724:209,PCrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:209,hsa04724:210,PCrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:210,hsa04724:211,PCrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:211,hsa04724:213,PCrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:213,hsa04724:212,PCrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:212,hsa04724:32,PCrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:32,hsa04724:205,PCrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:205,hsa04724:206,PCrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:206,hsa04724:78,PCrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:227,hsa04724:211,PPrel,binding/association,---
+hsa04724,Glutamatergic synapse,hsa04724:32,hsa04724:229,PPrel,binding/association,---
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:147,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:115,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:147,hsa04725:142,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:115,hsa04725:142,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:162,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:164,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:108,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:109,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:25,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:26,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:27,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:107,hsa04725:24,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:108,hsa04725:38,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:109,hsa04725:38,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:25,hsa04725:38,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:38,hsa04725:39,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:39,hsa04725:45,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:39,hsa04725:46,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:45,hsa04725:49,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:51,hsa04725:52,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:46,hsa04725:52,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:26,hsa04725:105,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:27,hsa04725:105,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:105,hsa04725:195,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:105,hsa04725:175,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:178,hsa04725:179,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:36,hsa04725:40,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:40,hsa04725:37,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:37,hsa04725:54,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:37,hsa04725:36,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:54,hsa04725:137,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:54,hsa04725:193,PCrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:193,hsa04725:150,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:24,hsa04725:189,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:189,hsa04725:150,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:151,hsa04725:152,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:37,hsa04725:134,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:134,hsa04725:135,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:142,hsa04725:65,PPrel,inhibition,--|
+hsa04725,Cholinergic synapse,hsa04725:105,hsa04725:36,PPrel,inhibition,--|
+hsa04725,Cholinergic synapse,hsa04725:137,hsa04725:134,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:150,hsa04725:151,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:175,hsa04725:176,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:176,hsa04725:177,PPrel,activation,-->
+hsa04725,Cholinergic synapse,hsa04725:177,hsa04725:178,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:148,hsa04726:27,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:27,hsa04726:135,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:135,hsa04726:136,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:136,hsa04726:142,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:142,hsa04726:141,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:143,hsa04726:138,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:55,hsa04726:117,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:117,hsa04726:120,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:117,hsa04726:37,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:37,hsa04726:38,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:46,hsa04726:50,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:52,hsa04726:53,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:47,hsa04726:53,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:37,hsa04726:119,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:55,hsa04726:125,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:55,hsa04726:25,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:25,hsa04726:34,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:34,hsa04726:35,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:39,hsa04726:36,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:97,hsa04726:39,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:92,hsa04726:93,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:103,hsa04726:93,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:93,hsa04726:166,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:172,hsa04726:170,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:173,hsa04726:167,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:93,hsa04726:180,PPrel,inhibition,--|
+hsa04726,Serotonergic synapse,hsa04726:170,hsa04726:168,PPrel,inhibition,--|
+hsa04726,Serotonergic synapse,hsa04726:154,hsa04726:35,PPrel,inhibition,--|
+hsa04726,Serotonergic synapse,hsa04726:197,hsa04726:198,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:198,hsa04726:199,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:178,hsa04726:197,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:178,hsa04726:171,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:178,hsa04726:170,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:55,hsa04726:92,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:55,hsa04726:103,PCrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:93,hsa04726:181,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:93,hsa04726:35,PPrel,inhibition,--|
+hsa04726,Serotonergic synapse,hsa04726:169,hsa04726:170,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:199,hsa04726:169,PPrel,activation,-->
+hsa04726,Serotonergic synapse,hsa04726:171,hsa04726:169,PPrel,inhibition,--|
+hsa04727,GABAergic synapse,hsa04727:79,hsa04727:106,PPrel,activation,-->
+hsa04727,GABAergic synapse,hsa04727:116,hsa04727:119,PCrel,activation,-->
+hsa04727,GABAergic synapse,hsa04727:119,hsa04727:117,PCrel,activation,-->
+hsa04727,GABAergic synapse,hsa04727:23,hsa04727:72,PPrel,activation,-->
+hsa04727,GABAergic synapse,hsa04727:72,hsa04727:90,PPrel,activation,-->
+hsa04727,GABAergic synapse,hsa04727:106,hsa04727:116,PPrel,inhibition,--|
+hsa04727,GABAergic synapse,hsa04727:106,hsa04727:48,PPrel,inhibition,--|
+hsa04727,GABAergic synapse,hsa04727:72,hsa04727:147,PPrel,inhibition,--|
+hsa04727,GABAergic synapse,hsa04727:142,hsa04727:146,PPrel,binding/association,---
+hsa04727,GABAergic synapse,hsa04727:129,hsa04727:128,PPrel,binding/association,---
+hsa04727,GABAergic synapse,hsa04727:128,hsa04727:130,PPrel,binding/association,---
+hsa04727,GABAergic synapse,hsa04727:132,hsa04727:131,PPrel,binding/association,---
+hsa04727,GABAergic synapse,hsa04727:131,hsa04727:133,PPrel,binding/association,---
+hsa04727,GABAergic synapse,hsa04727:75,hsa04727:124,PPrel,binding/association,---
+hsa04727,GABAergic synapse,hsa04727:72,hsa04727:32,PPrel,inhibition,--|
+hsa04727,GABAergic synapse,hsa04727:35,hsa04727:79,PCrel,activation,-->
+hsa04727,GABAergic synapse,hsa04727:35,hsa04727:75,PCrel,activation,-->
+hsa04727,GABAergic synapse,hsa04727:35,hsa04727:154,PCrel,activation,-->
+hsa04727,GABAergic synapse,hsa04727:35,hsa04727:23,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:55,hsa04728:159,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:159,hsa04728:60,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:55,hsa04728:125,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:55,hsa04728:115,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:55,hsa04728:24,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:55,hsa04728:116,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:55,hsa04728:92,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:115,hsa04728:37,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:37,hsa04728:38,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:38,hsa04728:46,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:46,hsa04728:50,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:38,hsa04728:47,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:52,hsa04728:179,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:52,hsa04728:53,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:47,hsa04728:53,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:52,hsa04728:103,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:115,hsa04728:34,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:24,hsa04728:37,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:24,hsa04728:34,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:34,hsa04728:35,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:35,hsa04728:39,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:39,hsa04728:36,PCrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:36,hsa04728:103,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:36,hsa04728:104,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:36,hsa04728:105,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:53,hsa04728:123,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:105,hsa04728:123,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:179,hsa04728:145,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:104,hsa04728:153,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:145,hsa04728:104,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:153,hsa04728:181,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:145,hsa04728:181,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:153,hsa04728:196,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:153,hsa04728:195,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:36,hsa04728:171,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:36,hsa04728:181,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:36,hsa04728:196,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:36,hsa04728:195,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:116,hsa04728:93,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:93,hsa04728:163,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:92,hsa04728:93,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:92,hsa04728:218,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:93,hsa04728:162,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:93,hsa04728:171,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:98,hsa04728:196,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:98,hsa04728:219,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:98,hsa04728:220,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:125,hsa04728:112,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:93,hsa04728:35,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:93,hsa04728:38,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:179,hsa04728:146,PPrel,activation,-->
+hsa04728,Dopaminergic synapse,hsa04728:115,hsa04728:217,PPrel,binding/association,---
+hsa04728,Dopaminergic synapse,hsa04728:149,hsa04728:97,PPrel,inhibition,--|
+hsa04728,Dopaminergic synapse,hsa04728:97,hsa04728:98,PPrel,inhibition,--|
+hsa04020,Calcium signaling pathway,hsa04020:80,hsa04020:83,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:83,hsa04020:78,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:82,hsa04020:81,PPrel,inhibition,--|
+hsa04020,Calcium signaling pathway,hsa04020:81,hsa04020:79,PPrel,inhibition,--|
+hsa04020,Calcium signaling pathway,hsa04020:56,hsa04020:59,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:74,hsa04020:64,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:67,hsa04020:74,PPrel,binding/association,---
+hsa04020,Calcium signaling pathway,hsa04020:48,hsa04020:74,PPrel,binding/association,---
+hsa04020,Calcium signaling pathway,hsa04020:78,hsa04020:82,PPrel,compound,45
+hsa04020,Calcium signaling pathway,hsa04020:65,hsa04020:66,PPrel,compound,43
+hsa04020,Calcium signaling pathway,hsa04020:69,hsa04020:66,PPrel,compound,43
+hsa04020,Calcium signaling pathway,hsa04020:59,hsa04020:66,PPrel,compound,43
+hsa04020,Calcium signaling pathway,hsa04020:54,hsa04020:66,PPrel,compound,43
+hsa04020,Calcium signaling pathway,hsa04020:62,hsa04020:66,PPrel,compound,43
+hsa04020,Calcium signaling pathway,hsa04020:65,hsa04020:49,PPrel,compound,41
+hsa04020,Calcium signaling pathway,hsa04020:69,hsa04020:49,PPrel,compound,41
+hsa04020,Calcium signaling pathway,hsa04020:59,hsa04020:49,PPrel,compound,41
+hsa04020,Calcium signaling pathway,hsa04020:54,hsa04020:49,PPrel,compound,41
+hsa04020,Calcium signaling pathway,hsa04020:62,hsa04020:49,PPrel,compound,41
+hsa04020,Calcium signaling pathway,hsa04020:52,hsa04020:68,PPrel,compound,36
+hsa04020,Calcium signaling pathway,hsa04020:42,hsa04020:85,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:54,hsa04020:44,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:52,hsa04020:40,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:52,hsa04020:39,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:42,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:79,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:184,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:86,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:73,hsa04020:57,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:57,hsa04020:69,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:68,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:66,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:75,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:74,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:50,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:49,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:28,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:74,hsa04020:30,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:74,hsa04020:29,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:74,hsa04020:31,PPrel,binding/association,---
+hsa04020,Calcium signaling pathway,hsa04020:47,hsa04020:74,PPrel,binding/association,---
+hsa04020,Calcium signaling pathway,hsa04020:46,hsa04020:34,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:46,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:55,hsa04020:59,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:70,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:71,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:72,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:84,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:58,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:35,hsa04020:65,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:61,hsa04020:38,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:147,hsa04020:70,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:52,hsa04020:51,PPrel,compound,37
+hsa04020,Calcium signaling pathway,hsa04020:51,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:157,hsa04020:185,PPrel,binding/association,---
+hsa04020,Calcium signaling pathway,hsa04020:166,hsa04020:158,PPrel,binding/association,---
+hsa04020,Calcium signaling pathway,hsa04020:164,hsa04020:79,PPrel,binding/association,---
+hsa04020,Calcium signaling pathway,hsa04020:171,hsa04020:51,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:171,hsa04020:170,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:170,hsa04020:35,PCrel,,
+hsa04020,Calcium signaling pathway,hsa04020:174,hsa04020:56,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:175,hsa04020:79,PPrel,inhibition,--|
+hsa04020,Calcium signaling pathway,hsa04020:71,hsa04020:68,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:48,hsa04020:181,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:48,hsa04020:183,PPrel,activation,-->
+hsa04020,Calcium signaling pathway,hsa04020:35,hsa04020:77,PCrel,,

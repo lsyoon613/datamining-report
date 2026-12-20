@@ -1,0 +1,31 @@
+{
+  "registry_chemicals": 4990,
+  "class_counts": {
+    "neurotoxicity_relevant_chemical": 2718,
+    "medicine_or_drug_candidate": 1951,
+    "controlled_substance": 320,
+    "toxicity_annotation_candidate": 1
+  },
+  "specific_class_counts": {
+    "neurotoxicity_relevant_chemical": 2658,
+    "medicine_or_drug_candidate": 1945,
+    "controlled_substance": 320,
+    "pesticide_candidate": 18,
+    "environmental_candidate": 14,
+    "cosmetic_candidate": 14,
+    "natural_product_candidate": 11,
+    "food_additive_candidate": 9,
+    "toxicity_annotation_candidate": 1
+  },
+  "confidence_counts": {
+    "screening": 4604,
+    "source_confirmed": 320,
+    "candidate_requires_verification": 66
+  },
+  "scope_role_counts": {
+    "primary_exposure_class": 4669,
+    "reference_class": 320,
+    "context_class": 1
+  },
+  "note": "Specific keyword classes are candidates requiring source verification; they are not toxicological verdicts."
+}

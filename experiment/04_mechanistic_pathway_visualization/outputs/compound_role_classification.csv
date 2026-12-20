@@ -1,0 +1,11 @@
+﻿compound_id,compound_name,compound_role,role_source,confidence
+C00076,Calcium ion,second_messenger,KEGG,high
+C00002,ATP,energy_cofactor,KEGG,high
+C00035,GTP,signaling_nucleotide,KEGG,high
+C00575,cAMP,second_messenger,KEGG,high
+C00942,cGMP,second_messenger,KEGG,high
+C00165,Diacylglycerol,second_messenger,KEGG,high
+C01245,"Inositol 1,4,5-trisphosphate",second_messenger,KEGG,high
+C00445,"Phosphatidylinositol 4,5-bisphosphate",second_messenger_precursor,KEGG,medium
+C00022,Pyruvate,metabolite,KEGG,high
+C00031,Glucose,metabolite,KEGG,high

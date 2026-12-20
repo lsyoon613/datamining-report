@@ -1,0 +1,1061 @@
+﻿entity_id,source_db,source_table,entity_type,name,cas_rn,cid,chembl_id,mesh_id,stitch_flat_id,stitch_stereo_id,matched_cid,matched_chembl_id,merge_key,merge_skeleton,formula,mw,heavy_atoms,formal_charge,n_stereo_centers,n_defined_stereo,tpsa,clogp,hbd,hba,rotb,rings,fsp3,n_fragments_input,tautomer_changed,resolution_method,n_structure_candidates,resolution_status
+CTD:C000515,CTD,T005_ctd_neuro_curated_all,chemical,cremophor EL,63393-92-0,,,C000515,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000589286,CTD,T005_ctd_neuro_curated_all,chemical,2-(4-methoxyphenyl)ethyl-2-acetamido-2-deoxyglucopyranoside,,,,C000589286,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000593032,CTD,T005_ctd_neuro_curated_all,chemical,PGW5 compound,,,,C000593032,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000597426,CTD,T005_ctd_neuro_curated_all,chemical,"N-(1,2,3,5,6,7-hexahydro-S-indacen-4-ylcarbamoyl)-4-(2-hydroxy-2-propanyl)-2-furansulfonamide",,,,C000597426,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000597780,CTD,T005_ctd_neuro_curated_all,chemical,28-O-caffeoyl betulin,,,,C000597780,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000600499,CTD,T005_ctd_neuro_curated_all,chemical,alpha-phenylseleno citronellal,,,,C000600499,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000603178,CTD,T005_ctd_neuro_curated_all,chemical,G36 compound,,,,C000603178,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000603971,CTD,T005_ctd_neuro_curated_all,chemical,3-(1-azepanylsulfonyl)-N-(3-bromphenyl)benzamide,,,,C000603971,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000604852,CTD,T005_ctd_neuro_curated_all,chemical,6-methyl-3-(2-nitro-1-(thiophen-2-yl)propyl)-2-phenyl-1H-indole,,,,C000604852,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000605449,CTD,T005_ctd_neuro_curated_all,chemical,Kai-Xin-San,,,,C000605449,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000605453,CTD,T005_ctd_neuro_curated_all,chemical,huanglian-jie-du decoction,,,,C000605453,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000608435,CTD,T005_ctd_neuro_curated_all,chemical,N-desmethylacetamiprid,,,,C000608435,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000609944,CTD,T005_ctd_neuro_curated_all,chemical,Fortasyn Connect,,,,C000609944,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000613980,CTD,T005_ctd_neuro_curated_all,chemical,methyl 2-(1-(4-fluorobenzyl)-1H-indazole-3-carboxamido)-3-methylbutanoate,,,,C000613980,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000614067,CTD,T005_ctd_neuro_curated_all,chemical,AKT activator SC79,,,,C000614067,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000618732,CTD,T005_ctd_neuro_curated_all,chemical,5'-chloro-5'-deoxy-N6-(norborn-2-yl)adenosine,,,,C000618732,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000620716,CTD,T005_ctd_neuro_curated_all,chemical,Angong Niuhuang Pill,,,,C000620716,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000620717,CTD,T005_ctd_neuro_curated_all,chemical,kuntai capsule,,,,C000620717,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000627295,CTD,T005_ctd_neuro_curated_all,chemical,HUF-101,,,,C000627295,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000628281,CTD,T005_ctd_neuro_curated_all,chemical,novichok,,,,C000628281,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000628733,CTD,T005_ctd_neuro_curated_all,chemical,1-(4-bromobenzoyl)-3-(4-ferrocenylphenyl) urea,,,,C000628733,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000629279,CTD,T005_ctd_neuro_curated_all,chemical,onabotulinum toxin A,,,,C000629279,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000632706,CTD,T005_ctd_neuro_curated_all,chemical,HNK-102,,,,C000632706,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000633464,CTD,T005_ctd_neuro_curated_all,chemical,DE-EDCP,,,,C000633464,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000654686,CTD,T005_ctd_neuro_curated_all,chemical,zearalenone-14-glucoside,,,,C000654686,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000654848,CTD,T005_ctd_neuro_curated_all,chemical,viltolarsen,,,,C000654848,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000715613,CTD,T005_ctd_neuro_curated_all,chemical,ZIF-8 metal-organic framework,,,,C000715613,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000719156,CTD,T005_ctd_neuro_curated_all,chemical,cannabinoid CB2 receptor agonist ABK5,,,,C000719156,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000721091,CTD,T005_ctd_neuro_curated_all,chemical,MTDZ compound,,,,C000721091,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000728228,CTD,T005_ctd_neuro_curated_all,chemical,Qilong,,,,C000728228,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C000728638,CTD,T005_ctd_neuro_curated_all,chemical,Yindan Xinnaotong,,,,C000728638,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C002022,CTD,T005_ctd_neuro_curated_all,chemical,N-acetylmannosamine,4773-29-9,,,C002022,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C004282,CTD,T005_ctd_neuro_curated_all,chemical,periodate-oxidized adenosine 5'-triphosphate,,,,C004282,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C004691,CTD,T005_ctd_neuro_curated_all,chemical,colistinmethanesulfonic acid,12705-41-8,,,C004691,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C005082,CTD,T005_ctd_neuro_curated_all,chemical,notexin,37223-96-4,,,C005082,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C005152,CTD,T005_ctd_neuro_curated_all,chemical,lipostabil,11096-62-1,,,C005152,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C005842,CTD,T005_ctd_neuro_curated_all,chemical,6-hydroxy-5-((p- sulfophenyl)azo)-2-naphthalenesulfonic acid disodium salt,,,,C005842,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C006399,CTD,T005_ctd_neuro_curated_all,chemical,"pseudoephedrine, triprolidine drug combination",,,,C006399,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C006952,CTD,T005_ctd_neuro_curated_all,chemical,cerebrolysin,12656-61-0,,,C006952,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C007630,CTD,T005_ctd_neuro_curated_all,chemical,estradiol 17 beta-cypionate,,,,C007630,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C007789,CTD,T005_ctd_neuro_curated_all,chemical,fucoidan,9072-19-9,,,C007789,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C007858,CTD,T005_ctd_neuro_curated_all,chemical,glucuronyl glucosamine glycan sulfate,,,,C007858,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C008958,CTD,T005_ctd_neuro_curated_all,chemical,polyestradiol phosphate,28014-46-2,,,C008958,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C009252,CTD,T005_ctd_neuro_curated_all,chemical,"fructus schizandrae, radix ginseng, radix ophiopogonis drug combination",,,,C009252,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C009680,CTD,T005_ctd_neuro_curated_all,chemical,VX-agent,,,,C009680,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C009907,CTD,T005_ctd_neuro_curated_all,chemical,2-methylcyclopentadienyl manganese tricarbonyl,12108-13-3,,,C009907,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C010071,CTD,T005_ctd_neuro_curated_all,chemical,"benzocaine, butyl aminobenzoate, tetracaine drug combination",,,,C010071,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C010491,CTD,T005_ctd_neuro_curated_all,chemical,neurotropin,57657-35-9,,,C010491,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C011244,CTD,T005_ctd_neuro_curated_all,chemical,corticosteroid methanetriol mixture,,,,C011244,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C011499,CTD,T005_ctd_neuro_curated_all,chemical,methanol extraction residue (MER) tubercle bacillus fraction,,,,C011499,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C011664,CTD,T005_ctd_neuro_curated_all,chemical,antivitamins K,,,,C011664,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C012559,CTD,T005_ctd_neuro_curated_all,chemical,Stoddard solvent,8052-41-3,,,C012559,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C014118,CTD,T005_ctd_neuro_curated_all,chemical,"Gramicidin, Neomycin Sulfate, Nystatin, Triamcinolone Acetonide Drug Combination",,,,C014118,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C014121,CTD,T005_ctd_neuro_curated_all,chemical,neuromelanin,,,,C014121,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C014553,CTD,T005_ctd_neuro_curated_all,chemical,MOPP protocol,,,,C014553,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C015424,CTD,T005_ctd_neuro_curated_all,chemical,peppermint oil,8006-90-4,,,C015424,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C016070,CTD,T005_ctd_neuro_curated_all,chemical,"dexamethasone, neomycin, polymyxin B drug combination",,,,C016070,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C017652,CTD,T005_ctd_neuro_curated_all,chemical,paregoric,8029-99-0,,,C017652,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C018231,CTD,T005_ctd_neuro_curated_all,chemical,"aspirin, caffeine, phenacetin drug combination",,,,C018231,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C020273,CTD,T005_ctd_neuro_curated_all,chemical,dendrotoxin,74811-93-1,,,C020273,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C020481,CTD,T005_ctd_neuro_curated_all,chemical,alcoholic prolamine solution,91196-33-7,,,C020481,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C022834,CTD,T005_ctd_neuro_curated_all,chemical,miglyol 812,37332-31-3,,,C022834,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C023609,CTD,T005_ctd_neuro_curated_all,chemical,6'-iododihydropapaverine,,,,C023609,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C024657,CTD,T005_ctd_neuro_curated_all,chemical,"benzathine benzylpenicillin, procaine benzylpenicillin, drug combination",,,,C024657,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C024746,CTD,T005_ctd_neuro_curated_all,chemical,tobacco tar,,,,C024746,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C025667,CTD,T005_ctd_neuro_curated_all,chemical,prothrombin complex concentrates,37224-63-8,,,C025667,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C027423,CTD,T005_ctd_neuro_curated_all,chemical,aroclor 1242,53469-21-9,,,C027423,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C027492,CTD,T005_ctd_neuro_curated_all,chemical,Huang Qi,,,,C027492,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C027793,CTD,T005_ctd_neuro_curated_all,chemical,mustard oil,8007-40-7,,,C027793,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C028498,CTD,T005_ctd_neuro_curated_all,chemical,evening primrose oil,,,,C028498,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C031388,CTD,T005_ctd_neuro_curated_all,chemical,heparin-dihydergot,,,,C031388,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C032731,CTD,T005_ctd_neuro_curated_all,chemical,vitexin,521-33-5,,,C032731,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C032815,CTD,T005_ctd_neuro_curated_all,chemical,canatoxin,80701-28-6,,,C032815,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C033990,CTD,T005_ctd_neuro_curated_all,chemical,K.H.3,,,,C033990,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C034039,CTD,T005_ctd_neuro_curated_all,chemical,"clopamide, pindolol drug combination",,,,C034039,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C034321,CTD,T005_ctd_neuro_curated_all,chemical,aphantoxin,77238-17-6,,,C034321,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C034456,CTD,T005_ctd_neuro_curated_all,chemical,CMF regimen,,,,C034456,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C034483,CTD,T005_ctd_neuro_curated_all,chemical,PVB protocol,,,,C034483,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C034631,CTD,T005_ctd_neuro_curated_all,chemical,CMFVP protocol,,,,C034631,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C034857,CTD,T005_ctd_neuro_curated_all,chemical,ACOMLA protocol,,,,C034857,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C034868,CTD,T005_ctd_neuro_curated_all,chemical,CPDD protocol,,,,C034868,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C035353,CTD,T005_ctd_neuro_curated_all,chemical,M-BACOD protocol,,,,C035353,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C035838,CTD,T005_ctd_neuro_curated_all,chemical,danaparoid,83513-48-8,,,C035838,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C036337,CTD,T005_ctd_neuro_curated_all,chemical,VAP-cyclo protocol,,,,C036337,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C036604,CTD,T005_ctd_neuro_curated_all,chemical,esmolol,84057-94-3,,,C036604,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C037330,CTD,T005_ctd_neuro_curated_all,chemical,"caffeine, ergotamine drug combination",,,,C037330,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C038462,CTD,T005_ctd_neuro_curated_all,chemical,shakuyaku-kanzoh-toh,,,,C038462,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C039527,CTD,T005_ctd_neuro_curated_all,chemical,naloxone-6-spirohydantoin,87872-71-7,,,C039527,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C041041,CTD,T005_ctd_neuro_curated_all,chemical,VAD I protocol,,,,C041041,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C042579,CTD,T005_ctd_neuro_curated_all,chemical,Liuwei Dihuang Decoction,,,,C042579,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C042705,CTD,T005_ctd_neuro_curated_all,chemical,pegaspargase,,,,C042705,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C043566,CTD,T005_ctd_neuro_curated_all,chemical,succinylaminoimidazole carboxamide riboside,,,,C043566,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C044361,CTD,T005_ctd_neuro_curated_all,chemical,M-VAC protocol,,,,C044361,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C044959,CTD,T005_ctd_neuro_curated_all,chemical,"captopril, hydrochlorothiazide drug combination",,,,C044959,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C045626,CTD,T005_ctd_neuro_curated_all,chemical,Nyquil,,,,C045626,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C045718,CTD,T005_ctd_neuro_curated_all,chemical,lavender oil,,,,C045718,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C045965,CTD,T005_ctd_neuro_curated_all,chemical,suanzaorentang,,,,C045965,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C046405,CTD,T005_ctd_neuro_curated_all,chemical,ephedran,,,,C046405,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C047727,CTD,T005_ctd_neuro_curated_all,chemical,VADIC protocol,,,,C047727,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C050739,CTD,T005_ctd_neuro_curated_all,chemical,interferon alfacon-1,118390-30-0,,,C050739,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C051760,CTD,T005_ctd_neuro_curated_all,chemical,OC-HDP protocol,,,,C051760,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C052090,CTD,T005_ctd_neuro_curated_all,chemical,antineoplaston A5,,,,C052090,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C052846,CTD,T005_ctd_neuro_curated_all,chemical,PROMACE-CytaBOM protocol,,,,C052846,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C053972,CTD,T005_ctd_neuro_curated_all,chemical,micrurus venom,,,,C053972,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C054084,CTD,T005_ctd_neuro_curated_all,chemical,COFP protocol 2,,,,C054084,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C056590,CTD,T005_ctd_neuro_curated_all,chemical,cortexin,83270-84-2,,,C056590,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C056903,CTD,T005_ctd_neuro_curated_all,chemical,VAB-6 regimen,,,,C056903,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C057940,CTD,T005_ctd_neuro_curated_all,chemical,Tropamine,,,,C057940,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C057941,CTD,T005_ctd_neuro_curated_all,chemical,SAAVE,120478-60-6,,,C057941,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C059765,CTD,T005_ctd_neuro_curated_all,chemical,"amphotericin B, deoxycholate drug combination",87687-70-5,,,C059765,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C059835,CTD,T005_ctd_neuro_curated_all,chemical,"tissue plasminogen activator-(staphylococcal A, B fragment) dimer",,,,C059835,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C062969,CTD,T005_ctd_neuro_curated_all,chemical,"caffeine, chlorpheniramine, dihydrocodeine, methylephedrine drug combination",,,,C062969,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C063124,CTD,T005_ctd_neuro_curated_all,chemical,ELF protocol,,,,C063124,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C063170,CTD,T005_ctd_neuro_curated_all,chemical,Ginkgo biloba extract,,,,C063170,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C066308,CTD,T005_ctd_neuro_curated_all,chemical,JET protocol,,,,C066308,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C068645,CTD,T005_ctd_neuro_curated_all,chemical,duteplase,120608-46-0,,,C068645,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C070417,CTD,T005_ctd_neuro_curated_all,chemical,"(3R)-((2,3-dihydro-5-methyl-3-((4-morpholinyl)methyl)pyrrolo-(1,2,3-de)-1,4-benzoxazin-6-yl)(1-naphthalenyl))methanone",,,,C070417,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C072046,CTD,T005_ctd_neuro_curated_all,chemical,CTCb regimen,,,,C072046,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C074754,CTD,T005_ctd_neuro_curated_all,chemical,Mentat,,,,C074754,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C077194,CTD,T005_ctd_neuro_curated_all,chemical,AIEOP acute lymphoblastic leukemia protocol,,,,C077194,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C077750,CTD,T005_ctd_neuro_curated_all,chemical,Rhino-Caps,,,,C077750,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C083640,CTD,T005_ctd_neuro_curated_all,chemical,"acetaminophen, hydrocodone drug combination",,,,C083640,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C085074,CTD,T005_ctd_neuro_curated_all,chemical,Walsh peptide,,,,C085074,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C087490,CTD,T005_ctd_neuro_curated_all,chemical,FLAG protocol,,,,C087490,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C087896,CTD,T005_ctd_neuro_curated_all,chemical,reteplase,133652-38-7,,,C087896,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C089957,CTD,T005_ctd_neuro_curated_all,chemical,BMS 181339,,,,C089957,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C090019,CTD,T005_ctd_neuro_curated_all,chemical,8-sulfocholecystokinin octapeptide,,,,C090019,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C090411,CTD,T005_ctd_neuro_curated_all,chemical,Adderall,,,,C090411,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C091884,CTD,T005_ctd_neuro_curated_all,chemical,VIP-E protocol,,,,C091884,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C092006,CTD,T005_ctd_neuro_curated_all,chemical,7-Ala-angiotensin (1-7),,,,C092006,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C092038,CTD,T005_ctd_neuro_curated_all,chemical,antineoplaston AS 2-1,104624-98-8,,,C092038,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C092061,CTD,T005_ctd_neuro_curated_all,chemical,"6,7-dibromo-5-nitro-2,3-quinoxalinedione",,,,C092061,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C092337,CTD,T005_ctd_neuro_curated_all,chemical,1-(2-(tris(4-methoxyphenyl)methoxy)ethyl)-3-piperidinecarboxylic acid,,,,C092337,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C092704,CTD,T005_ctd_neuro_curated_all,chemical,MINE protocol,,,,C092704,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C094992,CTD,T005_ctd_neuro_curated_all,chemical,COPE regimen,,,,C094992,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C095424,CTD,T005_ctd_neuro_curated_all,chemical,CF regimen,,,,C095424,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C095429,CTD,T005_ctd_neuro_curated_all,chemical,3-(4'-chlorophenyl)-2-(3'-phenylisoxazol-5'-yl)tropane,,,,C095429,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C095444,CTD,T005_ctd_neuro_curated_all,chemical,saiko-ka-ryukotsu-borei-to,,,,C095444,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C095591,CTD,T005_ctd_neuro_curated_all,chemical,chan su,,,,C095591,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C095804,CTD,T005_ctd_neuro_curated_all,chemical,"(+)-(S)-5,5-dimethylmorpholinyl-2-acetic acid",,,,C095804,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C095911,CTD,T005_ctd_neuro_curated_all,chemical,polycyclic aromatic hydrocarbons-DNA adduct,,,,C095911,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C096323,CTD,T005_ctd_neuro_curated_all,chemical,rimabotulinumtoxinB,,,,C096323,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C096326,CTD,T005_ctd_neuro_curated_all,chemical,botulinum toxin type E,,,,C096326,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C097008,CTD,T005_ctd_neuro_curated_all,chemical,ESHAP regimen,,,,C097008,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C097188,CTD,T005_ctd_neuro_curated_all,chemical,polyglutamine,26700-71-0,,,C097188,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C098534,CTD,T005_ctd_neuro_curated_all,chemical,EC regimen,,,,C098534,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C098607,CTD,T005_ctd_neuro_curated_all,chemical,JP8 aviation fuel,,,,C098607,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C098657,CTD,T005_ctd_neuro_curated_all,chemical,"5-amino-7-(2-phenylethyl)-2-(2-furyl)pyrazolo(4,3-e)-1,2,4-triazolo(1,5-c)pyrimidine",,,,C098657,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C098725,CTD,T005_ctd_neuro_curated_all,chemical,ET 126,,,,C098725,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C099950,CTD,T005_ctd_neuro_curated_all,chemical,Ephedrae herba,,,,C099950,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C100119,CTD,T005_ctd_neuro_curated_all,chemical,imidazole mustard,5034-77-5,,,C100119,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C100416,CTD,T005_ctd_neuro_curated_all,chemical,peginterferon alfa-2a,,,,C100416,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C101574,CTD,T005_ctd_neuro_curated_all,chemical,chuangxiong extract,,,,C101574,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C103321,CTD,T005_ctd_neuro_curated_all,chemical,4-O-(sulfamoyl)-N-tetradecanoyltyramine,,,,C103321,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C104331,CTD,T005_ctd_neuro_curated_all,chemical,cyclopropyl-4-phosphonophenylglycine,,,,C104331,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C104450,CTD,T005_ctd_neuro_curated_all,chemical,25-hydroxyvitamin D,,,,C104450,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C104916,CTD,T005_ctd_neuro_curated_all,chemical,BDP 29,,,,C104916,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C105338,CTD,T005_ctd_neuro_curated_all,chemical,makatoxin I,,,,C105338,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C105370,CTD,T005_ctd_neuro_curated_all,chemical,selol,176669-95-7,,,C105370,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C106429,CTD,T005_ctd_neuro_curated_all,chemical,"caffeine, codeine, acetaminophen, propyphenazone drug combination",,,,C106429,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C106996,CTD,T005_ctd_neuro_curated_all,chemical,NRA 0045,,,,C106996,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C108123,CTD,T005_ctd_neuro_curated_all,chemical,"4-amino-5-(4-methylphenyl)-7-(tert-butyl)pyrazolo(3,4-d)pyrimidine",,,,C108123,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C108531,CTD,T005_ctd_neuro_curated_all,chemical,"N-(3-(2-dimethylamino)ethoxy-4-methoxyphenyl)-2'-methyl-4'-(5-methyl-1,2,4-oxadiazol-3-yl)-(1,1'-biphenyl)-4-carboxamide",,,,C108531,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C109602,CTD,T005_ctd_neuro_curated_all,chemical,"3-(2-(4-(3-chloro-2-methylphenyl)1-piperazinyl)ethyl)5,6-dimethoxy-1-(4-imidazolylmethyl)-1H-indazol dihydrochloride 3.5 hydrate",,,,C109602,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C111043,CTD,T005_ctd_neuro_curated_all,chemical,TP protocol,,,,C111043,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C111745,CTD,T005_ctd_neuro_curated_all,chemical,PNU 166945,,,,C111745,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C112266,CTD,T005_ctd_neuro_curated_all,chemical,MRZ 2-576,,,,C112266,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C112381,CTD,T005_ctd_neuro_curated_all,chemical,cysteinyl-leukotriene,,,,C112381,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C112418,CTD,T005_ctd_neuro_curated_all,chemical,32-ascomycinyloxyacetic acid,,,,C112418,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C113202,CTD,T005_ctd_neuro_curated_all,chemical,phenylalanyl corticotropin-releasing factor (12-41),,,,C113202,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C113602,CTD,T005_ctd_neuro_curated_all,chemical,MSX 3 compound,,,,C113602,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C113896,CTD,T005_ctd_neuro_curated_all,chemical,dimethoxy-4-indophenyl-2-aminopropane,,,,C113896,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C114843,CTD,T005_ctd_neuro_curated_all,chemical,incomplete Freund's adjuvant,,,,C114843,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C115056,CTD,T005_ctd_neuro_curated_all,chemical,NC 1900,,,,C115056,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C115236,CTD,T005_ctd_neuro_curated_all,chemical,"MDL 100,151",,,,C115236,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C115558,CTD,T005_ctd_neuro_curated_all,chemical,conotoxin AuIB,,,,C115558,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C116322,CTD,T005_ctd_neuro_curated_all,chemical,4-benzhydryloxy-1-(3-(1H-tetrazol-5-yl-)-propyl)piperidine,,,,C116322,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C116581,CTD,T005_ctd_neuro_curated_all,chemical,jen-san-yaung-jung-tang,,,,C116581,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C116674,CTD,T005_ctd_neuro_curated_all,chemical,"N-methyl 2,2,3,3-tetramethylcyclopropane carboxamide",,,,C116674,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C117343,CTD,T005_ctd_neuro_curated_all,chemical,red yeast rice,,,,C117343,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C117546,CTD,T005_ctd_neuro_curated_all,chemical,BAM 1120,,,,C117546,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C117759,CTD,T005_ctd_neuro_curated_all,chemical,NPC 18884,,,,C117759,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C118603,CTD,T005_ctd_neuro_curated_all,chemical,NOC 12,,,,C118603,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C118983,CTD,T005_ctd_neuro_curated_all,chemical,Nle(1)-AngIV,,,,C118983,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C119407,CTD,T005_ctd_neuro_curated_all,chemical,BmK AS polypeptide,,,,C119407,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C119642,CTD,T005_ctd_neuro_curated_all,chemical,gosha-jinki-gan,,,,C119642,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C119999,CTD,T005_ctd_neuro_curated_all,chemical,LR 172,,,,C119999,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C120877,CTD,T005_ctd_neuro_curated_all,chemical,methylserine phosphate,,,,C120877,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C121104,CTD,T005_ctd_neuro_curated_all,chemical,ethylparaoxon,,,,C121104,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C400080,CTD,T005_ctd_neuro_curated_all,chemical,HCVAD protocol,,,,C400080,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C400087,CTD,T005_ctd_neuro_curated_all,chemical,S Ht31,,,,C400087,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C400142,CTD,T005_ctd_neuro_curated_all,chemical,Ida-FLAG protocol,,,,C400142,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C401103,CTD,T005_ctd_neuro_curated_all,chemical,DK 35C,,,,C401103,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C406748,CTD,T005_ctd_neuro_curated_all,chemical,IEM 1925,,,,C406748,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C407426,CTD,T005_ctd_neuro_curated_all,chemical,neurotensin 69L,,,,C407426,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C409874,CTD,T005_ctd_neuro_curated_all,chemical,"7-methyl-6,7,8,9,14,15-hexahydro-5H-benz(d)indolo(2,3-g)azecine",,,,C409874,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C413584,CTD,T005_ctd_neuro_curated_all,chemical,SL 88.0338,,,,C413584,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C414214,CTD,T005_ctd_neuro_curated_all,chemical,"6-amino-2-(N, N-di-n-propylamino)thiazolo(4,5-f)indan",,,,C414214,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C414353,CTD,T005_ctd_neuro_curated_all,chemical,"phenylacetyl-Phe-Ser-Arg-N-(2,4-dinitrophenyl)ethylenediamine",,,,C414353,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C416023,CTD,T005_ctd_neuro_curated_all,chemical,PC protocol,,,,C416023,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C417083,CTD,T005_ctd_neuro_curated_all,chemical,peginterferon alfa-2b,,,,C417083,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C417087,CTD,T005_ctd_neuro_curated_all,chemical,BmK IT2 scorpion toxin,,,,C417087,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C425384,CTD,T005_ctd_neuro_curated_all,chemical,HY 038,,,,C425384,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C425385,CTD,T005_ctd_neuro_curated_all,chemical,ET protocol,,,,C425385,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C425777,CTD,T005_ctd_neuro_curated_all,chemical,"10,11-dihydroxy-N-n-propylnorapomorphine",,,,C425777,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C432684,CTD,T005_ctd_neuro_curated_all,chemical,OPEC OJEC protocol,,,,C432684,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C432910,CTD,T005_ctd_neuro_curated_all,chemical,"7-(1-(4-chlorophenoxy)ethyl)-1,2,4-trazolo(1,5-alpha)pyrimidine",,,,C432910,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C434604,CTD,T005_ctd_neuro_curated_all,chemical,pentyl-4-yn-valproic acid,,,,C434604,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C434926,CTD,T005_ctd_neuro_curated_all,chemical,"N-(oxo-5,6-dihydrophenanthridin-2-yl)-N,N-dimethylacetamide hydrochloride",,,,C434926,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C435023,CTD,T005_ctd_neuro_curated_all,chemical,myelin proteolipid protein (139-151),,,,C435023,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C436740,CTD,T005_ctd_neuro_curated_all,chemical,"N-(2-hydroxy-3-(2-cyano-3-chlorophenoxy)propyl)-1,1-dimethyl-2-(2-nephthyl)ethylamine",,,,C436740,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C440499,CTD,T005_ctd_neuro_curated_all,chemical,"lipopolysaccharide, Escherichia coli O111 B4",,,,C440499,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C441720,CTD,T005_ctd_neuro_curated_all,chemical,"5-(4-methylpiperazin-1-yl)-8-chloropyrido(2,3-b)(1,5)benzoxazepine fumarate",,,,C441720,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C442478,CTD,T005_ctd_neuro_curated_all,chemical,N-phenyl-7-(hydroxyimino)cyclopropa(b)chromen-1a-carboxamide,,,,C442478,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C443759,CTD,T005_ctd_neuro_curated_all,chemical,2-methylarachidonyl-2'-fluoroethylamide,,,,C443759,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C444205,CTD,T005_ctd_neuro_curated_all,chemical,Arthotec,,,,C444205,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C445081,CTD,T005_ctd_neuro_curated_all,chemical,myelin oligodendrocyte glycoprotein (35-55),,,,C445081,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C446919,CTD,T005_ctd_neuro_curated_all,chemical,"corticotropin-releasing hormone, Glu(20)-",,,,C446919,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C446920,CTD,T005_ctd_neuro_curated_all,chemical,"corticotropin-releasing hormone, Pro(5)-",,,,C446920,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C447082,CTD,T005_ctd_neuro_curated_all,chemical,tricarbonyldichlororuthenium (II) dimer,,,,C447082,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C450961,CTD,T005_ctd_neuro_curated_all,chemical,"UK 343,664",,,,C450961,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C451779,CTD,T005_ctd_neuro_curated_all,chemical,"S-(N,N-diethylaminoethyl) isobutyl methylphosphothiolate",,,,C451779,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C451780,CTD,T005_ctd_neuro_curated_all,chemical,lovastatin-niacin combination,,,,C451780,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C455861,CTD,T005_ctd_neuro_curated_all,chemical,pegfilgrastim,,,,C455861,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C455880,CTD,T005_ctd_neuro_curated_all,chemical,gap 27 peptide,,,,C455880,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C461261,CTD,T005_ctd_neuro_curated_all,chemical,(1-(2-(bis(4-fluorophenyl)methoxy)ethyl)-4-(3-hydroxy-3-phenylpropyl) piperazinyl decanoate),,,,C461261,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C462953,CTD,T005_ctd_neuro_curated_all,chemical,"N-(2-methyl-3-hydroxyphenyl)-5,8,11,14-eicosatetraenamide",,,,C462953,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C463040,CTD,T005_ctd_neuro_curated_all,chemical,"1-(2,3-dichlorobenzoyl)-5-methoxy-2-methyl-(2-(mopholin-4-yl)ethyl)-1H-indole",,,,C463040,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C464603,CTD,T005_ctd_neuro_curated_all,chemical,NL-71-101,,,,C464603,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C468270,CTD,T005_ctd_neuro_curated_all,chemical,Kangen-karyu,,,,C468270,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C468274,CTD,T005_ctd_neuro_curated_all,chemical,substance P-saporin,,,,C468274,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C468918,CTD,T005_ctd_neuro_curated_all,chemical,SAG compound,,,,C468918,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C470200,CTD,T005_ctd_neuro_curated_all,chemical,arodyn,,,,C470200,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C472365,CTD,T005_ctd_neuro_curated_all,chemical,"3-((2-methyl-1,3-thiazol-4-yl)ethynyl)pyridine",,,,C472365,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C473295,CTD,T005_ctd_neuro_curated_all,chemical,SKF 105111,,,,C473295,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C473631,CTD,T005_ctd_neuro_curated_all,chemical,albuferon,,,,C473631,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C475227,CTD,T005_ctd_neuro_curated_all,chemical,"thieno(2,3-c)isoquinolin-5-one",,,,C475227,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C476530,CTD,T005_ctd_neuro_curated_all,chemical,tricarbonylchloro(glycinato)ruthenium(II),,,,C476530,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C476718,CTD,T005_ctd_neuro_curated_all,chemical,TCF protocol,,,,C476718,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C477182,CTD,T005_ctd_neuro_curated_all,chemical,shourong compound formula,,,,C477182,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C477185,CTD,T005_ctd_neuro_curated_all,chemical,N-(1-(4-fluoro-3-morpholin-4-ylphenyl)ethyl)-3-(4-fluorophenyl)acrylamide,,,,C477185,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C477271,CTD,T005_ctd_neuro_curated_all,chemical,His-Asp-Ala-Pro-Ile-Gly-Tyr-Asp,,,,C477271,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C477642,CTD,T005_ctd_neuro_curated_all,chemical,"2-(7-(3,4-dimethoxyphenyl)imidazo(1,2-c)pyrimidin-5-ylamino)nicotinamide",,,,C477642,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C477694,CTD,T005_ctd_neuro_curated_all,chemical,"2,2',4,4',5-brominated diphenyl ether",,,,C477694,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C477838,CTD,T005_ctd_neuro_curated_all,chemical,hyperCDT protocol,,,,C477838,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C477900,CTD,T005_ctd_neuro_curated_all,chemical,"2-(4-(4-chlorophenyl)piperazin-1-ylmethyl)pyrazolo(1,5-a)-pyridine",,,,C477900,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C478854,CTD,T005_ctd_neuro_curated_all,chemical,"2,2',4,4',5,5'-hexabrominated diphenyl ether",,,,C478854,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C479171,CTD,T005_ctd_neuro_curated_all,chemical,hirulog-like peptide,,,,C479171,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C479838,CTD,T005_ctd_neuro_curated_all,chemical,"(Nphe(1),Arg(14),Lys(15))N-OFQ NH(2)",,,,C479838,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C480819,CTD,T005_ctd_neuro_curated_all,chemical,"(3-exo)-8-benzoyl-N-(((2S)7-chloro-2,3-dihydro-1,4-benzodioxin-1-yl)methyl)-8-azabicyclo(3.2.1)octane-3-methanamine monohydrochloride",,,,C480819,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C480833,CTD,T005_ctd_neuro_curated_all,chemical,IFL protocol,,,,C480833,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C482199,CTD,T005_ctd_neuro_curated_all,chemical,"lipopolysaccharide, E coli O55-B5",,,,C482199,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C483462,CTD,T005_ctd_neuro_curated_all,chemical,isofon,,,,C483462,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C484278,CTD,T005_ctd_neuro_curated_all,chemical,"N2-((2S)-2-(3,5-difluorophenyl)-2-hydroxyethanoyl)-N1-((7S)-5-methyl-6-oxo-6,7-dihydro-5H-dibenzo(b,d)azepin-7-yl)-L-alaninamide",,,,C484278,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C484285,CTD,T005_ctd_neuro_curated_all,chemical,"((+)-4-((alphaR)-alpha-((2S,5R)-2,5-dimethyl-4-(2-propenyl)-1-piperazinyl)-(3-phenyl)methyl)-N,N-diethylbenzamide)",,,,C484285,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C484885,CTD,T005_ctd_neuro_curated_all,chemical,"(2-(2,2-dimethylpropionyloxy)ethyl)trimethylammonium",,,,C484885,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C487113,CTD,T005_ctd_neuro_curated_all,chemical,"2-((3-(1,3-benzodioxol-5-yl)-3-(((6-methoxy-2-naphthyl)sulfonyl)amino)propanoyl)amino)-3-(4-((2,6-dimethylpiperidinyl)methyl)phenyl)-N-isopropyl-N-methylpropanamide",,,,C487113,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C488846,CTD,T005_ctd_neuro_curated_all,chemical,BTS 74 398,,,,C488846,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C492521,CTD,T005_ctd_neuro_curated_all,chemical,pentifin,,,,C492521,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C492656,CTD,T005_ctd_neuro_curated_all,chemical,"2-furan-2-yl-7-3-(4-(4-(4-methylpiperazine-1-sulfonyl)phenylethyl)-7H-pyrazolo(4,3-e)(1,2,4)triazolo-(1,5-c)pyrimdin-5-ylamine)",,,,C492656,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C492672,CTD,T005_ctd_neuro_curated_all,chemical,"3-methoxymethyl-7-(4,4,4-trifluorobutoxy)-3,3a,4,5-tetrahydro-1,3-oxazolo(3,4-a)quinolin-1-one",,,,C492672,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C492721,CTD,T005_ctd_neuro_curated_all,chemical,"5,10,15,20-tetrakis(N-methyl-4'-pyridyl)porphyrinato-iron(III)",,,,C492721,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C492793,CTD,T005_ctd_neuro_curated_all,chemical,Shen-Fu,,,,C492793,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C493512,CTD,T005_ctd_neuro_curated_all,chemical,energostim,,,,C493512,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C496730,CTD,T005_ctd_neuro_curated_all,chemical,"90Y-octreotide, DOTA-Tyr(3)-",,,,C496730,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C497150,CTD,T005_ctd_neuro_curated_all,chemical,"N-(4-(4-(2,3-dichlorophenyl)piperazin-1-yl)but-2-enyl)-4-pyridine-2-ylbenzamide",,,,C497150,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C497332,CTD,T005_ctd_neuro_curated_all,chemical,AT protocol,,,,C497332,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C497468,CTD,T005_ctd_neuro_curated_all,chemical,ALL-BFM-95 protocol,,,,C497468,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C497852,CTD,T005_ctd_neuro_curated_all,chemical,"61-bis(1-adamantylcarbamoyl)-1,2-methano(60)fullerene",,,,C497852,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C498209,CTD,T005_ctd_neuro_curated_all,chemical,AEG 35156,,,,C498209,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C499148,CTD,T005_ctd_neuro_curated_all,chemical,"17,17'-bis(cyclopropylmethyl)-6,6',7,7'-tetrahydro-4,5-4',5'-diepoxy-6,6'-(benzylimino)(7,7'-bimorphinan)-3,3',14,14'-tetrol",,,,C499148,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C499366,CTD,T005_ctd_neuro_curated_all,chemical,Active Hexose Correlated Compound,,,,C499366,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C499814,CTD,T005_ctd_neuro_curated_all,chemical,Scutellaria baicalensis extract,,,,C499814,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C500223,CTD,T005_ctd_neuro_curated_all,chemical,lycium barbarum polysaccharide,,,,C500223,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C500321,CTD,T005_ctd_neuro_curated_all,chemical,"3-(1,1-dimethyl-heptyl)-1-hydroxy-9-methoxy-benzo(c)chromen-6-one",,,,C500321,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C500727,CTD,T005_ctd_neuro_curated_all,chemical,"acidic oligosaccharide sugar chain, Echlonia Kurome Okam",,,,C500727,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C501053,CTD,T005_ctd_neuro_curated_all,chemical,GT 061,,,,C501053,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C501277,CTD,T005_ctd_neuro_curated_all,chemical,Mangifera indica extract,,,,C501277,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C501656,CTD,T005_ctd_neuro_curated_all,chemical,"1,2,3,4,8,9,10,10a-octahydro-7bH-cyclopenta(b)(1,4)diazepino(6,7,1hj)indole",,,,C501656,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C502015,CTD,T005_ctd_neuro_curated_all,chemical,(3-ethyl-2-methyl-quinolin-6-yl)-(4-methoxycyclohexyl)methanone methanesulfonate,,,,C502015,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C502525,CTD,T005_ctd_neuro_curated_all,chemical,"N-benzyl-N-ethyl-2-(7,8-dihydro-7-methyl-8-oxo-2-phenyl-9H-purin-9-yl)acetamide",,,,C502525,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C502529,CTD,T005_ctd_neuro_curated_all,chemical,8-furyl-9-ethyladenine,,,,C502529,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C502530,CTD,T005_ctd_neuro_curated_all,chemical,8-ethoxy- 9-ethyladenine,,,,C502530,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C502814,CTD,T005_ctd_neuro_curated_all,chemical,"dynorphin A-(1-11)-NH2, Nalpha-benzylTyr(1)-cyclo(Asp(5)-Dap(8))-",,,,C502814,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C503102,CTD,T005_ctd_neuro_curated_all,chemical,1-(3-(2-(1-benzothiophen-5-yl) ethoxy) propyl)-3-azetidinol maleate,,,,C503102,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C504726,CTD,T005_ctd_neuro_curated_all,chemical,N-(n-butyl)-(bis-fluorophenyl)methoxytropane,,,,C504726,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C504727,CTD,T005_ctd_neuro_curated_all,chemical,N-allyl-(bisfluorophenyl)methoxytropane,,,,C504727,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C505455,CTD,T005_ctd_neuro_curated_all,chemical,"6-amino-N-cyclohexyl-N,3-dimethylthiazolo(3,2-a)benzimidazole-2-carboxamide",,,,C505455,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C505747,CTD,T005_ctd_neuro_curated_all,chemical,Thomsonide,,,,C505747,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C505862,CTD,T005_ctd_neuro_curated_all,chemical,AS 19 compound,,,,C505862,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C506643,CTD,T005_ctd_neuro_curated_all,chemical,liposomal doxorubicin,,,,C506643,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C508709,CTD,T005_ctd_neuro_curated_all,chemical,L-335677,,,,C508709,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C508870,CTD,T005_ctd_neuro_curated_all,chemical,gemcitabine-oxaliplatin regimen,,,,C508870,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C508955,CTD,T005_ctd_neuro_curated_all,chemical,1-(2-(2-thienyl)-2-adamantyl) morpholine,,,,C508955,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C509276,CTD,T005_ctd_neuro_curated_all,chemical,"1-propyl-2,3,4,4a,5,7,8,9,10,10a-decahydro-1H-benzo(g)quinolin-6-one",,,,C509276,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C509618,CTD,T005_ctd_neuro_curated_all,chemical,"1-(2-amino-2-carboxyethyl)-3-(2-carboxybenzyl)pyrimidine-2,4-dione",,,,C509618,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C510942,CTD,T005_ctd_neuro_curated_all,chemical,"glyphosate, isopropyl amine salt",,,,C510942,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C511199,CTD,T005_ctd_neuro_curated_all,chemical,yufengningxin,,,,C511199,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C511222,CTD,T005_ctd_neuro_curated_all,chemical,2-(1-hydroxypentyl)-benzoate,,,,C511222,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C512049,CTD,T005_ctd_neuro_curated_all,chemical,hydroxycut,,,,C512049,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C513228,CTD,T005_ctd_neuro_curated_all,chemical,6-methyl-2-(4-(naphthylpiperazin-1-yl)butyl)-3-(2H)-pyridazinone,,,,C513228,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C513234,CTD,T005_ctd_neuro_curated_all,chemical,12-acetoxyhawtriwaic acid lactone,,,,C513234,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C514793,CTD,T005_ctd_neuro_curated_all,chemical,"gp120 protein, Human immunodeficiency virus 1",,,,C514793,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C514822,CTD,T005_ctd_neuro_curated_all,chemical,oxycodone-acetaminophen,,,,C514822,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C514931,CTD,T005_ctd_neuro_curated_all,chemical,UA 0713,,,,C514931,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C515661,CTD,T005_ctd_neuro_curated_all,chemical,"3-(2-(2,2-dimethylpropylsulfanyl)pyridin-3-yl)-N-(3-hydroxycyclohexyl)acrylamide",,,,C515661,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C515928,CTD,T005_ctd_neuro_curated_all,chemical,"(N-(1-(((cyanoimino)(5-quinolinylamino) methyl) amino)-2,2-dimethylpropyl)-2-(3,4-dimethoxyphenyl)acetamide)",,,,C515928,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C516024,CTD,T005_ctd_neuro_curated_all,chemical,SH-6 compound,,,,C516024,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C516449,CTD,T005_ctd_neuro_curated_all,chemical,xiaoyao,,,,C516449,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C516978,CTD,T005_ctd_neuro_curated_all,chemical,CK59 compound,,,,C516978,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C518313,CTD,T005_ctd_neuro_curated_all,chemical,"N-((2,2-dimethyl-2,3-dihydrobenzofuran-7-yloxy)ethyl)-3-(cyclopent-1-enyl)benzylamine",,,,C518313,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C518685,CTD,T005_ctd_neuro_curated_all,chemical,"CP-809,101",,,,C518685,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C518978,CTD,T005_ctd_neuro_curated_all,chemical,prostaglandin E2 glyceryl ester,,,,C518978,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C519374,CTD,T005_ctd_neuro_curated_all,chemical,Panax notoginseng extract,,,,C519374,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C519547,CTD,T005_ctd_neuro_curated_all,chemical,Syn 1020,,,,C519547,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C519816,CTD,T005_ctd_neuro_curated_all,chemical,"5-((3-cyclobutyl-2,3,4,5-tetrahydro-1H-3-benzazepin-7-yl)oxy)-N-methyl-2-pyrazinecarboxamide",,,,C519816,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C519817,CTD,T005_ctd_neuro_curated_all,chemical,"1-(1-methylethyl)-4-((1-(6-(trifluoromethyl)-3-pyridinyl)-4-piperidinyl)carbonyl)hexahydro-1H-1,4-diazepine",,,,C519817,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C520612,CTD,T005_ctd_neuro_curated_all,chemical,"N-methyl-N-(6-methoxy-1-phenyl-1,2,3,4-tetrahydronaphthalen-2-ylmethyl)aminomethylcarboxylic acid",,,,C520612,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C521502,CTD,T005_ctd_neuro_curated_all,chemical,IL13-PE38,,,,C521502,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C521776,CTD,T005_ctd_neuro_curated_all,chemical,Desmodium gangeticum extract,,,,C521776,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C523098,CTD,T005_ctd_neuro_curated_all,chemical,DVP regimen,,,,C523098,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C523668,CTD,T005_ctd_neuro_curated_all,chemical,"3-(5-(2,3-dichlorophenyl)-1H-tetrazol-1-yl)methylpyridine",,,,C523668,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C523983,CTD,T005_ctd_neuro_curated_all,chemical,"1-(7-(2-chlorophenyl)-8-(4-chlorophenyl)-2-methylpyrazolo(1,5-a)-(1,3,5)triazin-4-yl)-3-ethylaminoazetidine-3-carboxylic acid amide",,,,C523983,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C524754,CTD,T005_ctd_neuro_curated_all,chemical,maltolyl p-coumarate,,,,C524754,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C525191,CTD,T005_ctd_neuro_curated_all,chemical,dragon's blood,,,,C525191,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C525846,CTD,T005_ctd_neuro_curated_all,chemical,"nociceptin-amide, Nphe(1)-(pF)Phe(4)-Aib(7)-Arg(14)-Lys(15)-",,,,C525846,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C526146,CTD,T005_ctd_neuro_curated_all,chemical,Centella asiatica extract,,,,C526146,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C526278,CTD,T005_ctd_neuro_curated_all,chemical,"acetaminophen, codeine drug combination",,,,C526278,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C526614,CTD,T005_ctd_neuro_curated_all,chemical,"N-(4-(2-(8-cyano-1,3a,4,9b-tetrahydro(1)benzopyrano(3,4-c)pyrrol-2(3H)-yl)ethyl)phenyl)acetamide",,,,C526614,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C528638,CTD,T005_ctd_neuro_curated_all,chemical,NR-ANX-C,,,,C528638,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C529173,CTD,T005_ctd_neuro_curated_all,chemical,3-O-tert-butoxycarbonylspectaline,,,,C529173,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C529219,CTD,T005_ctd_neuro_curated_all,chemical,"N-benzyl-N-(6,7,8,9,10,11-hexahydro-13H-azocino(2,1-b)quinazolin-13-ylidene)amine",,,,C529219,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C529311,CTD,T005_ctd_neuro_curated_all,chemical,CTAP octapeptide,,,,C529311,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C530990,CTD,T005_ctd_neuro_curated_all,chemical,Qingdai compound,,,,C530990,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C531033,CTD,T005_ctd_neuro_curated_all,chemical,"N-(1-(2,3-dimethoxyphenyl)-4-methyl-3-penten-1-yl)-1-(5-bromofurfuryl)-1-piperidyl-4-amine",,,,C531033,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C531150,CTD,T005_ctd_neuro_curated_all,chemical,danggui-shaoyao-san,,,,C531150,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C531537,CTD,T005_ctd_neuro_curated_all,chemical,Yueju-Wan,,,,C531537,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C532102,CTD,T005_ctd_neuro_curated_all,chemical,D-161 compound,,,,C532102,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C532626,CTD,T005_ctd_neuro_curated_all,chemical,"1-(1'-(2-methylbenzyl)-1,4'-bipiperidin-4-yl)-1H-benzo(d)imidazol-2-(3H)-one",,,,C532626,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C532683,CTD,T005_ctd_neuro_curated_all,chemical,Cellfood,,,,C532683,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C532833,CTD,T005_ctd_neuro_curated_all,chemical,simvastatin hydroxyacid,,,,C532833,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C532889,CTD,T005_ctd_neuro_curated_all,chemical,3-(methylamino)-2-(naphthalen-2-yl)-1-phenylpropan-1-ol,,,,C532889,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C533004,CTD,T005_ctd_neuro_curated_all,chemical,"7-(2-amino-1-oxo-3-thio-propyl)-8-cyclohexylmethyl-2-phenyl-5,6,7,8-tetrahydro-imidazo-(1,2a)-pyrazine dimer, hydrochloride",,,,C533004,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C533633,CTD,T005_ctd_neuro_curated_all,chemical,caoguo zhimu,,,,C533633,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C534193,CTD,T005_ctd_neuro_curated_all,chemical,chuanxiong rhizome preparation,,,,C534193,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C534222,CTD,T005_ctd_neuro_curated_all,chemical,1-(2-((1-ethoxycarbonyloxyethoxycarbonylmethyl)carbamoyl)-3-phenylpropyldisulfanylmethyl)-3-methylsulfanylpropylamine,,,,C534222,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C534887,CTD,T005_ctd_neuro_curated_all,chemical,"(7-(2-(4-difluorophenyl)-1-piperazinyl)ethyl)-2-(2-furanyl)-7H-pyrazolo(4,3-e)(1,2,4)triazolo(1,5-c)pyrimidin-5-amine",,,,C534887,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C535211,CTD,T005_ctd_neuro_curated_all,chemical,"7,14-dihydroxydocosa-4,8,10,12,16,19-hexaenoic acid",,,,C535211,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C538779,CTD,T005_ctd_neuro_curated_all,chemical,uyakujunkisan,,,,C538779,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C539142,CTD,T005_ctd_neuro_curated_all,chemical,"2-(3,4-dimethoxybenzyl)-7-(1-(1-hydroxyethyl)-4-phenylbutyl)-5-methylimidazo(5,1-f)(1,2,4)triazin-4 (3H)-one",,,,C539142,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C539676,CTD,T005_ctd_neuro_curated_all,chemical,"rEV576 protein, tick",,,,C539676,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C539997,CTD,T005_ctd_neuro_curated_all,chemical,"2-(2-furanyl)-7-(2-(4-(4-(2-methoxyethoxy)phenyl)-1-piperazinyl)ethyl)-7H-pyrazolo(4,3-e)(1,2,4)triazolo(1,5-c)pyrimidine-5-amine",,,,C539997,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C540329,CTD,T005_ctd_neuro_curated_all,chemical,"alpha-fluoro-2,2,3,3-tetramethylcyclopropanecarboxamide",,,,C540329,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C540603,CTD,T005_ctd_neuro_curated_all,chemical,4-hydroxy-3-methoxymethamphetamine glucuronide,,,,C540603,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C540688,CTD,T005_ctd_neuro_curated_all,chemical,"1-(8-bromobenzo(1,2-b;4,5-b')difuran-4-yl)-2-aminopropane",,,,C540688,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C540944,CTD,T005_ctd_neuro_curated_all,chemical,5-O-(5-amino-5-deoxyribofuranosyl)-1N-(4-amino-2-hydroxybutanoyl)paromamine,,,,C540944,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C541335,CTD,T005_ctd_neuro_curated_all,chemical,GSK876008,,,,C541335,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C541923,CTD,T005_ctd_neuro_curated_all,chemical,sandostatinLAR,,,,C541923,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C542282,CTD,T005_ctd_neuro_curated_all,chemical,dibutyldi(4-chlorobenzohydroxamato)tin(IV),,,,C542282,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C542801,CTD,T005_ctd_neuro_curated_all,chemical,"N-(3-oxo-3-(4-(pyridin-4-yl)piperazin-1-yl)propyl)benzo(c)(1,2,5)thiadiazole-4-sulfonamide",,,,C542801,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C542869,CTD,T005_ctd_neuro_curated_all,chemical,abobotulinumtoxinA,,,,C542869,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C543033,CTD,T005_ctd_neuro_curated_all,chemical,PET regimen,,,,C543033,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C543150,CTD,T005_ctd_neuro_curated_all,chemical,"2-(4-((dimethylamino)methyl)benzylidene)-5,6-dimethoxy-2,3-dihydroinden-1-one",,,,C543150,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C543853,CTD,T005_ctd_neuro_curated_all,chemical,2''-O-acetyl-polygalacin D2,,,,C543853,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C545482,CTD,T005_ctd_neuro_curated_all,chemical,"naphtha(1,2-d)thiazol-2-amine",,,,C545482,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C545823,CTD,T005_ctd_neuro_curated_all,chemical,"soybean oil, phospholipid emulsion",,,,C545823,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C546986,CTD,T005_ctd_neuro_curated_all,chemical,"3,6'-disinapoylsucrose",,,,C546986,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C547126,CTD,T005_ctd_neuro_curated_all,chemical,AZM551248,,,,C547126,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C547346,CTD,T005_ctd_neuro_curated_all,chemical,neurotensin NT79,,,,C547346,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C548651,CTD,T005_ctd_neuro_curated_all,chemical,2-(1'H-indole-3'-carbonyl)thiazole-4-carboxylic acid methyl ester,,,,C548651,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C549068,CTD,T005_ctd_neuro_curated_all,chemical,sacubitril and valsartan sodium hydrate drug combination,,,,C549068,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C550088,CTD,T005_ctd_neuro_curated_all,chemical,2-chloro-N-(4-chlorobiphenyl-2-yl)nicotinamide,,,,C550088,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C550371,CTD,T005_ctd_neuro_curated_all,chemical,"8-(furan-2-yl)-3-thiazolo (5,4-e)(1,2,4)triazolo(1,5-c)pyrimidine-2(3H)-thione",,,,C550371,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C550436,CTD,T005_ctd_neuro_curated_all,chemical,"morphine, naltrexone combination",,,,C550436,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C550454,CTD,T005_ctd_neuro_curated_all,chemical,"N-(2-(2-methoxy-6H-dipyrido(2,3-a-3,2-e)pyrrolizin-11-yl)ethyl)-2-furamide",,,,C550454,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C550670,CTD,T005_ctd_neuro_curated_all,chemical,"N'-((3Z)-1-(1-hexyl)-2-oxo-1,2-dihydro-3H-indol-3-ylidene)benzohydrazide",,,,C550670,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C551075,CTD,T005_ctd_neuro_curated_all,chemical,gingium,,,,C551075,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C552254,CTD,T005_ctd_neuro_curated_all,chemical,"(9H-fluoren-9-yl)methyl(1-((6-(tert-butoxycarbonyl)amino-1-((4-methyl-2-oxo-1,2-dihydroquinolin-7-yl)amino)-1-oxohexan-2-yl)amino)-3-cyclohexyl-1-oxopropan-2-yl)carbamate",,,,C552254,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C552258,CTD,T005_ctd_neuro_curated_all,chemical,1-(2-hydroxy-1-phenylethyl)-3-(4-(pyridin-4-yl)phenyl)urea,,,,C552258,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C552520,CTD,T005_ctd_neuro_curated_all,chemical,P7C3 compound,,,,C552520,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C553344,CTD,T005_ctd_neuro_curated_all,chemical,4-styrylpyrimidin-2-ylamine,,,,C553344,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C553486,CTD,T005_ctd_neuro_curated_all,chemical,"2-(4-cyclopropylphenyl)-N-(1-(5-((2,2,2-trifluoroethyl)oxo)pyridin-2-yl)ethyl)acetamide",,,,C553486,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C553674,CTD,T005_ctd_neuro_curated_all,chemical,kangshuai yizhi,,,,C553674,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C553968,CTD,T005_ctd_neuro_curated_all,chemical,"2-benzylidene-4-phenyl-1,3-diselenole",,,,C553968,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C554161,CTD,T005_ctd_neuro_curated_all,chemical,JB-788,,,,C554161,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C555363,CTD,T005_ctd_neuro_curated_all,chemical,succinyladenosine monophosphate,,,,C555363,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C555559,CTD,T005_ctd_neuro_curated_all,chemical,"2,5-di-(2-phenethyl)pyrrolidine",,,,C555559,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C555574,CTD,T005_ctd_neuro_curated_all,chemical,argan oil,,,,C555574,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C555710,CTD,T005_ctd_neuro_curated_all,chemical,chong-myung-tang,,,,C555710,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C556220,CTD,T005_ctd_neuro_curated_all,chemical,"(4-(3,4-dichlorophenyl)-1,2,3,4-tetrahydronaphthalen-1-yl)dimethylammonium",,,,C556220,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C556520,CTD,T005_ctd_neuro_curated_all,chemical,AM 3506,,,,C556520,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C557119,CTD,T005_ctd_neuro_curated_all,chemical,NicVAX,,,,C557119,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C557247,CTD,T005_ctd_neuro_curated_all,chemical,oxycodone naloxone combination,,,,C557247,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C557644,CTD,T005_ctd_neuro_curated_all,chemical,"N-(1-methyl-2-oxo-1,2,3,4-tetrahydro-7-quinolyl)-2-((2-methylpyrrolidin-1-yl)methyl)biphenyl-4-carboxamide",,,,C557644,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C557705,CTD,T005_ctd_neuro_curated_all,chemical,1-(1-acetyl-piperidine-4-yl)-3-adamantan-1-yl-urea,,,,C557705,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C558899,CTD,T005_ctd_neuro_curated_all,chemical,lopinavir-ritonavir drug combination,,,,C558899,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C559869,CTD,T005_ctd_neuro_curated_all,chemical,"N-(2-(7-(cyclohexylmethyl)-1,6-dihydro-2H-indeno(5,4-b)furan-8-yl)ethyl)acetamide",,,,C559869,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C561226,CTD,T005_ctd_neuro_curated_all,chemical,"N-propylnoraporphin-11-yl 5-(1,2-dithiolan-3-yl)pentanoate",,,,C561226,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C561695,CTD,T005_ctd_neuro_curated_all,chemical,(+)-JQ1 compound,,,,C561695,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C562242,CTD,T005_ctd_neuro_curated_all,chemical,3-(7-trifluoromethyl-5-(2-trifluoromethylphenyl)-1H-benzimidazol-2-yl)-1-oxa-2-azaspiro(4.5)dec-2-ene,,,,C562242,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C562247,CTD,T005_ctd_neuro_curated_all,chemical,"3-chloro-3'-((2-cyclopentyl-3-oxo-2,3-dihydrobenzo(d)isothiazol-6-yloxy)methyl)biphenyl-4-carboxylic acid",,,,C562247,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C568285,CTD,T005_ctd_neuro_curated_all,chemical,zeta-inhibitory peptide,,,,C568285,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C568862,CTD,T005_ctd_neuro_curated_all,chemical,"4-(6-bromo-1,3-benzodioxol-5-yl)-3a,4,5,9b-3H-cyclopenta(c)quinoline",,,,C568862,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C569674,CTD,T005_ctd_neuro_curated_all,chemical,"N-(3-chloro-4-(bicyclo(2.2.1)hept-5-ene-1,3-dioxo-1H-isoindol-1-yl)phenyl)picolinamide",,,,C569674,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C569751,CTD,T005_ctd_neuro_curated_all,chemical,"N-(1-(4-(4-methoxybenzyl)-5-phenethyl-4H-1,2,4-triazol-3-yl)-2-(1H-indol-3-yl)ethyl)-2-aminoacetamide",,,,C569751,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C571443,CTD,T005_ctd_neuro_curated_all,chemical,naoxintong,,,,C571443,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C572498,CTD,T005_ctd_neuro_curated_all,chemical,RS194B,,,,C572498,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C575690,CTD,T005_ctd_neuro_curated_all,chemical,mono-isobutyl phthalate,,,,C575690,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C581040,CTD,T005_ctd_neuro_curated_all,chemical,KU-32 compound,,,,C581040,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C582246,CTD,T005_ctd_neuro_curated_all,chemical,"alpha-elapitoxin-Pc1, Pseudechis colletti",,,,C582246,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:C586842,CTD,T005_ctd_neuro_curated_all,chemical,((3-methoxythiophen-2-yl)methyl)((2-(9-(pyridin-2-yl)-6-oxaspiro(4.5)decan-9-yl)ethyl))amine,,,,C586842,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000068196,CTD,T005_ctd_neuro_curated_all,chemical,Albumin-Bound Paclitaxel,,,,D000068196,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000068717,CTD,T005_ctd_neuro_curated_all,chemical,Glatiramer Acetate,,,,D000068717,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000068797,CTD,T005_ctd_neuro_curated_all,chemical,Orexins,,,,D000068797,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000074263,CTD,T005_ctd_neuro_curated_all,chemical,Coconut Oil,,,,D000074263,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000077182,CTD,T005_ctd_neuro_curated_all,chemical,Polylactic Acid-Polyglycolic Acid Copolymer,,,,D000077182,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000077270,CTD,T005_ctd_neuro_curated_all,chemical,Exenatide,141732-76-5,,,D000077270,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000080545,CTD,T005_ctd_neuro_curated_all,chemical,Microplastics,,,,D000080545,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000087522,CTD,T005_ctd_neuro_curated_all,chemical,Cyanobacteria Toxins,,,,D000087522,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000094982,CTD,T005_ctd_neuro_curated_all,chemical,Synthetic Cathinone,,,,D000094982,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000098,CTD,T005_ctd_neuro_curated_all,chemical,Acetophenones,,,,D000098,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000143,CTD,T005_ctd_neuro_curated_all,chemical,Acids,,,,D000143,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000305,CTD,T005_ctd_neuro_curated_all,chemical,Adrenal Cortex Hormones,,,,D000305,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000318,CTD,T005_ctd_neuro_curated_all,chemical,Adrenergic beta-Agonists,,,,D000318,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000319,CTD,T005_ctd_neuro_curated_all,chemical,Adrenergic beta-Antagonists,,,,D000319,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000393,CTD,T005_ctd_neuro_curated_all,chemical,Air Pollutants,,,,D000393,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000395,CTD,T005_ctd_neuro_curated_all,chemical,"Air Pollutants, Occupational",,,,D000395,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000438,CTD,T005_ctd_neuro_curated_all,chemical,Alcohols,,,,D000438,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000485,CTD,T005_ctd_neuro_curated_all,chemical,Allergens,,,,D000485,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000577,CTD,T005_ctd_neuro_curated_all,chemical,Amides,,,,D000577,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000588,CTD,T005_ctd_neuro_curated_all,chemical,Amines,,,,D000588,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000602,CTD,T005_ctd_neuro_curated_all,chemical,"Amino Acids, Peptides, and Proteins",,,,D000602,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000613,CTD,T005_ctd_neuro_curated_all,chemical,Aminobutyrates,,,,D000613,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000617,CTD,T005_ctd_neuro_curated_all,chemical,Aminoglycosides,,,,D000617,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000627,CTD,T005_ctd_neuro_curated_all,chemical,Aminophenols,,,,D000627,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000644,CTD,T005_ctd_neuro_curated_all,chemical,Quaternary Ammonium Compounds,,,,D000644,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000662,CTD,T005_ctd_neuro_curated_all,chemical,Amphetamines,,,,D000662,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000697,CTD,T005_ctd_neuro_curated_all,chemical,Central Nervous System Stimulants,,,,D000697,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000700,CTD,T005_ctd_neuro_curated_all,chemical,Analgesics,,,,D000700,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000721,CTD,T005_ctd_neuro_curated_all,chemical,Ancrod,,,,D000721,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000728,CTD,T005_ctd_neuro_curated_all,chemical,Androgens,,,,D000728,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000777,CTD,T005_ctd_neuro_curated_all,chemical,Anesthetics,,,,D000777,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000779,CTD,T005_ctd_neuro_curated_all,chemical,"Anesthetics, Local",,,,D000779,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000806,CTD,T005_ctd_neuro_curated_all,chemical,Angiotensin-Converting Enzyme Inhibitors,,,,D000806,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000863,CTD,T005_ctd_neuro_curated_all,chemical,Antacids,,,,D000863,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000871,CTD,T005_ctd_neuro_curated_all,chemical,Anthelmintics,,,,D000871,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000894,CTD,T005_ctd_neuro_curated_all,chemical,"Anti-Inflammatory Agents, Non-Steroidal",,,,D000894,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000900,CTD,T005_ctd_neuro_curated_all,chemical,Anti-Bacterial Agents,,,,D000900,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000925,CTD,T005_ctd_neuro_curated_all,chemical,Anticoagulants,,,,D000925,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000927,CTD,T005_ctd_neuro_curated_all,chemical,Anticonvulsants,,,,D000927,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000928,CTD,T005_ctd_neuro_curated_all,chemical,Antidepressive Agents,,,,D000928,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000929,CTD,T005_ctd_neuro_curated_all,chemical,"Antidepressive Agents, Tricyclic",,,,D000929,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000932,CTD,T005_ctd_neuro_curated_all,chemical,Antiemetics,,,,D000932,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000959,CTD,T005_ctd_neuro_curated_all,chemical,Antihypertensive Agents,,,,D000959,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000960,CTD,T005_ctd_neuro_curated_all,chemical,Hypolipidemic Agents,,,,D000960,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000961,CTD,T005_ctd_neuro_curated_all,chemical,Antilymphocyte Serum,,,,D000961,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000962,CTD,T005_ctd_neuro_curated_all,chemical,Antimalarials,,,,D000962,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000970,CTD,T005_ctd_neuro_curated_all,chemical,Antineoplastic Agents,,,,D000970,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000978,CTD,T005_ctd_neuro_curated_all,chemical,Antiparkinson Agents,,,,D000978,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000991,CTD,T005_ctd_neuro_curated_all,chemical,Antithrombins,,,,D000991,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000992,CTD,T005_ctd_neuro_curated_all,chemical,Antitoxins,,,,D000992,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000995,CTD,T005_ctd_neuro_curated_all,chemical,Antitubercular Agents,,,,D000995,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000997,CTD,T005_ctd_neuro_curated_all,chemical,Antivenins,,,,D000997,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D000998,CTD,T005_ctd_neuro_curated_all,chemical,Antiviral Agents,,,,D000998,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001095,CTD,T005_ctd_neuro_curated_all,chemical,Arachidonic Acids,,,,D001095,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001194,CTD,T005_ctd_neuro_curated_all,chemical,Asbestos,1332-21-4,,,D001194,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001335,CTD,T005_ctd_neuro_curated_all,chemical,Vehicle Emissions,,,,D001335,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001384,CTD,T005_ctd_neuro_curated_all,chemical,Azetidines,,,,D001384,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001463,CTD,T005_ctd_neuro_curated_all,chemical,Barbiturates,,,,D001463,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001500,CTD,T005_ctd_neuro_curated_all,chemical,BCG Vaccine,,,,D001500,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001514,CTD,T005_ctd_neuro_curated_all,chemical,Bee Venoms,,,,D001514,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001533,CTD,T005_ctd_neuro_curated_all,chemical,Belladonna Alkaloids,,,,D001533,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001548,CTD,T005_ctd_neuro_curated_all,chemical,Benzalkonium Compounds,,,,D001548,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001549,CTD,T005_ctd_neuro_curated_all,chemical,Benzamides,,,,D001549,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001562,CTD,T005_ctd_neuro_curated_all,chemical,Benzimidazoles,,,,D001562,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001685,CTD,T005_ctd_neuro_curated_all,chemical,Biological Factors,,,,D001685,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001688,CTD,T005_ctd_neuro_curated_all,chemical,Biological Products,,,,D001688,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001708,CTD,T005_ctd_neuro_curated_all,chemical,Biopterins,,,,D001708,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001713,CTD,T005_ctd_neuro_curated_all,chemical,Biphenyl Compounds,,,,D001713,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001786,CTD,T005_ctd_neuro_curated_all,chemical,Blood Glucose,,,,D001786,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001802,CTD,T005_ctd_neuro_curated_all,chemical,Blood Substitutes,,,,D001802,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001905,CTD,T005_ctd_neuro_curated_all,chemical,Botulinum Toxins,,,,D001905,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D001949,CTD,T005_ctd_neuro_curated_all,chemical,Bretylium Compounds,,,,D001949,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002038,CTD,T005_ctd_neuro_curated_all,chemical,Bungarotoxins,,,,D002038,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002070,CTD,T005_ctd_neuro_curated_all,chemical,Butadienes,,,,D002070,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002090,CTD,T005_ctd_neuro_curated_all,chemical,Butyrophenones,,,,D002090,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002121,CTD,T005_ctd_neuro_curated_all,chemical,Calcium Channel Blockers,,,,D002121,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002257,CTD,T005_ctd_neuro_curated_all,chemical,Carbonic Anhydrase Inhibitors,,,,D002257,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002264,CTD,T005_ctd_neuro_curated_all,chemical,Carboxylic Acids,,,,D002264,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002316,CTD,T005_ctd_neuro_curated_all,chemical,Cardiotonic Agents,,,,D002316,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002317,CTD,T005_ctd_neuro_curated_all,chemical,Cardiovascular Agents,,,,D002317,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002395,CTD,T005_ctd_neuro_curated_all,chemical,Catecholamines,,,,D002395,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002396,CTD,T005_ctd_neuro_curated_all,chemical,Catechols,,,,D002396,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002491,CTD,T005_ctd_neuro_curated_all,chemical,Central Nervous System Agents,,,,D002491,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002518,CTD,T005_ctd_neuro_curated_all,chemical,Ceramides,,,,D002518,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002772,CTD,T005_ctd_neuro_curated_all,chemical,Cholera Toxin,9012-63-9,,,D002772,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002791,CTD,T005_ctd_neuro_curated_all,chemical,"Cholesterol, Dietary",,,,D002791,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D002800,CTD,T005_ctd_neuro_curated_all,chemical,Cholinesterase Inhibitors,,,,D002800,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003031,CTD,T005_ctd_neuro_curated_all,chemical,Coal,,,,D003031,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003060,CTD,T005_ctd_neuro_curated_all,chemical,Cod Liver Oil,8001-69-2,,,D003060,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003064,CTD,T005_ctd_neuro_curated_all,chemical,Cnidarian Venoms,,,,D003064,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003069,CTD,T005_ctd_neuro_curated_all,chemical,Coffee,,,,D003069,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003271,CTD,T005_ctd_neuro_curated_all,chemical,"Contraceptive Agents, Female",,,,D003271,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003276,CTD,T005_ctd_neuro_curated_all,chemical,"Contraceptives, Oral",,,,D003276,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003277,CTD,T005_ctd_neuro_curated_all,chemical,"Contraceptives, Oral, Combined",,,,D003277,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003278,CTD,T005_ctd_neuro_curated_all,chemical,"Contraceptives, Oral, Hormonal",,,,D003278,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003287,CTD,T005_ctd_neuro_curated_all,chemical,Contrast Media,,,,D003287,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003314,CTD,T005_ctd_neuro_curated_all,chemical,Corn Oil,8001-30-7,,,D003314,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003435,CTD,T005_ctd_neuro_curated_all,chemical,Crotalid Venoms,,,,D003435,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003473,CTD,T005_ctd_neuro_curated_all,chemical,Neuromuscular Nondepolarizing Agents,,,,D003473,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003510,CTD,T005_ctd_neuro_curated_all,chemical,Cyclohexanes,,,,D003510,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003524,CTD,T005_ctd_neuro_curated_all,chemical,Cyclosporins,,,,D003524,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003652,CTD,T005_ctd_neuro_curated_all,chemical,Decanoic Acids,,,,D003652,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003678,CTD,T005_ctd_neuro_curated_all,chemical,"Defoliants, Chemical",,,,D003678,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003990,CTD,T005_ctd_neuro_curated_all,chemical,Dibenzoxepins,,,,D003990,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D003998,CTD,T005_ctd_neuro_curated_all,chemical,Dicarboxylic Acids,,,,D003998,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004000,CTD,T005_ctd_neuro_curated_all,chemical,Dichloroethylenes,,,,D004000,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004041,CTD,T005_ctd_neuro_curated_all,chemical,Dietary Fats,,,,D004041,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004042,CTD,T005_ctd_neuro_curated_all,chemical,"Dietary Fats, Unsaturated",,,,D004042,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004147,CTD,T005_ctd_neuro_curated_all,chemical,Dioxins,,,,D004147,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004151,CTD,T005_ctd_neuro_curated_all,chemical,Dipeptides,,,,D004151,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004224,CTD,T005_ctd_neuro_curated_all,chemical,Diterpenes,,,,D004224,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004232,CTD,T005_ctd_neuro_curated_all,chemical,Diuretics,,,,D004232,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004281,CTD,T005_ctd_neuro_curated_all,chemical,Docosahexaenoic Acids,25167-62-8,,,D004281,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004365,CTD,T005_ctd_neuro_curated_all,chemical,"Drugs, Chinese Herbal",,,,D004365,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004391,CTD,T005_ctd_neuro_curated_all,chemical,Dust,,,,D004391,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004546,CTD,T005_ctd_neuro_curated_all,chemical,Elapid Venoms,,,,D004546,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004655,CTD,T005_ctd_neuro_curated_all,chemical,Emulsions,,,,D004655,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004785,CTD,T005_ctd_neuro_curated_all,chemical,Environmental Pollutants,,,,D004785,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004791,CTD,T005_ctd_neuro_curated_all,chemical,Enzyme Inhibitors,,,,D004791,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004852,CTD,T005_ctd_neuro_curated_all,chemical,Epoxy Compounds,,,,D004852,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004876,CTD,T005_ctd_neuro_curated_all,chemical,Ergot Alkaloids,,,,D004876,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004879,CTD,T005_ctd_neuro_curated_all,chemical,Ergotamines,,,,D004879,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D004998,CTD,T005_ctd_neuro_curated_all,chemical,Ethiodized Oil,8008-53-5,,,D004998,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005028,CTD,T005_ctd_neuro_curated_all,chemical,Ethylenebis(dithiocarbamates),,,,D005028,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005098,CTD,T005_ctd_neuro_curated_all,chemical,Exotoxins,,,,D005098,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005223,CTD,T005_ctd_neuro_curated_all,chemical,Fats,,,,D005223,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005227,CTD,T005_ctd_neuro_curated_all,chemical,Fatty Acids,,,,D005227,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005230,CTD,T005_ctd_neuro_curated_all,chemical,"Fatty Acids, Nonesterified",,,,D005230,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005290,CTD,T005_ctd_neuro_curated_all,chemical,Ferric Compounds,,,,D005290,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005303,CTD,T005_ctd_neuro_curated_all,chemical,"Fertility Agents, Male",,,,D005303,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005308,CTD,T005_ctd_neuro_curated_all,chemical,Fertilizers,,,,D005308,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005343,CTD,T005_ctd_neuro_curated_all,chemical,Fibrinolytic Agents,,,,D005343,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005395,CTD,T005_ctd_neuro_curated_all,chemical,Fish Oils,,,,D005395,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005466,CTD,T005_ctd_neuro_curated_all,chemical,Fluorocarbons,,,,D005466,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005503,CTD,T005_ctd_neuro_curated_all,chemical,Food Additives,,,,D005503,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005505,CTD,T005_ctd_neuro_curated_all,chemical,Food Coloring Agents,,,,D005505,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005609,CTD,T005_ctd_neuro_curated_all,chemical,Free Radicals,,,,D005609,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005659,CTD,T005_ctd_neuro_curated_all,chemical,"Fungicides, Industrial",,,,D005659,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005742,CTD,T005_ctd_neuro_curated_all,chemical,Gasoline,,,,D005742,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005782,CTD,T005_ctd_neuro_curated_all,chemical,Gels,,,,D005782,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005938,CTD,T005_ctd_neuro_curated_all,chemical,Glucocorticoids,,,,D005938,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D005963,CTD,T005_ctd_neuro_curated_all,chemical,Glucosylceramides,,,,D005963,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006062,CTD,T005_ctd_neuro_curated_all,chemical,Gonadotropins,,,,D006062,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006202,CTD,T005_ctd_neuro_curated_all,chemical,Hair Dyes,,,,D006202,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006493,CTD,T005_ctd_neuro_curated_all,chemical,Heparin,9005-49-6,,,D006493,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006495,CTD,T005_ctd_neuro_curated_all,chemical,"Heparin, Low-Molecular-Weight",,,,D006495,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006497,CTD,T005_ctd_neuro_curated_all,chemical,Heparan Sulfate,9050-30-0,,,D006497,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006514,CTD,T005_ctd_neuro_curated_all,chemical,Hepatitis B Surface Antigens,,,,D006514,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006540,CTD,T005_ctd_neuro_curated_all,chemical,Herbicides,,,,D006540,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006573,CTD,T005_ctd_neuro_curated_all,chemical,"Heterocyclic Compounds, 1-Ring",,,,D006573,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006635,CTD,T005_ctd_neuro_curated_all,chemical,Histamine H2 Antagonists,,,,D006635,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006841,CTD,T005_ctd_neuro_curated_all,chemical,"Hydrocarbons, Aromatic",,,,D006841,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006843,CTD,T005_ctd_neuro_curated_all,chemical,"Hydrocarbons, Chlorinated",,,,D006843,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006845,CTD,T005_ctd_neuro_curated_all,chemical,"Hydrocarbons, Fluorinated",,,,D006845,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D006895,CTD,T005_ctd_neuro_curated_all,chemical,Hydroxyethyl Starch Derivatives,,,,D006895,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007093,CTD,T005_ctd_neuro_curated_all,chemical,Imidazoles,,,,D007093,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007252,CTD,T005_ctd_neuro_curated_all,chemical,Influenza Vaccines,,,,D007252,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007302,CTD,T005_ctd_neuro_curated_all,chemical,Insect Repellents,,,,D007302,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007306,CTD,T005_ctd_neuro_curated_all,chemical,Insecticides,,,,D007306,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007372,CTD,T005_ctd_neuro_curated_all,chemical,Interferons,9008-11-1,,,D007372,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007461,CTD,T005_ctd_neuro_curated_all,chemical,Iodoacetates,,,,D007461,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007486,CTD,T005_ctd_neuro_curated_all,chemical,Ipecac,8012-96-2,,,D007486,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007505,CTD,T005_ctd_neuro_curated_all,chemical,Iron-Dextran Complex,9004-66-4,,,D007505,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007546,CTD,T005_ctd_neuro_curated_all,chemical,Isoquinolines,,,,D007546,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007559,CTD,T005_ctd_neuro_curated_all,chemical,Ivermectin,70288-86-7,,,D007559,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007616,CTD,T005_ctd_neuro_curated_all,chemical,Kaolin,1332-58-7,,,D007616,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D007850,CTD,T005_ctd_neuro_curated_all,chemical,Lauric Acids,,,,D007850,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008042,CTD,T005_ctd_neuro_curated_all,chemical,Linolenic Acids,,,,D008042,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008054,CTD,T005_ctd_neuro_curated_all,chemical,Lipid Peroxides,,,,D008054,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008055,CTD,T005_ctd_neuro_curated_all,chemical,Lipids,,,,D008055,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008062,CTD,T005_ctd_neuro_curated_all,chemical,Lipofuscin,,,,D008062,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008070,CTD,T005_ctd_neuro_curated_all,chemical,Lipopolysaccharides,,,,D008070,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008076,CTD,T005_ctd_neuro_curated_all,chemical,"Cholesterol, HDL",,,,D008076,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008078,CTD,T005_ctd_neuro_curated_all,chemical,"Cholesterol, LDL",,,,D008078,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008670,CTD,T005_ctd_neuro_curated_all,chemical,Metals,,,,D008670,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008732,CTD,T005_ctd_neuro_curated_all,chemical,Methoxydimethyltryptamines,,,,D008732,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008767,CTD,T005_ctd_neuro_curated_all,chemical,Methylmercury Compounds,,,,D008767,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008901,CTD,T005_ctd_neuro_curated_all,chemical,Mineralocorticoids,,,,D008901,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D008996,CTD,T005_ctd_neuro_curated_all,chemical,Monoamine Oxidase Inhibitors,,,,D008996,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009074,CTD,T005_ctd_neuro_curated_all,chemical,Melanocyte-Stimulating Hormones,9002-79-3,,,D009074,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009184,CTD,T005_ctd_neuro_curated_all,chemical,Mydriatics,,,,D009184,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009227,CTD,T005_ctd_neuro_curated_all,chemical,Myristic Acids,,,,D009227,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009292,CTD,T005_ctd_neuro_curated_all,chemical,Narcotic Antagonists,,,,D009292,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009294,CTD,T005_ctd_neuro_curated_all,chemical,Narcotics,,,,D009294,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009466,CTD,T005_ctd_neuro_curated_all,chemical,Neuromuscular Blocking Agents,,,,D009466,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009498,CTD,T005_ctd_neuro_curated_all,chemical,Neurotoxins,,,,D009498,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009581,CTD,T005_ctd_neuro_curated_all,chemical,Nitrofurans,,,,D009581,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009588,CTD,T005_ctd_neuro_curated_all,chemical,Nitrogen Mustard Compounds,,,,D009588,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009589,CTD,T005_ctd_neuro_curated_all,chemical,Nitrogen Oxides,,,,D009589,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009607,CTD,T005_ctd_neuro_curated_all,chemical,Nitrosourea Compounds,,,,D009607,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009822,CTD,T005_ctd_neuro_curated_all,chemical,"Oils, Volatile",,,,D009822,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009838,CTD,T005_ctd_neuro_curated_all,chemical,Oligodeoxyribonucleotides,,,,D009838,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009842,CTD,T005_ctd_neuro_curated_all,chemical,Oligopeptides,,,,D009842,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009892,CTD,T005_ctd_neuro_curated_all,chemical,Opium,8008-60-4,,,D009892,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009942,CTD,T005_ctd_neuro_curated_all,chemical,Organometallic Compounds,,,,D009942,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D009943,CTD,T005_ctd_neuro_curated_all,chemical,Organophosphorus Compounds,,,,D009943,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010091,CTD,T005_ctd_neuro_curated_all,chemical,Oximes,,,,D010091,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010169,CTD,T005_ctd_neuro_curated_all,chemical,Palmitic Acids,,,,D010169,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010281,CTD,T005_ctd_neuro_curated_all,chemical,Parathyroid Hormone,,,,D010281,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010456,CTD,T005_ctd_neuro_curated_all,chemical,"Peptides, Cyclic",,,,D010456,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010545,CTD,T005_ctd_neuro_curated_all,chemical,Peroxides,,,,D010545,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010567,CTD,T005_ctd_neuro_curated_all,chemical,Pertussis Vaccine,,,,D010567,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010575,CTD,T005_ctd_neuro_curated_all,chemical,Pesticides,,,,D010575,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010578,CTD,T005_ctd_neuro_curated_all,chemical,Petroleum,,,,D010578,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010627,CTD,T005_ctd_neuro_curated_all,chemical,Phenethylamines,,,,D010627,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010640,CTD,T005_ctd_neuro_curated_all,chemical,Phenothiazines,,,,D010640,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010642,CTD,T005_ctd_neuro_curated_all,chemical,Phenoxyacetates,,,,D010642,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010654,CTD,T005_ctd_neuro_curated_all,chemical,Phenylbutyrates,,,,D010654,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010714,CTD,T005_ctd_neuro_curated_all,chemical,Phosphatidylethanolamines,,,,D010714,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010716,CTD,T005_ctd_neuro_curated_all,chemical,Phosphatidylinositols,,,,D010716,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010718,CTD,T005_ctd_neuro_curated_all,chemical,Phosphatidylserines,,,,D010718,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010755,CTD,T005_ctd_neuro_curated_all,chemical,Organophosphates,,,,D010755,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010793,CTD,T005_ctd_neuro_curated_all,chemical,Phthalazines,,,,D010793,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010795,CTD,T005_ctd_neuro_curated_all,chemical,Phthalic Acids,,,,D010795,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010798,CTD,T005_ctd_neuro_curated_all,chemical,Phycocyanin,11016-15-2,,,D010798,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010879,CTD,T005_ctd_neuro_curated_all,chemical,Piperazines,,,,D010879,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010880,CTD,T005_ctd_neuro_curated_all,chemical,Piperidines,,,,D010880,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010936,CTD,T005_ctd_neuro_curated_all,chemical,Plant Extracts,,,,D010936,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010938,CTD,T005_ctd_neuro_curated_all,chemical,Plant Oils,,,,D010938,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010968,CTD,T005_ctd_neuro_curated_all,chemical,Plasticizers,,,,D010968,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D010975,CTD,T005_ctd_neuro_curated_all,chemical,Platelet Aggregation Inhibitors,,,,D010975,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011070,CTD,T005_ctd_neuro_curated_all,chemical,Poly I-C,,,,D011070,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011075,CTD,T005_ctd_neuro_curated_all,chemical,Polybrominated Biphenyls,,,,D011075,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011078,CTD,T005_ctd_neuro_curated_all,chemical,Polychlorinated Biphenyls,,,,D011078,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011084,CTD,T005_ctd_neuro_curated_all,chemical,Polycyclic Aromatic Hydrocarbons,,,,D011084,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011092,CTD,T005_ctd_neuro_curated_all,chemical,Polyethylene Glycols,,,,D011092,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011113,CTD,T005_ctd_neuro_curated_all,chemical,Polymyxins,,,,D011113,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011135,CTD,T005_ctd_neuro_curated_all,chemical,"Polysaccharides, Bacterial",,,,D011135,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011137,CTD,T005_ctd_neuro_curated_all,chemical,Polystyrenes,,,,D011137,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011166,CTD,T005_ctd_neuro_curated_all,chemical,Porphyrins,,,,D011166,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011220,CTD,T005_ctd_neuro_curated_all,chemical,Pralidoxime Compounds,,,,D011220,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011245,CTD,T005_ctd_neuro_curated_all,chemical,Pregnadienes,,,,D011245,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011372,CTD,T005_ctd_neuro_curated_all,chemical,Progestins,,,,D011372,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011453,CTD,T005_ctd_neuro_curated_all,chemical,Prostaglandins,,,,D011453,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011458,CTD,T005_ctd_neuro_curated_all,chemical,Prostaglandins E,,,,D011458,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011522,CTD,T005_ctd_neuro_curated_all,chemical,Protons,,,,D011522,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011619,CTD,T005_ctd_neuro_curated_all,chemical,Psychotropic Drugs,,,,D011619,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011726,CTD,T005_ctd_neuro_curated_all,chemical,Pyridinium Compounds,,,,D011726,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011749,CTD,T005_ctd_neuro_curated_all,chemical,Pyrogens,,,,D011749,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011804,CTD,T005_ctd_neuro_curated_all,chemical,Quinolines,,,,D011804,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011809,CTD,T005_ctd_neuro_curated_all,chemical,Quinones,,,,D011809,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D011838,CTD,T005_ctd_neuro_curated_all,chemical,Radiation-Sensitizing Agents,,,,D011838,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012102,CTD,T005_ctd_neuro_curated_all,chemical,Reproductive Control Agents,,,,D012102,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012103,CTD,T005_ctd_neuro_curated_all,chemical,Batroxobin,,,,D012103,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012118,CTD,T005_ctd_neuro_curated_all,chemical,Resorcinols,,,,D012118,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012450,CTD,T005_ctd_neuro_curated_all,chemical,Safflower Oil,8001-23-8,,,D012450,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012602,CTD,T005_ctd_neuro_curated_all,chemical,Scopolamine Derivatives,,,,D012602,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012604,CTD,T005_ctd_neuro_curated_all,chemical,Scorpion Venoms,,,,D012604,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012715,CTD,T005_ctd_neuro_curated_all,chemical,Sesame Oil,8008-74-0,,,D012715,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012794,CTD,T005_ctd_neuro_curated_all,chemical,Sialic Acids,,,,D012794,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012906,CTD,T005_ctd_neuro_curated_all,chemical,Smoke,,,,D012906,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D012910,CTD,T005_ctd_neuro_curated_all,chemical,Snake Venoms,,,,D012910,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013111,CTD,T005_ctd_neuro_curated_all,chemical,Spider Venoms,,,,D013111,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013229,CTD,T005_ctd_neuro_curated_all,chemical,Stearic Acids,,,,D013229,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013386,CTD,T005_ctd_neuro_curated_all,chemical,Succinates,,,,D013386,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013425,CTD,T005_ctd_neuro_curated_all,chemical,Sulfanilic Acids,,,,D013425,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013449,CTD,T005_ctd_neuro_curated_all,chemical,Sulfonamides,,,,D013449,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013453,CTD,T005_ctd_neuro_curated_all,chemical,Sulfonylurea Compounds,,,,D013453,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013566,CTD,T005_ctd_neuro_curated_all,chemical,Sympathomimetics,,,,D013566,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013662,CTD,T005_ctd_neuro_curated_all,chemical,Tea,,,,D013662,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013729,CTD,T005_ctd_neuro_curated_all,chemical,Terpenes,,,,D013729,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013735,CTD,T005_ctd_neuro_curated_all,chemical,Testicular Hormones,,,,D013735,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013754,CTD,T005_ctd_neuro_curated_all,chemical,Tetracyclines,,,,D013754,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013830,CTD,T005_ctd_neuro_curated_all,chemical,Thiadiazoles,,,,D013830,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D013951,CTD,T005_ctd_neuro_curated_all,chemical,Thymus Hormones,,,,D013951,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014028,CTD,T005_ctd_neuro_curated_all,chemical,Tobacco Smoke Pollution,,,,D014028,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014118,CTD,T005_ctd_neuro_curated_all,chemical,"Toxins, Biological",,,,D014118,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014150,CTD,T005_ctd_neuro_curated_all,chemical,Antipsychotic Agents,,,,D014150,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014151,CTD,T005_ctd_neuro_curated_all,chemical,Anti-Anxiety Agents,,,,D014151,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014227,CTD,T005_ctd_neuro_curated_all,chemical,Triazines,,,,D014227,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014267,CTD,T005_ctd_neuro_curated_all,chemical,Triethyltin Compounds,,,,D014267,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014280,CTD,T005_ctd_neuro_curated_all,chemical,Triglycerides,,,,D014280,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014317,CTD,T005_ctd_neuro_curated_all,chemical,Tritolyl Phosphates,,,,D014317,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014363,CTD,T005_ctd_neuro_curated_all,chemical,Tryptamines,,,,D014363,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014612,CTD,T005_ctd_neuro_curated_all,chemical,Vaccines,,,,D014612,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014665,CTD,T005_ctd_neuro_curated_all,chemical,Vasodilator Agents,,,,D014665,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014677,CTD,T005_ctd_neuro_curated_all,chemical,Pharmaceutical Vehicles,,,,D014677,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014748,CTD,T005_ctd_neuro_curated_all,chemical,Vinca Alkaloids,,,,D014748,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014807,CTD,T005_ctd_neuro_curated_all,chemical,Vitamin D,1406-16-2,,,D014807,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014810,CTD,T005_ctd_neuro_curated_all,chemical,Vitamin E,1406-18-4,,,D014810,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014874,CTD,T005_ctd_neuro_curated_all,chemical,"Water Pollutants, Chemical",,,,D014874,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D014992,CTD,T005_ctd_neuro_curated_all,chemical,Xylenes,,,,D014992,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D015054,CTD,T005_ctd_neuro_curated_all,chemical,Zymosan,9010-72-4,,,D015054,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D015149,CTD,T005_ctd_neuro_curated_all,chemical,Tocolytic Agents,,,,D015149,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D015259,CTD,T005_ctd_neuro_curated_all,chemical,Dopamine Agents,,,,D015259,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D015525,CTD,T005_ctd_neuro_curated_all,chemical,"Fatty Acids, Omega-3",,,,D015525,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D015815,CTD,T005_ctd_neuro_curated_all,chemical,Cell Adhesion Molecules,,,,D015815,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D015853,CTD,T005_ctd_neuro_curated_all,chemical,Cysteine Proteinase Inhibitors,,,,D015853,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D016207,CTD,T005_ctd_neuro_curated_all,chemical,Cytokines,,,,D016207,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D016264,CTD,T005_ctd_neuro_curated_all,chemical,Dextran Sulfate,9042-14-2,,,D016264,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D016566,CTD,T005_ctd_neuro_curated_all,chemical,Organoselenium Compounds,,,,D016566,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D016573,CTD,T005_ctd_neuro_curated_all,chemical,Agrochemicals,,,,D016573,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D016861,CTD,T005_ctd_neuro_curated_all,chemical,Cyclooxygenase Inhibitors,,,,D016861,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D016877,CTD,T005_ctd_neuro_curated_all,chemical,Oxidants,,,,D016877,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D016898,CTD,T005_ctd_neuro_curated_all,chemical,Interferon-alpha,,,,D016898,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017320,CTD,T005_ctd_neuro_curated_all,chemical,HIV Protease Inhibitors,,,,D017320,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017366,CTD,T005_ctd_neuro_curated_all,chemical,Serotonin Receptor Agonists,,,,D017366,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017367,CTD,T005_ctd_neuro_curated_all,chemical,Selective Serotonin Reuptake Inhibitors,,,,D017367,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017382,CTD,T005_ctd_neuro_curated_all,chemical,Reactive Oxygen Species,,,,D017382,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017392,CTD,T005_ctd_neuro_curated_all,chemical,Thiobarbituric Acid Reactive Substances,,,,D017392,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017419,CTD,T005_ctd_neuro_curated_all,chemical,"Potassium, Dietary",,,,D017419,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017616,CTD,T005_ctd_neuro_curated_all,chemical,Magnesium Compounds,,,,D017616,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017671,CTD,T005_ctd_neuro_curated_all,chemical,Platinum Compounds,,,,D017671,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017673,CTD,T005_ctd_neuro_curated_all,chemical,"Sodium Chloride, Dietary",,,,D017673,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017762,CTD,T005_ctd_neuro_curated_all,chemical,Nadroparin,,,,D017762,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017828,CTD,T005_ctd_neuro_curated_all,chemical,Rifabutin,72559-06-9,,,D017828,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017830,CTD,T005_ctd_neuro_curated_all,chemical,Octoxynol,9002-93-1,,,D017830,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017984,CTD,T005_ctd_neuro_curated_all,chemical,Enoxaparin,,,,D017984,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D017985,CTD,T005_ctd_neuro_curated_all,chemical,Dalteparin,,,,D017985,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018030,CTD,T005_ctd_neuro_curated_all,chemical,Silver Compounds,,,,D018030,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018036,CTD,T005_ctd_neuro_curated_all,chemical,Selenium Compounds,,,,D018036,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018074,CTD,T005_ctd_neuro_curated_all,chemical,"Vaccines, Conjugate",,,,D018074,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018377,CTD,T005_ctd_neuro_curated_all,chemical,Neurotransmitter Agents,,,,D018377,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018490,CTD,T005_ctd_neuro_curated_all,chemical,Serotonin Agents,,,,D018490,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018491,CTD,T005_ctd_neuro_curated_all,chemical,Dopamine Agonists,,,,D018491,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018492,CTD,T005_ctd_neuro_curated_all,chemical,Dopamine Antagonists,,,,D018492,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018678,CTD,T005_ctd_neuro_curated_all,chemical,Cholinergic Agents,,,,D018678,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018680,CTD,T005_ctd_neuro_curated_all,chemical,Cholinergic Antagonists,,,,D018680,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018681,CTD,T005_ctd_neuro_curated_all,chemical,"Anesthetics, General",,,,D018681,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018683,CTD,T005_ctd_neuro_curated_all,chemical,Excitatory Amino Acid Agents,,,,D018683,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018684,CTD,T005_ctd_neuro_curated_all,chemical,Glycine Agents,,,,D018684,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018690,CTD,T005_ctd_neuro_curated_all,chemical,Excitatory Amino Acid Agonists,,,,D018690,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018691,CTD,T005_ctd_neuro_curated_all,chemical,Excitatory Amino Acid Antagonists,,,,D018691,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018712,CTD,T005_ctd_neuro_curated_all,chemical,"Analgesics, Non-Narcotic",,,,D018712,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018722,CTD,T005_ctd_neuro_curated_all,chemical,Nicotinic Agonists,,,,D018722,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018727,CTD,T005_ctd_neuro_curated_all,chemical,Muscarinic Antagonists,,,,D018727,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018755,CTD,T005_ctd_neuro_curated_all,chemical,GABA Agonists,,,,D018755,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018757,CTD,T005_ctd_neuro_curated_all,chemical,GABA Modulators,,,,D018757,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018796,CTD,T005_ctd_neuro_curated_all,chemical,Immunoconjugates,,,,D018796,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D018894,CTD,T005_ctd_neuro_curated_all,chemical,Reverse Transcriptase Inhibitors,,,,D018894,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019086,CTD,T005_ctd_neuro_curated_all,chemical,"Bridged Bicyclo Compounds, Heterocyclic",,,,D019086,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019161,CTD,T005_ctd_neuro_curated_all,chemical,Hydroxymethylglutaryl-CoA Reductase Inhibitors,,,,D019161,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019162,CTD,T005_ctd_neuro_curated_all,chemical,"Anesthetics, Combined",,,,D019162,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019216,CTD,T005_ctd_neuro_curated_all,chemical,"Metals, Heavy",,,,D019216,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019266,CTD,T005_ctd_neuro_curated_all,chemical,"Iron, Dietary",,,,D019266,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019274,CTD,T005_ctd_neuro_curated_all,chemical,"Botulinum Toxins, Type A",,,,D019274,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019358,CTD,T005_ctd_neuro_curated_all,chemical,Fat Substitutes,,,,D019358,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019380,CTD,T005_ctd_neuro_curated_all,chemical,Anti-HIV Agents,,,,D019380,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019422,CTD,T005_ctd_neuro_curated_all,chemical,Dietary Sucrose,,,,D019422,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D019806,CTD,T005_ctd_neuro_curated_all,chemical,Cromakalim,94470-67-4,,,D019806,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D020030,CTD,T005_ctd_neuro_curated_all,chemical,Nitric Oxide Donors,,,,D020030,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D020845,CTD,T005_ctd_neuro_curated_all,chemical,Selective Estrogen Receptor Modulators,,,,D020845,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D020960,CTD,T005_ctd_neuro_curated_all,chemical,omega-Conotoxins,,,,D020960,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D022542,CTD,T005_ctd_neuro_curated_all,chemical,Measles-Mumps-Rubella Vaccine,,,,D022542,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D022882,CTD,T005_ctd_neuro_curated_all,chemical,Trihalomethanes,,,,D022882,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D024841,CTD,T005_ctd_neuro_curated_all,chemical,Fluoroquinolones,,,,D024841,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D026361,CTD,T005_ctd_neuro_curated_all,chemical,Reactive Nitrogen Species,,,,D026361,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D026941,CTD,T005_ctd_neuro_curated_all,chemical,Sodium Channel Blockers,,,,D026941,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D028321,CTD,T005_ctd_neuro_curated_all,chemical,Plant Preparations,,,,D028321,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D028441,CTD,T005_ctd_neuro_curated_all,chemical,F2-Isoprostanes,,,,D028441,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D037742,CTD,T005_ctd_neuro_curated_all,chemical,"Nanotubes, Carbon",,,,D037742,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D043371,CTD,T005_ctd_neuro_curated_all,chemical,"Fatty Acids, Omega-6",,,,D043371,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D043823,CTD,T005_ctd_neuro_curated_all,chemical,Taxoids,,,,D043823,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D044004,CTD,T005_ctd_neuro_curated_all,chemical,Xanthones,,,,D044004,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D044005,CTD,T005_ctd_neuro_curated_all,chemical,Tetrahydroisoquinolines,,,,D044005,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D044966,CTD,T005_ctd_neuro_curated_all,chemical,Anti-Retroviral Agents,,,,D044966,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D045167,CTD,T005_ctd_neuro_curated_all,chemical,Progesterone Congeners,,,,D045167,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D045424,CTD,T005_ctd_neuro_curated_all,chemical,Complex Mixtures,,,,D045424,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D045762,CTD,T005_ctd_neuro_curated_all,chemical,Enzymes and Coenzymes,,,,D045762,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D045783,CTD,T005_ctd_neuro_curated_all,chemical,Clove Oil,,,,D045783,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D045930,CTD,T005_ctd_neuro_curated_all,chemical,Anabolic Agents,,,,D045930,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D047072,CTD,T005_ctd_neuro_curated_all,chemical,Aromatase Inhibitors,,,,D047072,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D047428,CTD,T005_ctd_neuro_curated_all,chemical,Protein Kinase Inhibitors,,,,D047428,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D048729,CTD,T005_ctd_neuro_curated_all,chemical,Anacardic Acids,,,,D048729,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D049971,CTD,T005_ctd_neuro_curated_all,chemical,Thiazides,,,,D049971,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D049993,CTD,T005_ctd_neuro_curated_all,chemical,Sodium Chloride Symporter Inhibitors,,,,D049993,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D051100,CTD,T005_ctd_neuro_curated_all,chemical,Glial Cell Line-Derived Neurotrophic Factor,,,,D051100,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D052246,CTD,T005_ctd_neuro_curated_all,chemical,Cyclooxygenase 2 Inhibitors,,,,D052246,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D052638,CTD,T005_ctd_neuro_curated_all,chemical,Particulate Matter,,,,D052638,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D052998,CTD,T005_ctd_neuro_curated_all,chemical,Microcystins,,,,D052998,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D053260,CTD,T005_ctd_neuro_curated_all,chemical,Soot,,,,D053260,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D053590,CTD,T005_ctd_neuro_curated_all,chemical,Interleukin 1 Receptor Antagonist Protein,,,,D053590,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D053610,CTD,T005_ctd_neuro_curated_all,chemical,Opiate Alkaloids,,,,D053610,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D054328,CTD,T005_ctd_neuro_curated_all,chemical,Proton Pump Inhibitors,,,,D054328,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D054368,CTD,T005_ctd_neuro_curated_all,chemical,Laxatives,,,,D054368,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D054709,CTD,T005_ctd_neuro_curated_all,chemical,Lecithins,,,,D054709,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D054715,CTD,T005_ctd_neuro_curated_all,chemical,Cardiotoxins,,,,D054715,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D054828,CTD,T005_ctd_neuro_curated_all,chemical,Histamine H3 Antagonists,,,,D054828,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D055549,CTD,T005_ctd_neuro_curated_all,chemical,Volatile Organic Compounds,,,,D055549,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D055768,CTD,T005_ctd_neuro_curated_all,chemical,Halogenated Diphenyl Ethers,,,,D055768,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D056810,CTD,T005_ctd_neuro_curated_all,chemical,Acaricides,,,,D056810,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D057911,CTD,T005_ctd_neuro_curated_all,chemical,Angiotensin Receptor Antagonists,,,,D057911,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D058607,CTD,T005_ctd_neuro_curated_all,chemical,Fibric Acids,,,,D058607,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D058785,CTD,T005_ctd_neuro_curated_all,chemical,GABA-A Receptor Agonists,,,,D058785,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D058786,CTD,T005_ctd_neuro_curated_all,chemical,GABA-B Receptor Agonists,,,,D058786,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D058825,CTD,T005_ctd_neuro_curated_all,chemical,Serotonin 5-HT1 Receptor Agonists,,,,D058825,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D058915,CTD,T005_ctd_neuro_curated_all,chemical,Purinergic P1 Receptor Antagonists,,,,D058915,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D059085,CTD,T005_ctd_neuro_curated_all,chemical,Nasal Sprays,,,,D059085,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D059808,CTD,T005_ctd_neuro_curated_all,chemical,Polyphenols,,,,D059808,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D062385,CTD,T005_ctd_neuro_curated_all,chemical,Hydroxybenzoates,,,,D062385,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D063086,CTD,T005_ctd_neuro_curated_all,chemical,Organothiophosphates,,,,D063086,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D063308,CTD,T005_ctd_neuro_curated_all,chemical,Myelin-Oligodendrocyte Glycoprotein,,,,D063308,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D063388,CTD,T005_ctd_neuro_curated_all,chemical,Endocannabinoids,,,,D063388,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CTD:D064588,CTD,T005_ctd_neuro_curated_all,chemical,Selenium Oxides,,,,D064588,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID100000119,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,gamma-aminobutyric,,,,,CID100000119,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID100000160,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,prostaglandin,,,,,CID100000160,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID100004695,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,isosulfan,,,,,CID100004695,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID100025959,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,Prussian,,,,,CID100025959,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID100065281,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,CAS,,,,,CID100065281,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID100102399,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,dextran,,,,,CID100102399,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID100119212,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,benzylpenicilloyl,,,,,CID100119212,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID100168625,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,poly(styrene,,,,,CID100168625,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID103085017,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,sevelamer,,,,,CID103085017,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID105327147,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,polyoxyethylene,,,,,CID105327147,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID111593706,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,sevelamer,,,,,CID111593706,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+SIDER:CID116213095,SIDER,T001_sider_drug_names|T002_sider_adverse_effect,chemical,pentastarch,,,,,CID116213095,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL11359,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL11359,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201301,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201301,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201438,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201438,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201439,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201439,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201451,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201451,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201460,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201460,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201461,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201461,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201465,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201465,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201476,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201476,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201478,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201478,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201481,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201481,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201485,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201485,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201488,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201488,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201496,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201496,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201507,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201507,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201519,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201519,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201562,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201562,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201563,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201563,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201564,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201564,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201565,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201565,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201566,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201566,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201567,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201567,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201569,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201569,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201570,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201570,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201572,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201572,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201574,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201574,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201576,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201576,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201577,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201577,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201581,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201581,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201583,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201583,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201584,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201584,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201585,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201585,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201587,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201587,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201593,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201593,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201599,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201599,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201605,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201605,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201607,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201607,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201610,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201610,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201613,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201613,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201616,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201616,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201621,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201621,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201631,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201631,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201649,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201649,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201670,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201670,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201716,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201716,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201718,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201718,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201823,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201823,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201825,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201825,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201828,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201828,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201835,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201835,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201836,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201836,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1201867,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1201867,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1232993,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1232993,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1237022,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1237022,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1237023,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1237023,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1351,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1351,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL136478,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL136478,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1742986,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1742986,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1742987,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1742987,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1742988,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1742988,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1742995,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1742995,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743004,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743004,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743007,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743007,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743022,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743022,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743023,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743023,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743025,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743025,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743058,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743058,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743068,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743068,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743070,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743070,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743071,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743071,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743072,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743072,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743075,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743075,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL1743086,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL1743086,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2095222,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2095222,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2097081,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2097081,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2107857,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2107857,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2107862,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2107862,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2107885,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2107885,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2107951,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2107951,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108035,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108035,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108041,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108041,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108058,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108058,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108086,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108086,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108113,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108113,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108131,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108131,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108134,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108134,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108165,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108165,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108210,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108210,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108233,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108233,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108243,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108243,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108291,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108291,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108308,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108308,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108328,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108328,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108336,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108336,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108340,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108340,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108354,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108354,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108380,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108380,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108446,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108446,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108466,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108466,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108557,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108557,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108567,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108567,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108576,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108576,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108628,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108628,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108632,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108632,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108677,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108677,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108679,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108679,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108712,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108712,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108724,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108724,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108726,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108726,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108738,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108738,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108791,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108791,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108813,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108813,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108875,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108875,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2108885,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2108885,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109042,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109042,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109060,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109060,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109070,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109070,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109084,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109084,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109092,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109092,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109219,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109219,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109300,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109300,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109330,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109330,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109334,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109334,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2109625,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2109625,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2110563,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2110563,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL2359370,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL2359370,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL239129,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL239129,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3039538,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3039538,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3039540,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3039540,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3137343,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3137343,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3137348,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3137348,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3137693,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3137693,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3544922,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3544922,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3545176,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3545176,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3545208,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3545208,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3545220,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3545220,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3545221,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3545221,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3545317,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3545317,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3545406,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3545406,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3707318,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3707318,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3707319,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3707319,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3707328,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3707328,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3707400,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3707400,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3833307,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3833307,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3833320,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3833320,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3833321,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3833321,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3833329,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3833329,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3833330,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3833330,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3989727,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3989727,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3989986,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3989986,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL3990043,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL3990043,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297229,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297229,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297245,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297245,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297372,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297372,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297551,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297551,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297557,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297557,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297571,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297571,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297581,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297581,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297672,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297672,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297716,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297716,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297722,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297722,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297743,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297743,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297756,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297756,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297775,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297775,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297820,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297820,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297833,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297833,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297862,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297862,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297884,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297884,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297912,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297912,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4297999,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4297999,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4298065,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4298065,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4298086,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4298086,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4298117,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4298117,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4298207,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4298207,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4298210,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4298210,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4594310,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4594310,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4594461,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4594461,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4594512,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4594512,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4594547,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4594547,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4594573,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4594573,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4594590,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4594590,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4650262,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4650262,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4650264,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4650264,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4650439,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4650439,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4650442,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4650442,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4650452,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4650452,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4650492,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4650492,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4650514,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4650514,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4650522,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4650522,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL4650526,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL4650526,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5095293,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5095293,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5095307,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5095307,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5095325,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5095325,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5095386,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5095386,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5095389,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5095389,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5095468,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5095468,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5314358,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5314358,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5314614,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5314614,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5314626,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5314626,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5315043,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5315043,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL5315048,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL5315048,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL55643,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL55643,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL6066864,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL6066864,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL6067481,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL6067481,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL6067494,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL6067494,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL6068364,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL6068364,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL6068495,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL6068495,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL6068569,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL6068569,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL6068571,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL6068571,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+CHEMBL:CHEMBL6068615,ChEMBL,T010_chembl_drug_indications|T011_chembl_target_mechanisms,chemical,,,,CHEMBL6068615,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:29,INCB,T012_incb_source_rows,substance,CANNABIS,8063-14-7,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:33,INCB,T012_incb_source_rows,substance,Coca leaf,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:36,INCB,T012_incb_source_rows,substance,CONCENTRATE OF POPPY STRAW,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:107,INCB,T012_incb_source_rows,substance,OPIUM3,8008-60-4,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:142,INCB,T012_incb_source_rows,substance,CPS (M) GW,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:143,INCB,T012_incb_source_rows,substance,CPS (M) AMA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:144,INCB,T012_incb_source_rows,substance,CPS (M) ACA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:145,INCB,T012_incb_source_rows,substance,CPS (M) ATA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:146,INCB,T012_incb_source_rows,substance,CPS (M) AOA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:147,INCB,T012_incb_source_rows,substance,CPS (T) GW,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:148,INCB,T012_incb_source_rows,substance,CPS (T) ATA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:149,INCB,T012_incb_source_rows,substance,CPS (T) AMA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:150,INCB,T012_incb_source_rows,substance,CPS (T) AOA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:151,INCB,T012_incb_source_rows,substance,CPS (T) ACA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:152,INCB,T012_incb_source_rows,substance,CPS (O) GW,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:153,INCB,T012_incb_source_rows,substance,CPS (O) AOA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:154,INCB,T012_incb_source_rows,substance,CPS (O) AMA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:155,INCB,T012_incb_source_rows,substance,CPS (O) ATA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:156,INCB,T012_incb_source_rows,substance,CPS (O) ACA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:157,INCB,T012_incb_source_rows,substance,CPS (C) GW,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:158,INCB,T012_incb_source_rows,substance,CPS (C) ACA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:159,INCB,T012_incb_source_rows,substance,CPS (C) AMA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:160,INCB,T012_incb_source_rows,substance,CPS (C) ATA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:161,INCB,T012_incb_source_rows,substance,CPS (C) AOA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:162,INCB,T012_incb_source_rows,substance,CPS (N) GW,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:163,INCB,T012_incb_source_rows,substance,CPS (N) AMA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:164,INCB,T012_incb_source_rows,substance,CPS (N) ATA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:165,INCB,T012_incb_source_rows,substance,CPS (N) ACA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:166,INCB,T012_incb_source_rows,substance,CPS (N) AOA,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:167,INCB,T012_incb_source_rows,substance,NC021+NC032+NC042+NC052+NC062,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:168,INCB,T012_incb_source_rows,substance,NC022+NC034+NC044+NC051+NC064,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:169,INCB,T012_incb_source_rows,substance,NC023+NC031+NC043+NC053+NC063,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved
+INCB:Yellow_List:170,INCB,T012_incb_source_rows,substance,NC024+NC033+NC041+NC054+NC065,,,,,,,,,,,,,,,,,,,,,,,,,,none,0,unresolved

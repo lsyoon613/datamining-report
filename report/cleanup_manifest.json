@@ -1,0 +1,382 @@
+{
+  "updated_at_utc": "2026-11-18T06:00:56.989841+00:00",
+  "policy": "Delete only requested skills. Preserve all data, experiment, references and logs. Archive historical reports and ad-hoc helpers; archived report scripts are historical, not runnable workflows.",
+  "actions": [
+    {
+      "action": "delete_explicitly_requested_skill",
+      "path": "Chemical/skill",
+      "files": [
+        {
+          "path": "Chemical/skill/SKILL.md",
+          "bytes": 2796,
+          "sha256": "50fb5d50524d512996ac39c91f15bf4ea8148f96360bb7a8b6211f2db2136075"
+        }
+      ]
+    },
+    {
+      "action": "delete_explicitly_requested_skill",
+      "path": "Genes/skill",
+      "files": [
+        {
+          "path": "Genes/skill/SKILL.md",
+          "bytes": 3913,
+          "sha256": "fa2031c4540a247dc70897ddc09a891741acafb9e575ccf43cf9ad0c62d1affe"
+        },
+        {
+          "path": "Genes/skill/prompts/fix-opentargets-context.md",
+          "bytes": 1359,
+          "sha256": "30f6fbc486f4f61746b8eebcc708ea443544e0d52bb1f00be16d749dc4a2469a"
+        },
+        {
+          "path": "Genes/skill/prompts/README.md",
+          "bytes": 297,
+          "sha256": "42f498d504a1a54833e16995b5895562385016de4b5a2a7d12f09c3f16e03740"
+        },
+        {
+          "path": "Genes/skill/prompts/report-generation.md",
+          "bytes": 5266,
+          "sha256": "6bd28e9cd6c643c528bc41d6b4935d7045afee135735020fd2888cb485e12848"
+        }
+      ]
+    },
+    {
+      "action": "delete_explicitly_requested_skill",
+      "path": "Protein/skill",
+      "files": [
+        {
+          "path": "Protein/skill/SKILL.md",
+          "bytes": 2031,
+          "sha256": "e308db05b895d84ab5e5c543519b3229096a3609654e30f535e6f4241f8622e3"
+        }
+      ]
+    },
+    {
+      "action": "delete_explicitly_requested_skill",
+      "path": "Pathway/skill",
+      "files": [
+        {
+          "path": "Pathway/skill/report_regeneration_skill.md",
+          "bytes": 9314,
+          "sha256": "6cfddbf3c258f684ce946de841470bfac54f4fd33ede188a0773fe6cc9f120b7"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Chemical/report",
+      "destination": "Chemical/archive/legacy_20261118/report",
+      "files": [
+        {
+          "path": "Chemical/report/smoke_test.md",
+          "bytes": 2291,
+          "sha256": "5524c1f922f5794bd9dfb266dd42f5e51e8c8a22f3056fdabb65c88a3a2f25bd"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/report",
+      "destination": "Genes/archive/legacy_20261118/report",
+      "files": [
+        {
+          "path": "Genes/report/genes_evidence_report.md",
+          "bytes": 2932,
+          "sha256": "8464f672f881bbe5b4494f5a5a02b7d3c7832ed8dcecb599609bb8c0c8237509"
+        },
+        {
+          "path": "Genes/report/report_context.json",
+          "bytes": 117586,
+          "sha256": "fc7f9c4055ea74f4def552519b32e4d2dce9271e05f26ddbb3d74883cd4557bb"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Chemical/scripts/run_solar_report.py",
+      "destination": "Chemical/archive/legacy_20261118/scripts/run_solar_report.py",
+      "files": [
+        {
+          "path": "Chemical/scripts/run_solar_report.py",
+          "bytes": 17011,
+          "sha256": "47ad01a14a4c83be56b15430e05f3d4b67d275c8f9b52a0d5924a20f18576732"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Protein/generate_report.py",
+      "destination": "Protein/archive/legacy_20261118/generate_report.py",
+      "files": [
+        {
+          "path": "Protein/generate_report.py",
+          "bytes": 14742,
+          "sha256": "425b912be8a17bae0d219ee6e3d1a88bc59a387baaf9641236536e23a0e1a898"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Protein/scripts/solar_report_smoke.py",
+      "destination": "Protein/archive/legacy_20261118/scripts/solar_report_smoke.py",
+      "files": [
+        {
+          "path": "Protein/scripts/solar_report_smoke.py",
+          "bytes": 2521,
+          "sha256": "bf393dc7d1a4df0246b98a6ddf0cfd08018546083241610dcc0fb4ff3a25ac44"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Protein/smoke_report.txt",
+      "destination": "Protein/archive/legacy_20261118/smoke_report.txt",
+      "files": [
+        {
+          "path": "Protein/smoke_report.txt",
+          "bytes": 11235,
+          "sha256": "b0df92e631e0cf9e95ff685b6ffd339ea300bdb8d68d3c1727ea8a710c894a31"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Protein/tmp_inspect.py",
+      "destination": "Protein/archive/legacy_20261118/tmp_inspect.py",
+      "files": [
+        {
+          "path": "Protein/tmp_inspect.py",
+          "bytes": 459,
+          "sha256": "9a601500ef899d16b3718448c7dccf36fecaec2b70ab676acb4cad31152cd7e2"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/check_zip.py",
+      "destination": "Genes/archive/legacy_20261118/check_zip.py",
+      "files": [
+        {
+          "path": "Genes/check_zip.py",
+          "bytes": 237,
+          "sha256": "034927396e69a5c5c0728213e2ae2f1737e156c60ffa9b0b76dc9768089335ad"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/check_zip2.py",
+      "destination": "Genes/archive/legacy_20261118/check_zip2.py",
+      "files": [
+        {
+          "path": "Genes/check_zip2.py",
+          "bytes": 401,
+          "sha256": "896f3b03d913cd11720c422d3ef1a85183718b2932832e1f1359f1f85f43d1a2"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/count_adjusted_p.py",
+      "destination": "Genes/archive/legacy_20261118/count_adjusted_p.py",
+      "files": [
+        {
+          "path": "Genes/count_adjusted_p.py",
+          "bytes": 522,
+          "sha256": "12ea318533d754a42cfcec0c4e8803b04559ba7818a00328c29121887500d358"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/list_archive.py",
+      "destination": "Genes/archive/legacy_20261118/list_archive.py",
+      "files": [
+        {
+          "path": "Genes/list_archive.py",
+          "bytes": 251,
+          "sha256": "b2d7088f0123bdef417bdc1a9f2cb5422b330ee0466f8f3977a154d1341a916e"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/print_status.py",
+      "destination": "Genes/archive/legacy_20261118/print_status.py",
+      "files": [
+        {
+          "path": "Genes/print_status.py",
+          "bytes": 202,
+          "sha256": "8f54e6088f1948c7e05ee06990b17eb9eb411a0dad522240dabab4b4acda28a9"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/show_csv.py",
+      "destination": "Genes/archive/legacy_20261118/show_csv.py",
+      "files": [
+        {
+          "path": "Genes/show_csv.py",
+          "bytes": 251,
+          "sha256": "1c3c5c3a4d3f2dc60b441ff682fe2ac6692edc6d70a3bc3bbe7f195e3bd16f72"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/show_csv2.py",
+      "destination": "Genes/archive/legacy_20261118/show_csv2.py",
+      "files": [
+        {
+          "path": "Genes/show_csv2.py",
+          "bytes": 849,
+          "sha256": "121cc966d10a9bb31a5efe300e87400b409d8c44e20f0eb0caf0342baf6a0e5c"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/show_lastcol.py",
+      "destination": "Genes/archive/legacy_20261118/show_lastcol.py",
+      "files": [
+        {
+          "path": "Genes/show_lastcol.py",
+          "bytes": 434,
+          "sha256": "70e4bdad4f3bdddd17ca35d52c51861544a5635d1ee5f740c7b56967dc928bee"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/show_raw.py",
+      "destination": "Genes/archive/legacy_20261118/show_raw.py",
+      "files": [
+        {
+          "path": "Genes/show_raw.py",
+          "bytes": 200,
+          "sha256": "d1cd2fdfce632ff22356a72df004a46740a82c8ea820e6f219a25b8369ffc597"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t1.py",
+      "destination": "Genes/archive/legacy_20261118/t1.py",
+      "files": [
+        {
+          "path": "Genes/t1.py",
+          "bytes": 485,
+          "sha256": "826e376fd777e535ef238e041849467390a83bf73adc8dc319764bfa0dde0921"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t2.py",
+      "destination": "Genes/archive/legacy_20261118/t2.py",
+      "files": [
+        {
+          "path": "Genes/t2.py",
+          "bytes": 592,
+          "sha256": "8fe06f855a10e7d8168dd9225af92fbac5757cc9b9c62e16badfddb24fdf3962"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t3.py",
+      "destination": "Genes/archive/legacy_20261118/t3.py",
+      "files": [
+        {
+          "path": "Genes/t3.py",
+          "bytes": 504,
+          "sha256": "a239e35f5a9dafad8a3c3ed4a6817fcdca96ee239c6833c3bddb084fce63ec50"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t4.py",
+      "destination": "Genes/archive/legacy_20261118/t4.py",
+      "files": [
+        {
+          "path": "Genes/t4.py",
+          "bytes": 597,
+          "sha256": "eb431e8b01cf3bdd459018914219300dd70d049fc7d5a0655c719e33a2a3ba8f"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t5.py",
+      "destination": "Genes/archive/legacy_20261118/t5.py",
+      "files": [
+        {
+          "path": "Genes/t5.py",
+          "bytes": 621,
+          "sha256": "b7bfae694fa224e2c54abc3b0f81702a23e0115159a2aba6fb5003fb8bc1ef5d"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t6.py",
+      "destination": "Genes/archive/legacy_20261118/t6.py",
+      "files": [
+        {
+          "path": "Genes/t6.py",
+          "bytes": 627,
+          "sha256": "8bae2ad4bd9ab54452168c5f0b298f81ab8159ca4d06840e9fb9329f75555dd8"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t7.py",
+      "destination": "Genes/archive/legacy_20261118/t7.py",
+      "files": [
+        {
+          "path": "Genes/t7.py",
+          "bytes": 611,
+          "sha256": "eaeeef6fe1cf117ae0ba8a442250a6d830b5f24d70fabb2644b02db71529b67a"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t8.py",
+      "destination": "Genes/archive/legacy_20261118/t8.py",
+      "files": [
+        {
+          "path": "Genes/t8.py",
+          "bytes": 727,
+          "sha256": "21d0649aa194bb63d5e3db427610161d391c995078bc30ff34e98329b18a2787"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t9.py",
+      "destination": "Genes/archive/legacy_20261118/t9.py",
+      "files": [
+        {
+          "path": "Genes/t9.py",
+          "bytes": 929,
+          "sha256": "aafc8f725aa85bd44cf7b17afd784c5c178d8edd87a5330dc3e65b4d32e5e523"
+        }
+      ]
+    },
+    {
+      "action": "archive_not_delete",
+      "source": "Genes/t_gse.py",
+      "destination": "Genes/archive/legacy_20261118/t_gse.py",
+      "files": [
+        {
+          "path": "Genes/t_gse.py",
+          "bytes": 575,
+          "sha256": "2d89523e16ff6754db5d8561575cdca0c744ec9e356dbec418e200085fce592e"
+        }
+      ]
+    }
+  ]
+}

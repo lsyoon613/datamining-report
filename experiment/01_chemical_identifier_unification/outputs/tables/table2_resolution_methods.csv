@@ -1,0 +1,6 @@
+﻿resolution_method,entities,share_pct
+cas_lookup,2830,37.7
+id_join:PubChem_CID,1358,18.1
+name_lookup,1227,16.3
+id_join:ChEMBL,1181,15.7
+structure_from_source:SMILES,911,12.1
