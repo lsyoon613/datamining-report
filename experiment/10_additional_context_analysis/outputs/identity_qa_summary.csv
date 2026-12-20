@@ -1,0 +1,4 @@
+﻿table,rows,unique_key,missing_key,duplicate_key_rows
+chemical_registry,4990,4990,0,0
+gene_registry,3212,3212,0,0
+protein_registry,6487,6487,0,0

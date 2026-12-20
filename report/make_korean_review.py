@@ -1,6 +1,7 @@
 from pathlib import Path
 from docx import Document
 from docx.shared import Pt
+from docx.enum.table import WD_TABLE_ALIGNMENT
 
 R=Path(__file__).resolve().parent
 d=Document()
@@ -10,6 +11,12 @@ d.styles["Title"].font.size=Pt(14)
 
 def H(x,n=1): d.add_heading(x,n)
 def P(x): d.add_paragraph(x)
+def T(heads,rows):
+ t=d.add_table(rows=1,cols=len(heads));t.style="Table Grid";t.alignment=WD_TABLE_ALIGNMENT.CENTER
+ for c,x in zip(t.rows[0].cells,heads):c.text=x
+ for row in rows:
+  cs=t.add_row().cells
+  for c,x in zip(cs,row):c.text=str(x)
 
 H("다양한 화학물질 노출과 신경독성·정신과적 이상반응 가설",0)
 P("영문 보고서 검토용 한국어 상세본")
@@ -20,6 +27,7 @@ P("연구 질문은 다양한 화학물질이 함께 노출될 때 공통 분자
 H("2. 데이터 수집과 데이터셋 구조")
 P("전체 DB를 다운로드하지 않고 분석에 필요한 bounded extract를 CSV와 workbook-derived table로 저장했다. Chemical record에는 이름·CAS·MeSH·STITCH·PubChem·ChEMBL·InChI·InChIKey·SMILES가 포함된다. ChEMBL에는 molecule·mechanism·target·action, CTD에는 chemical–Gene/disease–Gene association, SIDER에는 drug–adverse-effect term, UniProt에는 Protein accession·Gene·organism·review status가 포함된다. KEGG에는 pathway catalogue·Gene membership·KGML relation·reaction, AOP-Wiki에는 MIE·KE·AO와 관계가 포함된다.")
 P("주요 규모는 Chemical source entity 8,567개, CTD chemical–Gene 770행, ChEMBL mechanism 395행, KEGG membership 5,981행, SIDER adverse-effect 52,364행, AOP catalogue 145행과 unique AO 45개, ClinPGx 133행, LINCS 43행, GEO count 32,552행, GEO differential 18,131행, significant Gene 61행, Expression Atlas differential 7,606행, ClinicalTrials.gov 190행이다.")
+T(["자료","Record 단위","규모","주요 역할"],[["Chemical sources","source chemical entity","8,567","구조·식별자 표준화"],["CTD","chemical–Gene edge","770","curated association"],["ChEMBL","mechanism record","395","target mechanism"],["KEGG","pathway–Gene membership","5,981","pathway context"],["SIDER","drug–adverse-effect row","52,364","clinical report"],["AOP-Wiki","catalogue rows","145; AO 45개","AOP context"],["ClinPGx","drug/Gene/variant summary","133","개인차 context"],["LINCS","signature metadata","43","perturbation context"],["GEO","count/differential rows","32,552 / 18,131","expression context"],["Expression Atlas","differential row","7,606","expression context"],["ClinicalTrials.gov","trial record","190","임상시험 context"]])
 H("3. Chemical 표준화")
 P("이름, CAS, MeSH, STITCH, PubChem CID, ChEMBL ID, InChI, InChIKey, source SMILES를 wide identifier table로 만들었다. 구조 해석 우선순위는 source 구조, PubChem CID, ChEMBL ID, InChIKey lookup, CAS lookup, name lookup 순서였다. 직접 name/CAS 문자열 매칭만으로는 salt, stereoisomer, tautomer, 약어와 표기 차이를 해결할 수 없으므로 최종 기준으로 사용하지 않았다.")
 P("RDKit으로 구조를 파싱하고 salt/mixture는 largest fragment로 처리하되 fragment 수를 기록했다. Cleanup과 Uncharger를 적용하고 canonical isomeric SMILES를 생성했다. canonical SMILES가 최종 Chemical 분석키이며 InChIKey는 외부 cross-reference와 QA용, registry_id는 내부 추적용이다. 최종 audit에서 valid record 4,990개, missing/invalid SMILES 0개, 재계산 SMILES–InChIKey 불일치 0개였다.")
