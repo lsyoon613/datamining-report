@@ -22,7 +22,7 @@ def main():
         ax.text(.05,.915,"Evidence convergence schematic — not proof of synergy or causality",fontsize=10,color="#4a5568")
         box(ax,.18,.76,.22,.10,c.chemical_a_name,"#f6ad55",13);box(ax,.18,.58,.22,.10,c.chemical_b_name,"#f6ad55",13)
         ax.text(.18,.67,"co-exposure candidates",ha="center",fontsize=9,color="#9c4221")
-        layers=[("shared_protein",.80,"shared Protein","#63b3ed"),("shared_gene",.61,"shared Gene","#b794f4"),("shared_pathway",.42,"shared Pathway","#68d391"),("shared_clinical_outcome",.23,"clinical outcome","#fc8181")]
+        layers=[("shared_protein",.80,"shared Protein","#63b3ed"),("shared_gene",.61,"shared Gene","#b794f4"),("shared_pathway",.42,"shared Pathway","#68d391")]
         for et,y,label,color in layers:
             z=q[q.evidence_type==et]
             if z.empty: continue
@@ -33,6 +33,12 @@ def main():
             box(ax,.68,y,.40,.12,text,color,10)
             ax.add_patch(FancyArrowPatch((.30,.76),(.48,y+.03),arrowstyle="-|>",mutation_scale=12,lw=1.5,color="#718096"))
             ax.add_patch(FancyArrowPatch((.30,.58),(.48,y-.03),arrowstyle="-|>",mutation_scale=12,lw=1.5,color="#718096"))
+        clinical=q[q.evidence_type=="shared_clinical_outcome"]
+        outcomes=[]
+        for s in clinical.shared_features.dropna(): outcomes.extend(str(s).split(";"))
+        outcomes=list(dict.fromkeys([x for x in outcomes if x and x!="nan"]))
+        outcome_text="Shared clinical outcomes:\n"+"\n".join(outcomes[:6]) if outcomes else "No direct clinical outcome overlap\nin current extract; mechanistic\nhypothesis only"
+        box(ax,.68,.10,.40,.13,outcome_text,"#fc8181" if outcomes else "#e2e8f0",10)
         ax.text(.05,.08,"Source layers: ChEMBL/CTD target evidence, pathway membership, SIDER reported adverse effects",fontsize=9,color="#4a5568")
         fig.tight_layout();fig.savefig(FIG/f"{cid}_evidence_schematic.png",dpi=240);plt.close(fig)
     print("case figures written to",FIG)
