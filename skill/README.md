@@ -15,6 +15,8 @@ causality or proven mixture synergy.
 5. `05_reproducibility_and_limits.md`
 6. `../experiment/METHODS_EVIDENCE_SCHEMA.md`
 7. `07_data_sources_and_references.md`
+8. `08_detailed_methods_requirements.md`
+9. `09_report_completeness_checklist.md`
 
 ## Writing requirements
 
